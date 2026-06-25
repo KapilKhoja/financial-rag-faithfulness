@@ -1,0 +1,298 @@
+GOOGL's Revenues as of/for the fiscal year ending December 31, 2025 was $402,836 million.
+GOOGL's Revenues as of/for the fiscal year ending December 31, 2024 was $350,018 million.
+GOOGL's Revenues as of/for the fiscal year ending December 31, 2023 was $307,394 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $233 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2024 was $174 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2023 was $213 million.
+GOOGL's Cost of revenues as of/for the fiscal year ending December 31, 2025 was $162,535 million.
+GOOGL's Cost of revenues as of/for the fiscal year ending December 31, 2024 was $146,306 million.
+GOOGL's Cost of revenues as of/for the fiscal year ending December 31, 2023 was $133,332 million.
+GOOGL's Research and development as of/for the fiscal year ending December 31, 2025 was $61,087 million.
+GOOGL's Research and development as of/for the fiscal year ending December 31, 2024 was $49,326 million.
+GOOGL's Research and development as of/for the fiscal year ending December 31, 2023 was $45,427 million.
+GOOGL's Sales and marketing as of/for the fiscal year ending December 31, 2025 was $28,693 million.
+GOOGL's Sales and marketing as of/for the fiscal year ending December 31, 2024 was $27,808 million.
+GOOGL's Sales and marketing as of/for the fiscal year ending December 31, 2023 was $27,917 million.
+GOOGL's General and administrative as of/for the fiscal year ending December 31, 2025 was $21,482 million.
+GOOGL's General and administrative as of/for the fiscal year ending December 31, 2024 was $14,188 million.
+GOOGL's General and administrative as of/for the fiscal year ending December 31, 2023 was $16,425 million.
+GOOGL's Total costs and expenses as of/for the fiscal year ending December 31, 2025 was $273,797 million.
+GOOGL's Total costs and expenses as of/for the fiscal year ending December 31, 2024 was $237,628 million.
+GOOGL's Total costs and expenses as of/for the fiscal year ending December 31, 2023 was $223,101 million.
+GOOGL's Google Services as of/for the fiscal year ending December 31, 2025 was $203,317 million.
+GOOGL's Google Services as of/for the fiscal year ending December 31, 2024 was $183,667 million.
+GOOGL's Google Services as of/for the fiscal year ending December 31, 2023 was $176,685 million.
+GOOGL's Google Cloud as of/for the fiscal year ending December 31, 2025 was $44,795 million.
+GOOGL's Google Cloud as of/for the fiscal year ending December 31, 2024 was $37,117 million.
+GOOGL's Google Cloud as of/for the fiscal year ending December 31, 2023 was $31,372 million.
+GOOGL's Income from operations as of/for the fiscal year ending December 31, 2025 was $129,039 million.
+GOOGL's Income from operations as of/for the fiscal year ending December 31, 2024 was $112,390 million.
+GOOGL's Income from operations as of/for the fiscal year ending December 31, 2023 was $84,293 million.
+GOOGL's Operating Segments - Google Services as of/for the fiscal year ending December 31, 2025 was $139,404 million.
+GOOGL's Operating Segments - Google Services as of/for the fiscal year ending December 31, 2024 was $121,263 million.
+GOOGL's Operating Segments - Google Services as of/for the fiscal year ending December 31, 2023 was $95,858 million.
+GOOGL's Operating Segments - Google Cloud as of/for the fiscal year ending December 31, 2025 was $13,910 million.
+GOOGL's Operating Segments - Google Cloud as of/for the fiscal year ending December 31, 2024 was $6,112 million.
+GOOGL's Operating Segments - Google Cloud as of/for the fiscal year ending December 31, 2023 was $1,716 million.
+GOOGL's Operating Segments - Other Bets as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $7,515 million.
+GOOGL's Operating Segments - Other Bets as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $4,444 million.
+GOOGL's Operating Segments - Other Bets as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $4,095 million.
+GOOGL's Reconciling items as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $16,760 million.
+GOOGL's Reconciling items as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $10,541 million.
+GOOGL's Reconciling items as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $9,186 million.
+GOOGL's Other income (expense), net as of/for the fiscal year ending December 31, 2025 was $29,787 million.
+GOOGL's Other income (expense), net as of/for the fiscal year ending December 31, 2024 was $7,425 million.
+GOOGL's Other income (expense), net as of/for the fiscal year ending December 31, 2023 was $1,424 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2025 was $213 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $1,008 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $1,497 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2025 was $1 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2024 was $1 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2023 was $6 million.
+GOOGL's Income before income taxes as of/for the fiscal year ending December 31, 2025 was $158,826 million.
+GOOGL's Income before income taxes as of/for the fiscal year ending December 31, 2024 was $119,815 million.
+GOOGL's Income before income taxes as of/for the fiscal year ending December 31, 2023 was $85,717 million.
+GOOGL's Provision for income taxes as of/for the fiscal year ending December 31, 2025 was $26,656 million.
+GOOGL's Provision for income taxes as of/for the fiscal year ending December 31, 2024 was $19,697 million.
+GOOGL's Provision for income taxes as of/for the fiscal year ending December 31, 2023 was $11,922 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2025 was $44 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $226 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $329 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $68 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2024 was $9 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2023 was $5 million.
+GOOGL's Net income as of/for the fiscal year ending December 31, 2025 was $132,170 million.
+GOOGL's Net income as of/for the fiscal year ending December 31, 2024 was $100,118 million.
+GOOGL's Net income as of/for the fiscal year ending December 31, 2023 was $73,795 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2025 was $132,170 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2024 was $100,118 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2023 was $73,795 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2025 was $169 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $782 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $1,168 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $164 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2024 was $166 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2023 was $214 million.
+GOOGL's Reclassification out of AOCI as of/for the fiscal year ending December 31, 2025 was $5 million.
+GOOGL's Reclassification out of AOCI as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $616 million.
+GOOGL's Reclassification out of AOCI as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $954 million.
+GOOGL's Basic net income per share (in dollars per share) as of/for the fiscal year ending December 31, 2025 was $10.91 per share.
+GOOGL's Basic net income per share (in dollars per share) as of/for the fiscal year ending December 31, 2024 was $8.13 per share.
+GOOGL's Basic net income per share (in dollars per share) as of/for the fiscal year ending December 31, 2023 was $5.84 per share.
+GOOGL's Class A as of/for the fiscal year ending December 31, 2025 was 10.91.
+GOOGL's Class A as of/for the fiscal year ending December 31, 2024 was 8.13.
+GOOGL's Class A as of/for the fiscal year ending December 31, 2023 was 5.84.
+GOOGL's Class B as of/for the fiscal year ending December 31, 2025 was 10.91.
+GOOGL's Class B as of/for the fiscal year ending December 31, 2024 was 8.13.
+GOOGL's Class B as of/for the fiscal year ending December 31, 2023 was 5.84.
+GOOGL's Class C as of/for the fiscal year ending December 31, 2025 was 10.91.
+GOOGL's Class C as of/for the fiscal year ending December 31, 2024 was 8.13.
+GOOGL's Class C as of/for the fiscal year ending December 31, 2023 was 5.84.
+GOOGL's Diluted net income per share (in dollars per share) as of/for the fiscal year ending December 31, 2025 was $10.81 per share.
+GOOGL's Diluted net income per share (in dollars per share) as of/for the fiscal year ending December 31, 2024 was $8.04 per share.
+GOOGL's Diluted net income per share (in dollars per share) as of/for the fiscal year ending December 31, 2023 was $5.80 per share.
+GOOGL's Class A as of/for the fiscal year ending December 31, 2025 was 10.82.
+GOOGL's Class A as of/for the fiscal year ending December 31, 2024 was 8.05.
+GOOGL's Class A as of/for the fiscal year ending December 31, 2023 was 5.8.
+GOOGL's Class B as of/for the fiscal year ending December 31, 2025 was 10.81.
+GOOGL's Class B as of/for the fiscal year ending December 31, 2024 was 8.05.
+GOOGL's Class B as of/for the fiscal year ending December 31, 2023 was 5.8.
+GOOGL's Class C as of/for the fiscal year ending December 31, 2025 was 10.8.
+GOOGL's Class C as of/for the fiscal year ending December 31, 2024 was 8.03.
+GOOGL's Class C as of/for the fiscal year ending December 31, 2023 was 5.8.
+GOOGL's Cash and cash equivalents as of/for the fiscal year ending December 31, 2025 was $30,708 million.
+GOOGL's Cash and cash equivalents as of/for the fiscal year ending December 31, 2024 was $23,466 million.
+GOOGL's Marketable securities as of/for the fiscal year ending December 31, 2025 was $96,135 million.
+GOOGL's Marketable securities as of/for the fiscal year ending December 31, 2024 was $72,191 million.
+GOOGL's Total cash, cash equivalents, and marketable securities as of/for the fiscal year ending December 31, 2025 was $126,843 million.
+GOOGL's Total cash, cash equivalents, and marketable securities as of/for the fiscal year ending December 31, 2024 was $95,657 million.
+GOOGL's Accounts receivable, net as of/for the fiscal year ending December 31, 2025 was $62,886 million.
+GOOGL's Accounts receivable, net as of/for the fiscal year ending December 31, 2024 was $52,340 million.
+GOOGL's Other current assets as of/for the fiscal year ending December 31, 2025 was $16,309 million.
+GOOGL's Other current assets as of/for the fiscal year ending December 31, 2024 was $15,714 million.
+GOOGL's Total current assets as of/for the fiscal year ending December 31, 2025 was $206,038 million.
+GOOGL's Total current assets as of/for the fiscal year ending December 31, 2024 was $163,711 million.
+GOOGL's Non-marketable securities as of/for the fiscal year ending December 31, 2025 was $68,687 million.
+GOOGL's Non-marketable securities as of/for the fiscal year ending December 31, 2024 was $37,982 million.
+GOOGL's Deferred income taxes as of/for the fiscal year ending December 31, 2025 was $9,113 million.
+GOOGL's Deferred income taxes as of/for the fiscal year ending December 31, 2024 was $17,180 million.
+GOOGL's Property and equipment, net as of/for the fiscal year ending December 31, 2025 was $246,597 million.
+GOOGL's Property and equipment, net as of/for the fiscal year ending December 31, 2024 was $171,036 million.
+GOOGL's Operating lease assets as of/for the fiscal year ending December 31, 2025 was $15,221 million.
+GOOGL's Operating lease assets as of/for the fiscal year ending December 31, 2024 was $13,588 million.
+GOOGL's Goodwill as of/for the fiscal year ending December 31, 2025 was $33,380 million.
+GOOGL's Goodwill as of/for the fiscal year ending December 31, 2024 was $31,885 million.
+GOOGL's Google Services as of/for the fiscal year ending December 31, 2025 was $24,870 million.
+GOOGL's Google Services as of/for the fiscal year ending December 31, 2024 was $23,521 million.
+GOOGL's Google Cloud as of/for the fiscal year ending December 31, 2025 was $7,660 million.
+GOOGL's Google Cloud as of/for the fiscal year ending December 31, 2024 was $7,490 million.
+GOOGL's Other Bets as of/for the fiscal year ending December 31, 2025 was $850 million.
+GOOGL's Other Bets as of/for the fiscal year ending December 31, 2024 was $874 million.
+GOOGL's Other non-current assets as of/for the fiscal year ending December 31, 2025 was $16,245 million.
+GOOGL's Other non-current assets as of/for the fiscal year ending December 31, 2024 was $14,874 million.
+GOOGL's Total assets as of/for the fiscal year ending December 31, 2025 was $595,281 million.
+GOOGL's Total assets as of/for the fiscal year ending December 31, 2024 was $450,256 million.
+GOOGL's Variable Interest Entity, Primary Beneficiary - Asset Pledged as Collateral as of/for the fiscal year ending December 31, 2025 was $5,600 million.
+GOOGL's Variable Interest Entity, Primary Beneficiary - Asset Pledged as Collateral as of/for the fiscal year ending December 31, 2024 was $8,700 million.
+GOOGL's Accounts payable as of/for the fiscal year ending December 31, 2025 was $12,200 million.
+GOOGL's Accounts payable as of/for the fiscal year ending December 31, 2024 was $7,987 million.
+GOOGL's Accrued compensation and benefits as of/for the fiscal year ending December 31, 2025 was $17,546 million.
+GOOGL's Accrued compensation and benefits as of/for the fiscal year ending December 31, 2024 was $15,069 million.
+GOOGL's Accrued expenses and other current liabilities as of/for the fiscal year ending December 31, 2025 was $55,557 million.
+GOOGL's Accrued expenses and other current liabilities as of/for the fiscal year ending December 31, 2024 was $51,228 million.
+GOOGL's Accrued revenue share as of/for the fiscal year ending December 31, 2025 was $10,864 million.
+GOOGL's Accrued revenue share as of/for the fiscal year ending December 31, 2024 was $9,802 million.
+GOOGL's Deferred revenue as of/for the fiscal year ending December 31, 2025 was $6,578 million.
+GOOGL's Deferred revenue as of/for the fiscal year ending December 31, 2024 was $5,036 million.
+GOOGL's Total current liabilities as of/for the fiscal year ending December 31, 2025 was $102,745 million.
+GOOGL's Total current liabilities as of/for the fiscal year ending December 31, 2024 was $89,122 million.
+GOOGL's Long-term debt as of/for the fiscal year ending December 31, 2025 was $46,547 million.
+GOOGL's Long-term debt as of/for the fiscal year ending December 31, 2024 was $10,883 million.
+GOOGL's Income taxes payable, non-current as of/for the fiscal year ending December 31, 2025 was $9,531 million.
+GOOGL's Income taxes payable, non-current as of/for the fiscal year ending December 31, 2024 was $8,782 million.
+GOOGL's Operating lease liabilities as of/for the fiscal year ending December 31, 2025 was $12,744 million.
+GOOGL's Operating lease liabilities as of/for the fiscal year ending December 31, 2024 was $11,691 million.
+GOOGL's Other long-term liabilities as of/for the fiscal year ending December 31, 2025 was $8,449 million.
+GOOGL's Other long-term liabilities as of/for the fiscal year ending December 31, 2024 was $4,694 million.
+GOOGL's Total liabilities as of/for the fiscal year ending December 31, 2025 was $180,016 million.
+GOOGL's Total liabilities as of/for the fiscal year ending December 31, 2024 was $125,172 million.
+GOOGL's Variable Interest Entity, Primary Beneficiary - Nonrecourse as of/for the fiscal year ending December 31, 2025 was $2,000 million.
+GOOGL's Variable Interest Entity, Primary Beneficiary - Nonrecourse as of/for the fiscal year ending December 31, 2024 was $2,300 million.
+GOOGL's Preferred stock, $0.001 par value per share, 100 shares authorized; no shares issued and outstanding as of/for the fiscal year ending December 31, 2025 was $0.00 per share.
+GOOGL's Preferred stock, $0.001 par value per share, 100 shares authorized; no shares issued and outstanding as of/for the fiscal year ending December 31, 2024 was $0.00 per share.
+GOOGL's Class A, Class B, and Class C stock and additional paid-in capital, $0.001 par value per share: 300,000 shares authorized (Class A 180,000, Class B 60,000, Class C 60,000); 12,211 (Class A 5,835, Class B 861, Class C 5,515) and 12,088 (Class A 5,822, Class B 837, Class C 5,429) shares issued and outstanding as of/for the fiscal year ending December 31, 2025 was $93126000000.00 per share.
+GOOGL's Class A, Class B, and Class C stock and additional paid-in capital, $0.001 par value per share: 300,000 shares authorized (Class A 180,000, Class B 60,000, Class C 60,000); 12,211 (Class A 5,835, Class B 861, Class C 5,515) and 12,088 (Class A 5,822, Class B 837, Class C 5,429) shares issued and outstanding as of/for the fiscal year ending December 31, 2024 was $84800000000.00 per share.
+GOOGL's Accumulated other comprehensive income (loss) as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $1,916 million.
+GOOGL's Accumulated other comprehensive income (loss) as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $4,800 million.
+GOOGL's Retained earnings as of/for the fiscal year ending December 31, 2025 was $324,055 million.
+GOOGL's Retained earnings as of/for the fiscal year ending December 31, 2024 was $245,084 million.
+GOOGL's Total stockholders’ equity as of/for the fiscal year ending December 31, 2025 was $415,265 million.
+GOOGL's Total stockholders’ equity as of/for the fiscal year ending December 31, 2024 was $325,084 million.
+GOOGL's Class A, Class B, Class C Stock and Additional Paid-In Capital as of/for the fiscal year ending December 31, 2025 was $93,126 million.
+GOOGL's Class A, Class B, Class C Stock and Additional Paid-In Capital as of/for the fiscal year ending December 31, 2024 was $84,800 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2025 was $324,055 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2024 was $245,084 million.
+GOOGL's Accumulated Other Comprehensive Income (Loss) as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $1,916 million.
+GOOGL's Accumulated Other Comprehensive Income (Loss) as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $4,800 million.
+GOOGL's Foreign Currency Translation Adjustments as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $2,558 million.
+GOOGL's Foreign Currency Translation Adjustments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $5,080 million.
+GOOGL's Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2025 was $678 million.
+GOOGL's Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $299 million.
+GOOGL's Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $36 million.
+GOOGL's Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2024 was $579 million.
+GOOGL's Total liabilities and stockholders’ equity as of/for the fiscal year ending December 31, 2025 was $595,281 million.
+GOOGL's Total liabilities and stockholders’ equity as of/for the fiscal year ending December 31, 2024 was $450,256 million.
+GOOGL's Net income as of/for the fiscal year ending December 31, 2025 was $132,170 million.
+GOOGL's Net income as of/for the fiscal year ending December 31, 2024 was $100,118 million.
+GOOGL's Net income as of/for the fiscal year ending December 31, 2023 was $73,795 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2025 was $132,170 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2024 was $100,118 million.
+GOOGL's Retained Earnings as of/for the fiscal year ending December 31, 2023 was $73,795 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2025 was $169 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $782 million.
+GOOGL's Reclassification out of AOCI - Unrealized gains (losses) on available-for-sale investments as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $1,168 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $164 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2024 was $166 million.
+GOOGL's Reclassification out of AOCI - Unrealized Gains (Losses) on Cash Flow Hedges as of/for the fiscal year ending December 31, 2023 was $214 million.
+GOOGL's Reclassification out of AOCI as of/for the fiscal year ending December 31, 2025 was $5 million.
+GOOGL's Reclassification out of AOCI as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $616 million.
+GOOGL's Reclassification out of AOCI as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $954 million.
+GOOGL's Depreciation of property and equipment as of/for the fiscal year ending December 31, 2025 was $21,136 million.
+GOOGL's Depreciation of property and equipment as of/for the fiscal year ending December 31, 2024 was $15,311 million.
+GOOGL's Depreciation of property and equipment as of/for the fiscal year ending December 31, 2023 was $11,946 million.
+GOOGL's Stock-based compensation expense as of/for the fiscal year ending December 31, 2025 was $24,953 million.
+GOOGL's Stock-based compensation expense as of/for the fiscal year ending December 31, 2024 was $22,785 million.
+GOOGL's Stock-based compensation expense as of/for the fiscal year ending December 31, 2023 was $22,460 million.
+GOOGL's Deferred income taxes as of/for the fiscal year ending December 31, 2025 was $8,348 million.
+GOOGL's Deferred income taxes as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $5,257 million.
+GOOGL's Deferred income taxes as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $7,763 million.
+GOOGL's Loss (gain) on debt and equity securities, net as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $24,620 million.
+GOOGL's Loss (gain) on debt and equity securities, net as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,671 million.
+GOOGL's Loss (gain) on debt and equity securities, net as of/for the fiscal year ending December 31, 2023 was $823 million.
+GOOGL's Other as of/for the fiscal year ending December 31, 2025 was $2,108 million.
+GOOGL's Other as of/for the fiscal year ending December 31, 2024 was $3,419 million.
+GOOGL's Other as of/for the fiscal year ending December 31, 2023 was $4,330 million.
+GOOGL's Accounts receivable, net as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $8,779 million.
+GOOGL's Accounts receivable, net as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $5,891 million.
+GOOGL's Accounts receivable, net as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $7,833 million.
+GOOGL's Income taxes, net as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $3,226 million.
+GOOGL's Income taxes, net as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,418 million.
+GOOGL's Income taxes, net as of/for the fiscal year ending December 31, 2023 was $523 million.
+GOOGL's Other assets as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $4,542 million.
+GOOGL's Other assets as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $1,397 million.
+GOOGL's Other assets as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $2,143 million.
+GOOGL's Accounts payable as of/for the fiscal year ending December 31, 2025 was $907 million.
+GOOGL's Accounts payable as of/for the fiscal year ending December 31, 2024 was $359 million.
+GOOGL's Accounts payable as of/for the fiscal year ending December 31, 2023 was $664 million.
+GOOGL's Accrued expenses and other liabilities as of/for the fiscal year ending December 31, 2025 was $12,939 million.
+GOOGL's Accrued expenses and other liabilities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $1,161 million.
+GOOGL's Accrued expenses and other liabilities as of/for the fiscal year ending December 31, 2023 was $3,937 million.
+GOOGL's Accrued revenue share as of/for the fiscal year ending December 31, 2025 was $899 million.
+GOOGL's Accrued revenue share as of/for the fiscal year ending December 31, 2024 was $1,059 million.
+GOOGL's Accrued revenue share as of/for the fiscal year ending December 31, 2023 was $482 million.
+GOOGL's Deferred revenue as of/for the fiscal year ending December 31, 2025 was $2,420 million.
+GOOGL's Deferred revenue as of/for the fiscal year ending December 31, 2024 was $1,043 million.
+GOOGL's Deferred revenue as of/for the fiscal year ending December 31, 2023 was $525 million.
+GOOGL's Net cash provided by operating activities as of/for the fiscal year ending December 31, 2025 was $164,713 million.
+GOOGL's Net cash provided by operating activities as of/for the fiscal year ending December 31, 2024 was $125,299 million.
+GOOGL's Net cash provided by operating activities as of/for the fiscal year ending December 31, 2023 was $101,746 million.
+GOOGL's Purchases of property and equipment as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $91,447 million.
+GOOGL's Purchases of property and equipment as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $52,535 million.
+GOOGL's Purchases of property and equipment as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $32,251 million.
+GOOGL's Purchases of marketable securities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $103,773 million.
+GOOGL's Purchases of marketable securities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $86,679 million.
+GOOGL's Purchases of marketable securities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $77,858 million.
+GOOGL's Maturities and sales of marketable securities as of/for the fiscal year ending December 31, 2025 was $83,240 million.
+GOOGL's Maturities and sales of marketable securities as of/for the fiscal year ending December 31, 2024 was $103,428 million.
+GOOGL's Maturities and sales of marketable securities as of/for the fiscal year ending December 31, 2023 was $86,672 million.
+GOOGL's Purchases of non-marketable securities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $5,716 million.
+GOOGL's Purchases of non-marketable securities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $5,034 million.
+GOOGL's Purchases of non-marketable securities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $3,027 million.
+GOOGL's Maturities and sales of non-marketable securities as of/for the fiscal year ending December 31, 2025 was $1,367 million.
+GOOGL's Maturities and sales of non-marketable securities as of/for the fiscal year ending December 31, 2024 was $882 million.
+GOOGL's Maturities and sales of non-marketable securities as of/for the fiscal year ending December 31, 2023 was $947 million.
+GOOGL's Acquisitions, net of cash acquired, and purchases of intangible assets as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $1,592 million.
+GOOGL's Acquisitions, net of cash acquired, and purchases of intangible assets as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,931 million.
+GOOGL's Acquisitions, net of cash acquired, and purchases of intangible assets as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $495 million.
+GOOGL's Other investing activities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $2,370 million.
+GOOGL's Other investing activities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,667 million.
+GOOGL's Other investing activities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $1,051 million.
+GOOGL's Net cash used in investing activities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $120,291 million.
+GOOGL's Net cash used in investing activities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $45,536 million.
+GOOGL's Net cash used in investing activities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $27,063 million.
+GOOGL's Net payments related to stock-based award activities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $14,167 million.
+GOOGL's Net payments related to stock-based award activities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $12,190 million.
+GOOGL's Net payments related to stock-based award activities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $9,837 million.
+GOOGL's Repurchases of stock as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $45,709 million.
+GOOGL's Repurchases of stock as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $62,222 million.
+GOOGL's Repurchases of stock as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $61,504 million.
+GOOGL's Dividend payments as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $10,049 million.
+GOOGL's Dividend payments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $7,363 million.
+GOOGL's Dividend payments as of/for the fiscal year ending December 31, 2023 was 0.0.
+GOOGL's Proceeds from issuance of debt, net of costs as of/for the fiscal year ending December 31, 2025 was $64,564 million.
+GOOGL's Proceeds from issuance of debt, net of costs as of/for the fiscal year ending December 31, 2024 was $13,589 million.
+GOOGL's Proceeds from issuance of debt, net of costs as of/for the fiscal year ending December 31, 2023 was $10,790 million.
+GOOGL's Repayments of debt as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $32,427 million.
+GOOGL's Repayments of debt as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $12,701 million.
+GOOGL's Repayments of debt as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $11,550 million.
+GOOGL's Proceeds from sale of interest in consolidated entities, net as of/for the fiscal year ending December 31, 2025 was $400 million.
+GOOGL's Proceeds from sale of interest in consolidated entities, net as of/for the fiscal year ending December 31, 2024 was $1,154 million.
+GOOGL's Proceeds from sale of interest in consolidated entities, net as of/for the fiscal year ending December 31, 2023 was $8 million.
+GOOGL's Net cash used in financing activities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $37,388 million.
+GOOGL's Net cash used in financing activities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $79,733 million.
+GOOGL's Net cash used in financing activities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $72,093 million.
+GOOGL's Effect of exchange rate changes on cash and cash equivalents as of/for the fiscal year ending December 31, 2025 was $208 million.
+GOOGL's Effect of exchange rate changes on cash and cash equivalents as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $612 million.
+GOOGL's Effect of exchange rate changes on cash and cash equivalents as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $421 million.
+GOOGL's Net increase (decrease) in cash and cash equivalents as of/for the fiscal year ending December 31, 2025 was $7,242 million.
+GOOGL's Net increase (decrease) in cash and cash equivalents as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $582 million.
+GOOGL's Net increase (decrease) in cash and cash equivalents as of/for the fiscal year ending December 31, 2023 was $2,169 million.
+GOOGL's Cash and cash equivalents at beginning of period as of/for the fiscal year ending December 31, 2025 was $23,466 million.
+GOOGL's Cash and cash equivalents at beginning of period as of/for the fiscal year ending December 31, 2024 was $24,048 million.
+GOOGL's Cash and cash equivalents at beginning of period as of/for the fiscal year ending December 31, 2023 was $21,879 million.
+GOOGL's Cash and cash equivalents at end of period as of/for the fiscal year ending December 31, 2025 was $30,708 million.
+GOOGL's Cash and cash equivalents at end of period as of/for the fiscal year ending December 31, 2024 was $23,466 million.
+GOOGL's Cash and cash equivalents at end of period as of/for the fiscal year ending December 31, 2023 was $24,048 million.
+GOOGL's Purchases of property and equipment included in accrued liabilities and accounts payable as of/for the fiscal year ending December 31, 2025 was $15,090 million.
+GOOGL's Purchases of property and equipment included in accrued liabilities and accounts payable as of/for the fiscal year ending December 31, 2024 was $10,326 million.
+GOOGL's Purchases of property and equipment included in accrued liabilities and accounts payable as of/for the fiscal year ending December 31, 2023 was $7,435 million.

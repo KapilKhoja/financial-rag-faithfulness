@@ -1,0 +1,435 @@
+question,gold_source,answer,cited_chunk_number,cited_chunk_text,faithfulness_verdict
+What is the stated mission of the company?,The mission is to build the future of human connection and the technology that makes it possible. [Source: Item 1 - Business],The stated mission of the company is to build the future of human connection and the technology that makes it possible.,1.0,"Item 1 - Business
+
+Item 1.Business 
+
+Overview
+
+Our mission is to build the future of human connection and the technology that makes it possible. Our products enable people to connect and share through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses. We are innovating in artificial intelligence (AI) technologies to build transformative experiences and capabilities across our Family of Apps and new platforms, and to advance our vision to deliver personal superintelligence for everyone. We build technology that helps people connect and share, find and build communities, and grow businesses. We also help people discover and learn about what is going on in the world around them, enable people to share their experiences, ideas, photos, videos, and other content with audiences ranging from their closest family members and friends to the public at large, and stay connected everywhere by accessing our products. Meta is moving our offerings beyond 2D screens toward immersive experiences like augmented and virtual reality to help build the next computing platform. Our vision does not center on any single product, but rather an entire ecosystem of experiences, devices, and new technologies powered by AI. While the metaverse is in the very early stages of its development, we believe it will become the next computing platform and the future of social interaction. Across our work, we are innovating to build new experiences that help make our platform more social, useful, and immersive.",SUPPORTED
+What are the core products included in the Family of Apps?,"Facebook, Instagram, Messenger, WhatsApp, Meta AI, and Threads. [Source: Item 1 - Business]","The core products included in the Family of Apps are Facebook, Instagram, Messenger, and WhatsApp, as well as Threads.",1.0,"All of these investments are part of our long-term initiative to help build the next computing platform. In 2026, we expect to spend approximately 70% of our Reality Labs operating expenses on our wearables initiatives, and the remaining 30% on our VR and Horizon initiatives. We apply significant judgment in estimating this expense breakdown as there are certain shared costs across product lines, and our expectations are subject to change, including as the next computing platform and our business strategies evolve. In particular, we regularly evaluate our product roadmaps and make significant changes as our understanding of the technological challenges and market landscape and our product ideas and designs evolve. Revenue and Investments
+
+We report financial results for two segments: Family of Apps (FoA) and Reality Labs (RL). Currently, we generate substantially all of our revenue from selling advertising placements on our family of apps to marketers, which is reflected in FoA. Ads on our platform enable marketers to reach people across a range of marketing objectives, such as generating leads or driving awareness. Marketers purchase ads that can appear in multiple places including on Facebook, Instagram, Messenger, Threads, and WhatsApp, as well as third-party applications and websites. RL generates revenue from sales of consumer hardware products, software, and content. We invest in our business based on our company priorities.",SUPPORTED
+What is the company's definition of 'superintelligence'?,AI that surpasses human intelligence. [Source: Item 1 - Business],The company's definition of 'superintelligence' is AI that surpasses human intelligence.,1.0,"Our AI investments support initiatives across our products and services, helping power the systems that rank content in our apps, our discovery engine that recommends relevant content, the tools advertisers use to reach customers, the development of new generative AI experiences, and the tools that make our product development more efficient and productive. We are also working to develop the next generation of AI models and advance our vision to build superintelligence, which we define as AI that surpasses human intelligence. Although it is inherently difficult to predict when superintelligence may be achieved, we are investing now because we believe this has the potential to begin a new era of individual empowerment, where people can direct superintelligence towards what they value in their own lives. Family of Apps Products
+
+•Facebook. Facebook helps give people the power to build community and bring the world closer together. It's a place for people to share life's moments and discuss what's happening, nurture and build relationships, discover and connect to people with shared interests, and create economic opportunity. They can do this through Feed, Reels, Stories, Groups, Marketplace, and more. •Instagram. Instagram brings people closer to the people and things they love. Instagram Feed, Stories, Reels, Live, and messaging are places where people and creators can connect and express themselves through photos, video, and private messaging, and discover and shop from their favorite businesses. •Messenger.",SUPPORTED
+What new AR prototype was unveiled in 2024?,"The Orion prototype, a pair of true AR glasses that overlay content on top of the physical world. [Source: Item 1 - Business]","The new AR prototype unveiled in 2024 was the Orion prototype, a pair of true AR glasses that overlay content on top of the physical world with an industry-leading field of view and in glasses form factor for comfortable wear.",1.0,"Our current product offerings in VR include our Meta Quest devices, as well as software and content available through the Meta Horizon Store, which enable a range of social experiences that allow people to defy physical distance while engaging in gaming, fitness, entertainment, and more. To drive greater adoption and acceptance of VR we have introduced passthrough capabilities, which allow users to experience the immersion and presence of VR while still being grounded in the physical world, through our Meta Quest devices. Our wearables efforts include our AI glasses and long-term AR initiatives. Our current AI glasses include the Ray-Ban Meta and Oakley Meta glasses, which feature Meta AI, our advanced conversational assistant, as well as other features such as hands-free interaction. As we continue our long-term efforts to bring AR glasses to market, in 2024 we also unveiled our Orion prototype, a pair of true AR glasses that overlay content on top of the physical world. It does this with an industry-leading field of view and in glasses form factor for comfortable wear. In 2025, we introduced Meta Ray-Ban Display, which combines our AI glasses with an integrated display built into the lens. It comes with the Meta Neural Band, which is a wrist-worn wearable device that uses electromyography to let people control their AI glasses using neuromuscular signals. In general, our Reality Labs efforts include shorter-term projects developing specific products and services to go to market, as well as longer-term research and development projects.",SUPPORTED
+What product combining AI glasses with an integrated display was introduced in 2025?,Meta Ray-Ban Display. [Source: Item 1 - Business],The product combining AI glasses with an integrated display introduced in 2025 was Meta Ray-Ban Display.,1.0,"Our current product offerings in VR include our Meta Quest devices, as well as software and content available through the Meta Horizon Store, which enable a range of social experiences that allow people to defy physical distance while engaging in gaming, fitness, entertainment, and more. To drive greater adoption and acceptance of VR we have introduced passthrough capabilities, which allow users to experience the immersion and presence of VR while still being grounded in the physical world, through our Meta Quest devices. Our wearables efforts include our AI glasses and long-term AR initiatives. Our current AI glasses include the Ray-Ban Meta and Oakley Meta glasses, which feature Meta AI, our advanced conversational assistant, as well as other features such as hands-free interaction. As we continue our long-term efforts to bring AR glasses to market, in 2024 we also unveiled our Orion prototype, a pair of true AR glasses that overlay content on top of the physical world. It does this with an industry-leading field of view and in glasses form factor for comfortable wear. In 2025, we introduced Meta Ray-Ban Display, which combines our AI glasses with an integrated display built into the lens. It comes with the Meta Neural Band, which is a wrist-worn wearable device that uses electromyography to let people control their AI glasses using neuromuscular signals. In general, our Reality Labs efforts include shorter-term projects developing specific products and services to go to market, as well as longer-term research and development projects.",SUPPORTED
+What percentage of Reality Labs operating expenses is expected to go towards wearables in 2026?,Approximately 70%. [Source: Item 1 - Business],"According to the information provided, in 2026, approximately 70% of Reality Labs operating expenses are expected to go towards wearables.",1.0,"All of these investments are part of our long-term initiative to help build the next computing platform. In 2026, we expect to spend approximately 70% of our Reality Labs operating expenses on our wearables initiatives, and the remaining 30% on our VR and Horizon initiatives. We apply significant judgment in estimating this expense breakdown as there are certain shared costs across product lines, and our expectations are subject to change, including as the next computing platform and our business strategies evolve. In particular, we regularly evaluate our product roadmaps and make significant changes as our understanding of the technological challenges and market landscape and our product ideas and designs evolve. Revenue and Investments
+
+We report financial results for two segments: Family of Apps (FoA) and Reality Labs (RL). Currently, we generate substantially all of our revenue from selling advertising placements on our family of apps to marketers, which is reflected in FoA. Ads on our platform enable marketers to reach people across a range of marketing objectives, such as generating leads or driving awareness. Marketers purchase ads that can appear in multiple places including on Facebook, Instagram, Messenger, Threads, and WhatsApp, as well as third-party applications and websites. RL generates revenue from sales of consumer hardware products, software, and content. We invest in our business based on our company priorities.",SUPPORTED
+What were the total investments for Family of Apps (FoA) in 2025?,$96.29 billion. [Source: Item 1 - Business],The total investments for Family of Apps (FoA) in 2025 were $96.29 billion.,1.0,"In 2026, we intend to focus on several key investment areas: AI, Reels and our discovery engine, wearables, monetization of our products and services, youth, platform integrity and community support, and infrastructure capacity. The majority of our investments are directed toward developing our family of apps. In 2025, 82% of our total costs and expenses were recognized in FoA and 18% were recognized in RL. Our FoA investments were $96.29 billion in 2025 and include expenses relating to headcount, data centers and technical infrastructure as part of our efforts to develop our apps and our advertising services. We are also making significant investments in our RL efforts, including developing virtual and augmented reality devices, software for social platforms, neural interfaces, and other foundational technologies. Our total RL investments were $21.40 billion in 2025 and include expenses relating to headcount and technology development across these efforts. These are fundamentally new technologies that we expect will evolve as the next computing platform develops, and many products may only be fully realized in the next decade. Although it is inherently difficult to predict when and how the next computing platform will develop, we expect our RL segment to continue to operate at a loss for the foreseeable future, 
+
+and our ability to support our efforts to build the next computing platform is dependent on generating sufficient profits from other areas of our business. We expect this will be a complex, evolving, and long-term initiative.",SUPPORTED
+What were the total Reality Labs (RL) investments in 2025?,$21.40 billion. [Source: Item 1 - Business],The total Reality Labs (RL) investments in 2025 were $21.40 billion.,2.0,"In 2026, we intend to focus on several key investment areas: AI, Reels and our discovery engine, wearables, monetization of our products and services, youth, platform integrity and community support, and infrastructure capacity. The majority of our investments are directed toward developing our family of apps. In 2025, 82% of our total costs and expenses were recognized in FoA and 18% were recognized in RL. Our FoA investments were $96.29 billion in 2025 and include expenses relating to headcount, data centers and technical infrastructure as part of our efforts to develop our apps and our advertising services. We are also making significant investments in our RL efforts, including developing virtual and augmented reality devices, software for social platforms, neural interfaces, and other foundational technologies. Our total RL investments were $21.40 billion in 2025 and include expenses relating to headcount and technology development across these efforts. These are fundamentally new technologies that we expect will evolve as the next computing platform develops, and many products may only be fully realized in the next decade. Although it is inherently difficult to predict when and how the next computing platform will develop, we expect our RL segment to continue to operate at a loss for the foreseeable future, 
+
+and our ability to support our efforts to build the next computing platform is dependent on generating sufficient profits from other areas of our business. We expect this will be a complex, evolving, and long-term initiative.",SUPPORTED
+"How many employees did the company have globally as of December 31, 2025?","78,865 employees. [Source: Item 1 - Business]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What are the two reportable segments for financial results?,Family of Apps (FoA) and Reality Labs (RL). [Source: Item 1 - Business],I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+Which competitive app is mentioned as having reduced some users' engagement?,TikTok. [Source: Item 1A - Risk Factors],I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+"In November 2024, what option was provided to European users using free, ad-supported services?",An option to see less personalized ads (LPA). [Source: Item 1A - Risk Factors],"In November 2024, European users using free, ad-supported services were provided with the option to see less personalized ads (LPA).",1.0,"In addition, the European Data Protection Board has published an opinion on the operation of such models under GDPR and European consumer protection organizations have raised concerns regarding our compliance with consumer protection laws. In response to these developments, in November 2024, we began offering users in the European Union, European Economic Area, and Switzerland who elect to continue using our services free-of-charge, supported by ads, an option to see less personalized ads (LPA), which are less relevant and effective than our premium ad offerings. In April 2025, the European Commission issued a final decision that our ""subscription for no ads"" model does not comply with such requirements. We made significant modifications to LPA since the European Commission issued its final decision. We have appealed the European Commission's decision but further modifications to our model may be imposed during the appeal process, which could result in a materially worse user experience for European users and a significant impact to our European business and revenue. In addition, mobile operating system and browser providers, such as Apple and Google, have implemented product changes and/or announced plans to limit the ability of websites and application developers to collect and use these signals to target and measure advertising.",SUPPORTED
+"What was the total revenue for the year ended December 31, 2025?",$200.97 billion. [Source: Item 7 - MD&A / META_income_statement.csv],"The total revenue for the year ended December 31, 2025, was $200,966 million.",1.0,"META's Revenue as of/for the fiscal year ending December 31, 2025 was $200,966 million.",SUPPORTED
+By what percentage did total revenue increase in 2025 compared to 2024?,22%. [Source: Item 7 - MD&A],The total revenue increased by 22% in 2025 compared to 2024.,3.0,"72
+
+
+Revenue
+
+The following table sets forth our revenue by source and by segment:
+
+ Year Ended December 31,
+
+ 2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Advertising$196,175 $160,633 $131,948 22 %22 %
+
+Other revenue2,584 1,722 1,058 50 %63 %
+
+Family of Apps198,759 162,355 133,006 22 %22 %
+
+Reality Labs2,207 2,146 1,896 3 %13 %
+
+Total revenue$200,966 $164,501 $134,902 22 %22 %
+
+Family of Apps
+
+FoA revenue in 2025 increased $36.40 billion, or 22%, compared to 2024. The increase was almost entirely driven by advertising revenue. Advertising
+
+Advertising revenue in 2025 increased $35.54 billion, or 22%, compared to 2024 due to increases in ad impressions delivered and average price per ad. In 2025, ad impressions delivered increased by 12%, as compared with an increase of 11% in 2024, year-over-year. Ad impressions delivered during 2025 grew in all regions, especially in Asia-Pacific, which was driven by increases in users and their engagement on our products. In 2025, the average price per ad increased by 9%, as compared with an increase of 10% in 2024, year-over-year. The increase in average price per ad in 2025 was driven by an increase in advertising demand, which we believe is mostly due to ongoing improvements to our ad performance from our ad targeting and measurement tools. This increase was partially offset by a higher number of ad impressions delivered, especially in geographies and in products, such as Reels, that monetize at lower rates.",SUPPORTED
+What was the income from operations for 2025?,$83.28 billion. [Source: Item 7 - MD&A],The income from operations for 2025 was $83.28 billion.,1.0,"Income from operations for 2025 was $83.28 billion, an increase of $13.90 billion, or 20%, compared to 2024, driven by an increase in advertising revenue, partially offset by an increase in costs and expenses. The increase in costs and expenses was mainly due to increases in employee compensation and infrastructure costs. Consolidated and Segment Results
+
+We report our financial results for our two reportable segments: Family of Apps (FoA) and Reality Labs (RL). FoA includes Facebook, Instagram, Messenger, WhatsApp, and other services. RL includes our virtual and augmented reality related consumer hardware, software, and content. Family of AppsReality LabsTotal
+
+Year EndedDecember 31,Year EndedDecember 31,Year EndedDecember 31,
+
+20252024% change20252024% change20252024% change
+
+(in millions, except percentages)
+
+Revenue$198,759$162,35522%$2,207$2,1463%$200,966$164,50122%
+
+Costs and expenses96,29075,24628%21,40019,8758%117,69095,12124%
+
+Income (loss) from operations$102,469$87,10918%$(19,193)$(17,729)(8)%$83,276$69,38020%
+
+Operating margin52 %54 %(870)%(826)%41 %42 %
+
+•Net income was $60.46 billion, with diluted earnings per share (EPS) of $23.49 for the year ended December 31, 2025. •Capital expenditures, including principal payments on finance leases, were $72.22 billion for the year ended December 31, 2025. •Share repurchases of our Class A common stock were $26.26 billion and total dividend and dividend equivalent payments were $5.32 billion for the year ended December 31, 2025. •Cash, cash equivalents, and marketable securities were $81.59 billion as of December 31, 2025. •Long-term debt was $58.74 billion as of December 31, 2025. •Effective tax rate was 30% for the year ended December 31, 2025. This includes the effects of the implementation of the One Big Beautiful Bill Act during the third quarter of 2025.",SUPPORTED
+"What was the net income for the year ended December 31, 2025?",$60.46 billion. [Source: Item 7 - MD&A / META_cash_flow.csv],"The net income for the year ended December 31, 2025 was $60,458 million.",3.0,"For a discussion of the year ended December 31, 2024 compared to the year ended December 31, 2023, please refer to Part II, Item 7, ""Management's Discussion and Analysis of Financial Condition and Results of Operations"" in our Annual Report on Form 10-K for the year ended December 31, 2024. The following table sets forth our consolidated statements of income data (in millions):
+
+Year Ended December 31,
+
+202520242023
+
+Revenue$200,966 $164,501 $134,902 
+
+Costs and expenses: 
+
+Cost of revenue36,175 30,161 25,959 
+
+Research and development57,372 43,873 38,483 
+
+Marketing and sales11,991 11,347 12,301 
+
+General and administrative12,152 9,740 11,408 
+
+Total costs and expenses117,690 95,121 88,151 
+
+Income from operations83,276 69,380 46,751 
+
+Interest and other income, net2,656 1,283 677 
+
+Income before provision for income taxes85,932 70,663 47,428 
+
+Provision for income taxes25,474 8,303 8,330 
+
+Net income$60,458 $62,360 $39,098 
+
+The following table sets forth our consolidated statements of income data (as a percentage of revenue)(1):
+
+Year Ended December 31,
+
+202520242023
+
+Revenue100 %100 %100 %
+
+Costs and expenses:
+
+Cost of revenue18 18 19 
+
+Research and development29 27 29 
+
+Marketing and sales6 7 9 
+
+General and administrative6 6 8 
+
+Total costs and expenses59 58 65 
+
+Income from operations41 42 35 
+
+Interest and other income, net1 1 1 
+
+Income before provision for income taxes43 43 35 
+
+Provision for income taxes13 5 6 
+
+Net income30 %38 %29 %
+
+_________________________
+
+(1)Percentages have been rounded for presentation purposes and may differ from unrounded results.",SUPPORTED
+What was the diluted earnings per share (EPS) for 2025?,$23.49. [Source: Item 7 - MD&A],The diluted earnings per share (EPS) for 2025 was $23.49 per share.,1.0,"META's Diluted (in dollars per share) as of/for the fiscal year ending December 31, 2025 was $23.49 per share.",SUPPORTED
+"How much were capital expenditures for the year ended December 31, 2025?",$72.22 billion. [Source: Item 7 - MD&A],"Capital expenditures for the year ended December 31, 2025, were $72.22 billion.",2.0,"These increases were partially offset by $72.22 billion of capital expenditures, which includes purchases of property and equipment and principal payments on finance leases; $31.57 billion of capital returns for repurchases of our Class A common stock and payments of dividends and dividend equivalents; $18.40 billion of taxes paid related to net share settlement of employee restricted stock unit (RSU) awards; and $18.33 billion of purchases of non-marketable equity investments. The following table presents our cash flows (in millions):
+
+Year Ended December 31,
+
+202520242023
+
+Net cash provided by operating activities$115,800 $91,328 $71,113 
+
+Net cash used in investing activities$(102,003)$(47,150)$(24,495)
+
+Net cash used in financing activities$(20,370)$(40,781)$(19,500)
+
+Cash Provided by Operating Activities
+
+Cash provided by operating activities during 2025 mostly consisted of $60.46 billion net income adjusted for certain non-cash items, such as $20.43 billion of share-based compensation expense, $18.74 billion of deferred income taxes, and $18.62 billion of depreciation and amortization expense. The increase in cash flows from operating activities during 2025 compared to 2024, was primarily due to an increase in cash collections from our customers driven by the increase in revenue and lower cash paid for income taxes, partially offset by higher operational spending. Cash Used in Investing Activities
+
+Cash used in investing activities during 2025 mostly consisted of $69.69 billion of purchases of property and equipment as we continued to invest in servers, data centers, and network infrastructure, and $18.33 billion of purchases of non-marketable equity investments, and $10.05 billion of net purchases of marketable securities.",SUPPORTED
+What was the total amount spent on share repurchases of Class A common stock in 2025?,$26.26 billion. [Source: Item 7 - MD&A],The total amount spent on share repurchases of Class A common stock in 2025 was $26.26 billion.,3.0,"These operating and finance leases will commence between 2026 and 2030 with lease terms of greater than one year to 30 years. We also have $131.05 billion of contractual commitments as of December 31, 2025, mostly related to third-party cloud capacity arrangements and our continued investments in servers and network infrastructure, data centers, and consumer hardware products in Reality Labs with $30.63 billion due in 2026. Long-term Debt
+
+As of December 31, 2025, we had outstanding long-term debt in the form of senior unsecured notes for an aggregate principal amount of $59.0 billion, which mature from 2027 through 2064. Short-term and long-term future interest payments obligations as of December 31, 2025 were $2.98 billion and $56.74 billion, respectively. Capital Return Program
+
+Share Repurchase
+
+Our board of directors has authorized a share repurchase program of our Class A common stock, which commenced in January 2017 and does not have an expiration date. In 2025, we repurchased and subsequently retired 40 million shares of our Class A common stock for an aggregate amount of $26.26 billion. As of December 31, 2025, $25.03 billion remained available and authorized for repurchases. The timing and actual number of shares repurchased under the repurchase program depend on a variety of factors, including price, general business and market conditions, and other investment opportunities. Shares may be repurchased through open market purchases or privately negotiated transactions, including through the use of trading plans intended to qualify under Rule 10b5-1 under the Securities Exchange Act of 1934, as amended.",SUPPORTED
+"What was the effective tax rate for the year ended December 31, 2025?",30%. [Source: Item 7 - MD&A],"The effective tax rate for the year ended December 31, 2025 was 30%.",2.0,"Provision for income taxes
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Provision for income taxes$25,474 $8,303 $8,330 207 %— %
+
+Effective tax rate30 %12 %18 %
+
+On July 4, 2025, the One Big Beautiful Bill Act (OBBBA) was enacted, introducing several significant U.S. income tax provisions that reduced our U.S. federal cash tax payments for the remainder of 2025 and future years. The provisions include the immediate expensing of domestic research and development costs and certain capital expenditures beginning in 2025, as well as an enhanced deduction for foreign-derived intangible income effective in 2026. The benefits from these provisions are limited by the 15% Corporate Alternative Minimum Tax (CAMT). As a result, we recorded a $15.93 billion charge in the third quarter of 2025, of which $14.03 billion was a valuation allowance against our U.S. federal deferred tax assets as of the enactment date of OBBBA, and the remaining was mostly related to the reduction of the benefit of the foreign-derived intangible income deduction. In determining the valuation allowance, our accounting policy incorporates the expected impact of future years’ CAMT in assessing the realizability of our deferred tax assets. Our provision for income taxes in 2025 increased $17.17 billion or 207% compared to 2024, primarily due to an increase in the effective tax rate. Our effective tax rate in 2025 increased compared to 2024, mostly due to the effects of OBBBA. Effective Tax Rate Items.",SUPPORTED
+What was the Family daily active people (DAP) on average for December 2025?,3.58 billion. [Source: Item 7 - MD&A],The Family daily active people (DAP) on average for December 2025 was 3.58 billion.,1.0,"Absent the valuation allowance charge as of the enactment date, our 2025 effective tax rate would have decreased by 17 percentage points to 13%. •Headcount was 78,865 as of December 31, 2025, an increase of 6% year-over-year. Family of Apps Metrics
+
+•Family daily active people (DAP) was 3.58 billion on average for December 2025, an increase of 7% year-over-year. •Ad impressions delivered across our Family of Apps increased by 12% year-over-year in 2025. •Average price per ad increased by 9% year-over-year in 2025. Developments in Advertising
+
+Substantially all of our revenue is currently generated from advertising on Facebook and Instagram. We rely on targeting and measurement tools that incorporate data signals from user activity on websites and services that we do not control, as well as signals generated within our products, in order to deliver relevant and effective ads to our users. Our advertising revenue has been, and we expect will continue to be, adversely affected by reduced marketer spending as a result of limitations on our ad targeting and measurement tools arising from changes to the regulatory environment and third-party mobile operating systems and browsers. In particular, legislative and regulatory developments such as the General Data Protection Regulation, including its evolving interpretation through decisions of the Court of Justice of the European Union, ePrivacy Directive, European Digital Services Act, Digital Markets Act, and U.S.",SUPPORTED
+By what percentage did ad impressions delivered across the Family of Apps increase in 2025?,12%. [Source: Item 7 - MD&A],The ad impressions delivered across the Family of Apps increased by 12% in 2025.,1.0,"Absent the valuation allowance charge as of the enactment date, our 2025 effective tax rate would have decreased by 17 percentage points to 13%. •Headcount was 78,865 as of December 31, 2025, an increase of 6% year-over-year. Family of Apps Metrics
+
+•Family daily active people (DAP) was 3.58 billion on average for December 2025, an increase of 7% year-over-year. •Ad impressions delivered across our Family of Apps increased by 12% year-over-year in 2025. •Average price per ad increased by 9% year-over-year in 2025. Developments in Advertising
+
+Substantially all of our revenue is currently generated from advertising on Facebook and Instagram. We rely on targeting and measurement tools that incorporate data signals from user activity on websites and services that we do not control, as well as signals generated within our products, in order to deliver relevant and effective ads to our users. Our advertising revenue has been, and we expect will continue to be, adversely affected by reduced marketer spending as a result of limitations on our ad targeting and measurement tools arising from changes to the regulatory environment and third-party mobile operating systems and browsers. In particular, legislative and regulatory developments such as the General Data Protection Regulation, including its evolving interpretation through decisions of the Court of Justice of the European Union, ePrivacy Directive, European Digital Services Act, Digital Markets Act, and U.S.",SUPPORTED
+By what percentage did the average price per ad increase in 2025?,9%. [Source: Item 7 - MD&A],The average price per ad increased by 9% in 2025.,2.0,"Absent the valuation allowance charge as of the enactment date, our 2025 effective tax rate would have decreased by 17 percentage points to 13%. •Headcount was 78,865 as of December 31, 2025, an increase of 6% year-over-year. Family of Apps Metrics
+
+•Family daily active people (DAP) was 3.58 billion on average for December 2025, an increase of 7% year-over-year. •Ad impressions delivered across our Family of Apps increased by 12% year-over-year in 2025. •Average price per ad increased by 9% year-over-year in 2025. Developments in Advertising
+
+Substantially all of our revenue is currently generated from advertising on Facebook and Instagram. We rely on targeting and measurement tools that incorporate data signals from user activity on websites and services that we do not control, as well as signals generated within our products, in order to deliver relevant and effective ads to our users. Our advertising revenue has been, and we expect will continue to be, adversely affected by reduced marketer spending as a result of limitations on our ad targeting and measurement tools arising from changes to the regulatory environment and third-party mobile operating systems and browsers. In particular, legislative and regulatory developments such as the General Data Protection Regulation, including its evolving interpretation through decisions of the Court of Justice of the European Union, ePrivacy Directive, European Digital Services Act, Digital Markets Act, and U.S.",SUPPORTED
+What major legislative act enacted in July 2025 significantly impacted the effective tax rate?,The One Big Beautiful Bill Act (OBBBA). [Source: Item 7 - MD&A],"The One Big Beautiful Bill Act (OBBBA) enacted on July 4, 2025, significantly impacted the effective tax rate.",1.0,"Provision for income taxes
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Provision for income taxes$25,474 $8,303 $8,330 207 %— %
+
+Effective tax rate30 %12 %18 %
+
+On July 4, 2025, the One Big Beautiful Bill Act (OBBBA) was enacted, introducing several significant U.S. income tax provisions that reduced our U.S. federal cash tax payments for the remainder of 2025 and future years. The provisions include the immediate expensing of domestic research and development costs and certain capital expenditures beginning in 2025, as well as an enhanced deduction for foreign-derived intangible income effective in 2026. The benefits from these provisions are limited by the 15% Corporate Alternative Minimum Tax (CAMT). As a result, we recorded a $15.93 billion charge in the third quarter of 2025, of which $14.03 billion was a valuation allowance against our U.S. federal deferred tax assets as of the enactment date of OBBBA, and the remaining was mostly related to the reduction of the benefit of the foreign-derived intangible income deduction. In determining the valuation allowance, our accounting policy incorporates the expected impact of future years’ CAMT in assessing the realizability of our deferred tax assets. Our provision for income taxes in 2025 increased $17.17 billion or 207% compared to 2024, primarily due to an increase in the effective tax rate. Our effective tax rate in 2025 increased compared to 2024, mostly due to the effects of OBBBA. Effective Tax Rate Items.",SUPPORTED
+By how much did investments in Reality Labs reduce overall operating profit in 2025?,Approximately $19.19 billion. [Source: Item 7 - MD&A],The investments in Reality Labs reduced overall operating profit in 2025 by approximately $19.19 billion.,2.0,"We are also continuing to increase our investments in new platforms and technologies, including as part of our VR, Horizon, and wearables efforts. Some of these investments, particularly our significant investments in Reality Labs, have generated only limited revenue and reduced our operating margin and profitability, and we expect the adverse financial impact of such investments to continue for the foreseeable future. For example, our investments in Reality Labs reduced our 2025 overall operating profit by approximately $19.19 billion, and we expect our 2026 Reality Labs operating losses to remain similar to 2025. If our investments are not successful longer-term, our business and financial performance will be harmed. Our ability to support these investments is dependent on generating sufficient profits from other areas of our business. From time to time we may also seek to raise additional capital through debt, equity, or other financing arrangements to support our business operations, strategic initiatives, or other corporate purposes. Such financings may not be available on favorable terms or at all. The incurrence of additional debt also results in increased fixed obligations and interest expense, while the issuance of additional equity securities results in dilution to our stockholders. If we are unable to obtain adequate financing when needed, our ability to finance our business operations and initiatives could be adversely affected.",SUPPORTED
+Which region experienced a 24% year-over-year increase in revenue in 2025?,Europe. [Source: Item 7 - MD&A],I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What was the annual worldwide Average Revenue Per Person (ARPP) in 2025?,$57.03. [Source: Item 7 - MD&A],The annual worldwide Average Revenue Per Person (ARPP) in 2025 was $57.03.,1.0,"At our scale, it is very difficult to attribute multiple user accounts within and across products to individual people, and it is possible that the actual numbers of unique people using our products may vary significantly from our estimates, potentially beyond our estimated error margins. For additional information, see the section entitled ""Limitations of Key Metrics and Other Data"" in this Annual Report on Form 10-K. Worldwide DAP increased 7% to 3.58 billion on average during December 2025 from 3.35 billion during December 2024. 65
+
+
+•Average Revenue Per Person (ARPP). Our Family of Apps (FoA) revenue represents the substantial majority of our total revenue. We define ARPP as our FoA revenue during a given quarter, divided by the average of the number of DAP at the beginning and end of the quarter. ARPP:$12.33$11.20$11.89$12.29$14.25$12.36$13.65$14.46$16.56
+
+Note: We updated our definition of ARPP beginning in the first quarter of 2024 and have recast ARPP in prior periods for comparative purposes. Our annual worldwide ARPP in 2025, which represents the sum of quarterly ARPP during such period, was $57.03, an increase of 15% from 2024. 66
+
+
+Trends in Our Ad Impressions and Average Price Per Ad
+
+•Ad Impressions. Our advertising revenue is generated by displaying ad products on Facebook, Instagram, Messenger, and third-party mobile applications. Impressions are considered delivered when an ad is displayed to a user.",SUPPORTED
+What was the total advertising revenue for the Family of Apps in 2025?,$196.175 billion. [Source: Item 7 - MD&A / META_income_statement.csv],"The total advertising revenue for the Family of Apps in 2025 was $196,175 million.",1.0,"META's Advertising - Family of Apps as of/for the fiscal year ending December 31, 2025 was $196,175 million.",SUPPORTED
+How much was Other revenue for the Family of Apps in 2025?,$2.584 billion. [Source: Item 7 - MD&A / META_income_statement.csv],"The Other revenue for the Family of Apps in 2025 was $2,584 million.",1.0,"META's Other revenue - Family of Apps as of/for the fiscal year ending December 31, 2025 was $2,584 million.",SUPPORTED
+What was the total Reality Labs (RL) revenue in 2025?,$2.207 billion. [Source: Item 7 - MD&A],"The total Reality Labs (RL) revenue in 2025 was $2,207 million.",2.0,"Income from operations for 2025 was $83.28 billion, an increase of $13.90 billion, or 20%, compared to 2024, driven by an increase in advertising revenue, partially offset by an increase in costs and expenses. The increase in costs and expenses was mainly due to increases in employee compensation and infrastructure costs. Consolidated and Segment Results
+
+We report our financial results for our two reportable segments: Family of Apps (FoA) and Reality Labs (RL). FoA includes Facebook, Instagram, Messenger, WhatsApp, and other services. RL includes our virtual and augmented reality related consumer hardware, software, and content. Family of AppsReality LabsTotal
+
+Year EndedDecember 31,Year EndedDecember 31,Year EndedDecember 31,
+
+20252024% change20252024% change20252024% change
+
+(in millions, except percentages)
+
+Revenue$198,759$162,35522%$2,207$2,1463%$200,966$164,50122%
+
+Costs and expenses96,29075,24628%21,40019,8758%117,69095,12124%
+
+Income (loss) from operations$102,469$87,10918%$(19,193)$(17,729)(8)%$83,276$69,38020%
+
+Operating margin52 %54 %(870)%(826)%41 %42 %
+
+•Net income was $60.46 billion, with diluted earnings per share (EPS) of $23.49 for the year ended December 31, 2025. •Capital expenditures, including principal payments on finance leases, were $72.22 billion for the year ended December 31, 2025. •Share repurchases of our Class A common stock were $26.26 billion and total dividend and dividend equivalent payments were $5.32 billion for the year ended December 31, 2025. •Cash, cash equivalents, and marketable securities were $81.59 billion as of December 31, 2025. •Long-term debt was $58.74 billion as of December 31, 2025. •Effective tax rate was 30% for the year ended December 31, 2025. This includes the effects of the implementation of the One Big Beautiful Bill Act during the third quarter of 2025.",SUPPORTED
+Which business vertical was the largest contributor to the increase in advertising revenue in 2025?,The online commerce vertical. [Source: Item 7 - MD&A],The online commerce vertical was the largest contributor to the increase in advertising revenue in 2025.,1.0,"Other factors are discussed in the section entitled ""—Executive Overview of Full Year 2025 Results."" In addition, the online commerce vertical was the largest contributor to the increase in advertising revenue in 2025 compared to 2024. We anticipate that future advertising revenue will be driven by a combination of price and ad impressions delivered. Other revenue
+
+FoA other revenue in 2025 increased $862 million, or 50%, compared to 2024. The increase was mostly driven by paid messaging from WhatsApp and Meta Verified subscriptions. Reality Labs
+
+RL revenue in 2025 increased $61 million, or 3%, compared to 2024. The increase was driven by an increase in sales of AI glasses, partially offset by a decrease in Meta Quest sales. Revenue Seasonality
+
+Revenue is traditionally seasonally strong in the fourth quarter of each year due in part to seasonal holiday demand. We believe that this seasonality in both advertising revenue and RL consumer hardware sales affects our quarterly results, which generally reflect significant growth in revenue between the third and fourth quarters and a decline between the fourth and subsequent first quarters. For instance, our total revenue increased 17%, 19%, and 17% between the third and fourth quarters of 2025, 2024, and 2023, respectively, while total revenue for the first quarters of 2025, 2024, and 2023 declined 13%, 9%, and 11% compared to the fourth quarters of 2024, 2023, and 2022, respectively.",SUPPORTED
+What primarily drove the increase in Other revenue for the Family of Apps in 2025?,Paid messaging from WhatsApp and Meta Verified subscriptions. [Source: Item 7 - MD&A],The increase in Other revenue for the Family of Apps in 2025 was primarily driven by paid messaging from WhatsApp and Meta Verified subscriptions.,1.0,"Other factors are discussed in the section entitled ""—Executive Overview of Full Year 2025 Results."" In addition, the online commerce vertical was the largest contributor to the increase in advertising revenue in 2025 compared to 2024. We anticipate that future advertising revenue will be driven by a combination of price and ad impressions delivered. Other revenue
+
+FoA other revenue in 2025 increased $862 million, or 50%, compared to 2024. The increase was mostly driven by paid messaging from WhatsApp and Meta Verified subscriptions. Reality Labs
+
+RL revenue in 2025 increased $61 million, or 3%, compared to 2024. The increase was driven by an increase in sales of AI glasses, partially offset by a decrease in Meta Quest sales. Revenue Seasonality
+
+Revenue is traditionally seasonally strong in the fourth quarter of each year due in part to seasonal holiday demand. We believe that this seasonality in both advertising revenue and RL consumer hardware sales affects our quarterly results, which generally reflect significant growth in revenue between the third and fourth quarters and a decline between the fourth and subsequent first quarters. For instance, our total revenue increased 17%, 19%, and 17% between the third and fourth quarters of 2025, 2024, and 2023, respectively, while total revenue for the first quarters of 2025, 2024, and 2023 declined 13%, 9%, and 11% compared to the fourth quarters of 2024, 2023, and 2022, respectively.",SUPPORTED
+By how much did the cost of revenue increase in 2025 compared to 2024?,$6.01 billion (20%). [Source: Item 7 - MD&A],The cost of revenue increased by $6.01 billion in 2025 compared to 2024.,3.0,"73
+
+
+Foreign Exchange Impact on Revenue 
+
+Changes in foreign exchange rates had an unfavorable impact on our revenue in the full year 2025 compared to the same period in 2024. To calculate revenue on a constant currency basis, we translated revenue using the prior year's monthly exchange rates for our settlement or billing currencies other than the U.S. dollar. Using these constant rates for full year 2025, our total revenue and advertising revenue would have been $201.38 billion and $196.60 billion, which were $418 million and $420 million higher than actual total revenue and advertising revenue, respectively. Cost of revenue
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Cost of revenue$36,175 $30,161 $25,959 20 %16 %
+
+Percentage of revenue18 %18 %19 %
+
+Cost of revenue in 2025 increased $6.01 billion, or 20%, compared to 2024. The increase was mainly due to higher operational expenses related to our data centers and technical infrastructure, which included decreases in the depreciation growth rate due to an extension in the useful lives of servers and network assets, effective January 1, 2025. To a lesser extent, higher costs associated with partner arrangements also contributed to the increase.",SUPPORTED
+What was the total research and development expense in 2025?,$57.372 billion. [Source: Item 7 - MD&A],"The total research and development expense in 2025 was $57,372 million.",2.0,"See Note 1 — Summary of Significant Accounting Policies in the notes to the consolidated financial statements included in Part II, Item 8, ""Financial Statements and Supplementary Data"" of this Annual Report on Form 10-K for additional information regarding changes in the estimated useful life of our servers and network assets. Research and development
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Research and development$57,372 $43,873 $38,483 31 %14 %
+
+Percentage of revenue29 %27 %29 %
+
+Research and development expenses in 2025 increased $13.50 billion, or 31%, compared to 2024. The increase was mostly due to higher employee compensation and infrastructure costs related to research and development, including our AI initiatives. The higher employee compensation was primarily from an 8% growth in employee headcount from 2024 to 2025 in engineering and other technical functions and an increase in share-based compensation expense. Marketing and sales
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Marketing and sales$11,991 $11,347 $12,301 6 %(8)%
+
+Percentage of revenue6 %7 %9 %
+
+Marketing and sales expenses in 2025 increased $644 million, or 6%, compared to 2024. The increase was mainly due to higher professional services related to our ongoing platform integrity efforts.",SUPPORTED
+What drove the 31% increase in research and development expenses in 2025?,"Higher employee compensation and infrastructure costs related to R&D, including AI initiatives. [Source: Item 7 - MD&A]","The 31% increase in research and development expenses in 2025 was driven by higher employee compensation and infrastructure costs related to research and development, including AI initiatives. The higher employee compensation was primarily from an 8% growth in employee headcount from 2024 to 2025 in engineering and other technical functions and an increase in share-based compensation expense.",1.0,"See Note 1 — Summary of Significant Accounting Policies in the notes to the consolidated financial statements included in Part II, Item 8, ""Financial Statements and Supplementary Data"" of this Annual Report on Form 10-K for additional information regarding changes in the estimated useful life of our servers and network assets. Research and development
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Research and development$57,372 $43,873 $38,483 31 %14 %
+
+Percentage of revenue29 %27 %29 %
+
+Research and development expenses in 2025 increased $13.50 billion, or 31%, compared to 2024. The increase was mostly due to higher employee compensation and infrastructure costs related to research and development, including our AI initiatives. The higher employee compensation was primarily from an 8% growth in employee headcount from 2024 to 2025 in engineering and other technical functions and an increase in share-based compensation expense. Marketing and sales
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Marketing and sales$11,991 $11,347 $12,301 6 %(8)%
+
+Percentage of revenue6 %7 %9 %
+
+Marketing and sales expenses in 2025 increased $644 million, or 6%, compared to 2024. The increase was mainly due to higher professional services related to our ongoing platform integrity efforts.",SUPPORTED
+What was the total marketing and sales expense in 2025?,$11.991 billion. [Source: Item 7 - MD&A],"The total marketing and sales expense in 2025 was $11,991 million.",2.0,"META's Marketing and sales as of/for the fiscal year ending December 31, 2025 was $11,991 million.",SUPPORTED
+What was the total general and administrative expense in 2025?,$12.152 billion. [Source: Item 7 - MD&A],"The total general and administrative expense in 2025 was $12,152 million.",1.0,"74
+
+
+General and administrative
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+General and administrative$12,152 $9,740 $11,408 25 %(15)%
+
+Percentage of revenue6 %6 %8 %
+
+General and administrative expenses in 2025 increased $2.41 billion, or 25%, compared to 2024. The increase was mainly due to higher legal-related costs, which included lapping of a $1.55 billion decrease in accrued losses for certain legal proceedings that benefited the prior year. See Note 11 — Commitments and Contingencies in the notes to the consolidated financial statements included in Part II, Item 8, ""Financial Statements and Supplementary Data"" of this Annual Report on Form 10-K for additional information regarding legal-related costs. Segment profitability
+
+The following table sets forth income (loss) from operations by segment:
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Family of Apps$102,469 $87,109 $62,871 18 %39 %
+
+Reality Labs(19,193)(17,729)(16,120)(8)%(10)%
+
+Total income from operations$83,276 $69,380 $46,751 20 %48 %
+
+Family of Apps
+
+FoA income from operations in 2025 increased $15.36 billion, or 18%, compared to 2024. The increase in FoA income from operations was driven by higher advertising revenue which was partially offset by an increase in costs and expenses. The increase in costs and expenses was primarily due to increases in employee compensation, infrastructure costs, costs associated with partner arrangements, and legal-related costs.",SUPPORTED
+What primarily caused the 25% increase in general and administrative expenses in 2025?,"Higher legal-related costs, including the lapping of a $1.55 billion decrease in accrued losses for legal proceedings in the prior year. [Source: Item 7 - MD&A]","The primary cause of the 25% increase in general and administrative expenses in 2025 was higher legal-related costs, which included the lapping of a $1.55 billion decrease in accrued losses for certain legal proceedings that benefited the prior year.",1.0,"74
+
+
+General and administrative
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+General and administrative$12,152 $9,740 $11,408 25 %(15)%
+
+Percentage of revenue6 %6 %8 %
+
+General and administrative expenses in 2025 increased $2.41 billion, or 25%, compared to 2024. The increase was mainly due to higher legal-related costs, which included lapping of a $1.55 billion decrease in accrued losses for certain legal proceedings that benefited the prior year. See Note 11 — Commitments and Contingencies in the notes to the consolidated financial statements included in Part II, Item 8, ""Financial Statements and Supplementary Data"" of this Annual Report on Form 10-K for additional information regarding legal-related costs. Segment profitability
+
+The following table sets forth income (loss) from operations by segment:
+
+Year Ended December 31,
+
+2025202420232025 vs 2024 % change2024 vs 2023 % change
+
+(in millions, except percentages)
+
+Family of Apps$102,469 $87,109 $62,871 18 %39 %
+
+Reality Labs(19,193)(17,729)(16,120)(8)%(10)%
+
+Total income from operations$83,276 $69,380 $46,751 20 %48 %
+
+Family of Apps
+
+FoA income from operations in 2025 increased $15.36 billion, or 18%, compared to 2024. The increase in FoA income from operations was driven by higher advertising revenue which was partially offset by an increase in costs and expenses. The increase in costs and expenses was primarily due to increases in employee compensation, infrastructure costs, costs associated with partner arrangements, and legal-related costs.",SUPPORTED
+How much net cash was provided by operating activities in 2025?,$115.80 billion. [Source: Item 7 - MD&A / META_cash_flow.csv],"The net cash provided by operating activities in 2025 was $115,800 million.",2.0,"The following is a reconciliation of FCF to the most comparable GAAP measure, net cash provided by operating activities (in millions):
+
+Year Ended December 31,
+
+202520242023
+
+Net cash provided by operating activities$115,800 $91,328 $71,113 
+
+Purchases of property and equipment(69,691)(37,256)(27,045)
+
+Principal payments on finance leases(2,524)(1,969)(1,058)
+
+Free cash flow$43,585 $52,103 $43,010 
+
+78
+
+
+Material Cash Requirements
+
+We currently anticipate that our available funds and cash flow from operations and financing activities will be sufficient to meet our operational cash needs and fund our cash commitments for investing and financing activities, including investments in infrastructure and AI initiatives, as well as any return of capital to stockholders over the next 12 months and thereafter for the foreseeable future. We have increased investments in infrastructure and AI initiatives and expect to continue to do so. From time to time we may also seek to raise additional capital through debt, equity, or other financing arrangements. We continuously evaluate our liquidity and capital resources, including our access to external capital, to ensure we can finance our future capital requirements. Leases and Contractual Commitments
+
+Our operating and finance leases include data centers, offices, and certain network infrastructure. In addition to lease liabilities included in our consolidated balance sheets, we have leases that have not yet commenced, with total lease obligations of approximately $103.77 billion, mostly for data centers, colocations, and network infrastructure, as of December 31, 2025.",SUPPORTED
+How much cash was used in investing activities in 2025?,$102.003 billion. [Source: Item 7 - MD&A],"The cash used in investing activities in 2025 was $102,003 million.",2.0,"META's Net cash used in investing activities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $102,003 million.",SUPPORTED
+How much cash was used in financing activities in 2025?,$20.370 billion. [Source: Item 7 - MD&A],"The cash used in financing activities in 2025 was $20,370 million.",2.0,"META's Net cash used in financing activities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $20,370 million.",SUPPORTED
+"What was the total free cash flow for the year ended December 31, 2025?",$43.585 billion. [Source: Item 7 - MD&A],I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+"What were the total cash, cash equivalents, and marketable securities as of December 31, 2025?",$81.59 billion. [Source: Item 7 - MD&A],"To find the total cash, cash equivalents, and marketable securities as of December 31, 2025, we need to look for a passage that explicitly states this information. 
+
+Passage 1 and Passage 2 mention ""cash, cash equivalents, and restricted cash equivalents"" but do not include marketable securities. Passage 3 provides information on restricted cash equivalents but does not provide the total cash, cash equivalents, and marketable securities.
+
+Since none of the passages explicitly state the total cash, cash equivalents, and marketable securities as of December 31, 2025, I cannot find this information in the provided passages.",,,RETRIEVAL_FAILURE
+"What was the carrying value of Cash and cash equivalents as of December 31, 2025?",$35.873 billion. [Source: META_balance_sheet.csv],"The carrying value of Cash and cash equivalents as of December 31, 2025 was $39,100 million.",1.0,"META's Cash, cash equivalents, and restricted cash equivalents at end of the period as of/for the fiscal year ending December 31, 2025 was $39,100 million.",SUPPORTED
+"What was the value of Current Marketable Securities as of December 31, 2025?",$45.719 billion. [Source: META_balance_sheet.csv],"The value of Current Marketable Securities as of December 31, 2025 was $45,719 million.",3.0,"META's Marketable securities as of/for the fiscal year ending December 31, 2025 was $45,719 million.",SUPPORTED
+"How much was paid in dividends and dividend equivalents for the year ended December 31, 2025?",$5.32 billion. [Source: Item 7 - MD&A],"The amount paid in dividends and dividend equivalents for the year ended December 31, 2025, was $5,324 million.",1.0,"META's Payments for dividends and dividend equivalents as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $5,324 million.",SUPPORTED
+"What was the outstanding long-term debt amount as of December 31, 2025?",$58.74 billion. [Source: Item 7 - MD&A],"The outstanding long-term debt amount as of December 31, 2025 was $58,744 million.",1.0,"META's Long-term debt as of/for the fiscal year ending December 31, 2025 was $58,744 million.",SUPPORTED
+What is the expected capital expenditure range for 2026?,Approximately $115 billion to $135 billion. [Source: Item 7 - MD&A],The expected capital expenditure range for 2026 is approximately $115 billion to $135 billion.,2.0,"The increase in cash used in investing activities during 2025 compared to 2024 was mostly due to increases in purchases of property and equipment and non-marketable equity investments. We anticipate making capital expenditures of approximately $115 billion to $135 billion in 2026 to support our AI efforts and core business. 77
+
+
+Cash Used in Financing Activities
+
+Cash used in financing activities during 2025 mostly consisted of $26.25 billion for repurchases of our Class A common stock, $18.40 billion of taxes paid related to net share settlement of RSUs, and $5.32 billion of payments of dividends and dividend equivalents, partially offset by $29.91 billion net proceeds from the issuance of the Notes in November 2025. The decrease in cash used in financing activities during 2025 compared to 2024, was mostly due to an increase in net proceeds from the Notes. Free Cash Flow 
+
+In addition to other financial measures presented in accordance with U.S. GAAP, we monitor free cash flow (FCF) as a non-GAAP measure to manage our business, make planning decisions, evaluate our performance, and allocate resources. We define FCF as net cash provided by operating activities reduced by purchases of property and equipment and principal payments on finance leases. We believe that FCF is one of the key financial indicators of our business performance over the long term and provides useful information regarding how cash provided by operating activities compares to the property and equipment investments required to maintain and grow our business.",SUPPORTED
+What was the revenue generated in the United States & Canada in 2025?,$78.866 billion. [Source: META_income_statement.csv],"The revenue generated in the United States & Canada in 2025 was $78,866 million.",2.0,"META's United States & Canada as of/for the fiscal year ending December 31, 2025 was $78,866 million.",SUPPORTED
+What was the revenue generated in Europe in 2025?,$46.569 billion. [Source: META_income_statement.csv],I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE

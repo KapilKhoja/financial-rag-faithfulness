@@ -1,0 +1,51 @@
+Question Number,Question,Source,ticker
+1,What were the primary drivers for NVIDIA's fiscal year 2026 revenue growth?,Revenue growth was driven by data center compute and networking platforms for accelerated computing and AI solutions [cite: 1],NVDA
+2,Which architecture represented the majority of NVIDIA's Data Center revenue in fiscal year 2026?,The Blackwell architectures represented the majority of Data Center revenue [cite: 1],NVDA
+3,What are NVIDIA's two main reportable business segments?,Compute & Networking and Graphics [cite: 1],NVDA
+4,What is the primary function of the Compute & Networking segment?,"It includes Data Center accelerated computing and networking platforms, AI solutions, software, and Automotive platforms [cite: 1]",NVDA
+5,How does NVIDIA's platform strategy create value?,"It brings together hardware, systems, software, algorithms, libraries, AI models, and services to create unique value [cite: 1]",NVDA
+6,What is the NVIDIA Rubin platform designed for?,"It is built for agentic AI and reasoning, excelling at processing multi-step problem-solving and massive long-context workflows [cite: 1]",NVDA
+7,When is the NVIDIA Rubin platform expected to commence production shipments?,It is expected to commence production shipments in the second half of fiscal year 2027 [cite: 1],NVDA
+8,Why did NVIDIA's gross margin decrease in fiscal year 2026?,The decrease was driven by a transition from Hopper HGX systems to Blackwell full-scale datacenter solutions and a $4.5 billion charge associated with H20 excess inventory and purchase obligations [cite: 1],NVDA
+9,How does NVIDIA approach its manufacturing strategy?,"NVIDIA utilizes a fabless and contracting manufacturing strategy, partnering with key suppliers like TSMC and Samsung for fabrication, assembly, testing, and packaging [cite: 1]",NVDA
+10,What does NVIDIA rely on to protect its intellectual property?,"NVIDIA relies on a combination of patents, trademarks, trade secrets, employee and third-party nondisclosure agreements, and licensing arrangements [cite: 1]",NVDA
+11,What is the primary risk associated with export controls in China?,"NVIDIA is effectively foreclosed from competing in China's data center computing market, which allows competitors to build larger ecosystems and negatively impacts NVIDIA's business [cite: 1]",NVDA
+12,How many employees did NVIDIA have as of the end of fiscal year 2026?,"Approximately 42,000 [cite: 1]",NVDA
+13,What portion of NVIDIA's employees are in technical roles?,More than 80 percent [cite: 1],NVDA
+14,What is the function of the DRIVE Hyperion platform?,"It is an end-to-end solution for the automated driving market, providing development infrastructure, high-performance computing hardware, and software [cite: 1]",NVDA
+15,What factors propel the growth of the gaming industry according to NVIDIA?,"New high production value games, rise of eSports, social connectivity, and the popularity of game streamers and creators [cite: 1]",NVDA
+16,What technology powers NVIDIA's real-time ray tracing and DLSS features?,NVIDIA RTX features ray tracing technology and AI-powered deep learning super sampling (DLSS) [cite: 1],NVDA
+17,What is NVIDIA's strategy for advancing its accelerated computing platform?,"Delivering continued performance leaps that outpace Moore’s Law by leveraging innovation across architecture, chip design, systems, interconnects, algorithms, and software [cite: 1]",NVDA
+18,What components are included in NVIDIA's Data Center infrastructure systems?,"Supercomputing platforms and servers, GPUs, CPUs, interconnects, AI and HPC software stacks, acceleration libraries, models, and training datasets [cite: 1]",NVDA
+19,What role does NVIDIA AI Enterprise play?,"It is a comprehensive suite of enterprise-grade AI software designed to simplify development and deployment of production-grade, end-to-end generative AI applications [cite: 1]",NVDA
+20,How does NVIDIA define its competitive factors?,"Performance, breadth of product offerings, access to customers and partners, software support, conformity to industry standards, manufacturing capabilities, pricing, and total system costs [cite: 1]",NVDA
+21,What specific components do NVIDIA networking offerings include?,"NVLink interconnects and switches, end-to-end platforms for InfiniBand and Ethernet, network adapters, cables, DPUs, and switch chips [cite: 1]",NVDA
+22,How does NVIDIA handle inventory provisions?,"NVIDIA charges cost of sales for inventory write-downs to the lower of cost or net realizable value, or for obsolete/excess inventory and purchase commitments [cite: 1]",NVDA
+23,What is the purpose of NVIDIA's Inception program?,To evangelize AI through partnerships with tens of thousands of startups [cite: 1],NVDA
+24,What was the revenue of the Compute & Networking segment in fiscal year 2026?,"$193,479 million [cite: 1]",NVDA
+25,What was the revenue of the Graphics segment in fiscal year 2026?,"$22,459 million [cite: 1]",NVDA
+26,What are the main risks associated with third-party suppliers?,"Lack of control over product quantity, quality, manufacturing yields, delivery schedules, and potential supply shortages [cite: 1]",NVDA
+27,How does NVIDIA mitigate supply chain risks?,"Expanding supplier relationships to build redundancy and resilience, including expansion into the U.S. and Latin America [cite: 1]",NVDA
+28,What is the purpose of the Deep Learning Institute?,Provides in-person and online training for developers to build AI and accelerated computing applications using NVIDIA platforms [cite: 1],NVDA
+29,What are the primary risks associated with international sales and operations?,"Economic and political conditions, differing legal standards for IP, currency fluctuations, trade restrictions, and catastrophic events [cite: 1]",NVDA
+30,What impact do cybersecurity threats have on NVIDIA?,"They can disrupt operations, reduce revenue, increase expenses, harm reputation, and lead to regulatory scrutiny [cite: 1]",NVDA
+31,What does NVIDIA do to protect against security incidents?,"Continuously engineer more secure products, enhance security features, develop training programs, and ensure suppliers have appropriate security measures [cite: 1]",NVDA
+32,How does NVIDIA characterize its corporate culture?,"A strong engineering culture that drives fast, harmonized product and technology innovations [cite: 1]",NVDA
+33,What is the function of the NVIDIA DRIVE stack?,An operating system for enterprise AI applications used in autonomous driving [cite: 1],NVDA
+34,What role does Omniverse play in NVIDIA's platform?,Real-time 3D design collaboration and virtual world simulation software [cite: 1],NVDA
+35,How does NVIDIA's intellectual property strategy affect its business?,"It allows partners to access technology through license and development agreements, which can enhance the reach of NVIDIA's technology [cite: 1]",NVDA
+36,What factors influence NVIDIA's ability to forecast demand?,"Product development cycles, competitor actions, economic conditions, end-use cases, and inventory levels in the channel [cite: 1]",NVDA
+37,What does the 'NVLink Fusion' initiative enable?,It enables hyperscalers and custom ASIC designers to integrate custom CPUs and XPUs with the NVIDIA platform [cite: 1],NVDA
+38,Why is the availability of energy capacity critical for NVIDIA?,Building data centers that use NVIDIA products is complex and requires significant energy; constraints in energy availability could delay deployments [cite: 1],NVDA
+39,What is the impact of U.S. export controls on NVIDIA's H200 products?,"The license requires an inspection process in the United States, and any shipment is subject to a 25% tariff upon importation into the U.S. [cite: 1]",NVDA
+40,How does NVIDIA address the 'responsible use' of AI?,NVIDIA is implementing internal policies and frameworks relating to the development and use of AI models and systems [cite: 1],NVDA
+41,What are NVIDIA's main sources of liquidity?,"Cash, cash equivalents, marketable securities, and cash generated by operations [cite: 1]",NVDA
+42,What was the total net cash provided by operating activities in fiscal year 2026?,"$102,718 million [cite: 1]",NVDA
+43,How much cash did NVIDIA spend on capital expenditures in fiscal year 2026?,$6.1 billion [cite: 1],NVDA
+44,What role does the 'NIM' play in the NVIDIA AI Enterprise suite?,It increases token throughput using industry-leading open and proprietary models [cite: 1],NVDA
+45,What does the 'NeMo' suite within AI Enterprise do?,"It is a complete solution for curating, fine-tuning, reinforcement learning, evaluating, and safeguarding domain-adapted models [cite: 1]",NVDA
+46,What does the 'AI Blueprints' tool offer?,"Pre-built, runnable templates that help enterprises build, optimize, and deploy AI agents while preserving privacy [cite: 1]",NVDA
+47,How many developers use CUDA according to the report?,Over 7.5 million developers worldwide [cite: 1],NVDA
+48,What was the turnover rate for employees in fiscal year 2026?,3.7 percent [cite: 1],NVDA
+49,What is the purpose of the 'Gain AI Act' mentioned in the 10-K?,It would restrict the Trump Administration’s ability to adapt the Biden Administration’s export control rules and could allow private U.S. persons to review licensing decisions [cite: 1],NVDA
+50,How are NVIDIA's executive officers and board members involved in corporate governance?,They are responsible for upholding the Code of Conduct and ensuring the company operates in the best interests of its shareholders [cite: 1],NVDA

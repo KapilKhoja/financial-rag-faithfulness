@@ -1,0 +1,423 @@
+MSFT's Revenue as of/for the fiscal year ending June 30, 2025 was $281,724 million.
+MSFT's Revenue as of/for the fiscal year ending June 30, 2024 was $245,122 million.
+MSFT's Revenue as of/for the fiscal year ending June 30, 2023 was $211,915 million.
+MSFT's Product as of/for the fiscal year ending June 30, 2025 was $63,946 million.
+MSFT's Product as of/for the fiscal year ending June 30, 2024 was $64,773 million.
+MSFT's Product as of/for the fiscal year ending June 30, 2023 was $64,699 million.
+MSFT's Service and Other as of/for the fiscal year ending June 30, 2025 was $217,778 million.
+MSFT's Service and Other as of/for the fiscal year ending June 30, 2024 was $180,349 million.
+MSFT's Service and Other as of/for the fiscal year ending June 30, 2023 was $147,216 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2025 was $120,810 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2024 was $106,820 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2023 was $94,151 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2025 was $106,265 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2024 was $87,464 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2023 was $72,944 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2025 was $54,649 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2024 was $50,838 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2023 was $44,820 million.
+MSFT's United States as of/for the fiscal year ending June 30, 2025 was $144,546 million.
+MSFT's United States as of/for the fiscal year ending June 30, 2024 was $124,704 million.
+MSFT's United States as of/for the fiscal year ending June 30, 2023 was $106,744 million.
+MSFT's Other Countries as of/for the fiscal year ending June 30, 2025 was $137,178 million.
+MSFT's Other Countries as of/for the fiscal year ending June 30, 2024 was $120,418 million.
+MSFT's Other Countries as of/for the fiscal year ending June 30, 2023 was $105,171 million.
+MSFT's Server Products and Cloud Services as of/for the fiscal year ending June 30, 2025 was $98,435 million.
+MSFT's Server Products and Cloud Services as of/for the fiscal year ending June 30, 2024 was $79,828 million.
+MSFT's Server Products and Cloud Services as of/for the fiscal year ending June 30, 2023 was $65,007 million.
+MSFT's Microsoft 365 Commercial Products and Cloud Services as of/for the fiscal year ending June 30, 2025 was $87,767 million.
+MSFT's Microsoft 365 Commercial Products and Cloud Services as of/for the fiscal year ending June 30, 2024 was $76,969 million.
+MSFT's Microsoft 365 Commercial Products and Cloud Services as of/for the fiscal year ending June 30, 2023 was $66,949 million.
+MSFT's Gaming as of/for the fiscal year ending June 30, 2025 was $23,455 million.
+MSFT's Gaming as of/for the fiscal year ending June 30, 2024 was $21,503 million.
+MSFT's Gaming as of/for the fiscal year ending June 30, 2023 was $15,466 million.
+MSFT's LinkedIn as of/for the fiscal year ending June 30, 2025 was $17,812 million.
+MSFT's LinkedIn as of/for the fiscal year ending June 30, 2024 was $16,372 million.
+MSFT's LinkedIn as of/for the fiscal year ending June 30, 2023 was $14,989 million.
+MSFT's Windows and Devices as of/for the fiscal year ending June 30, 2025 was $17,314 million.
+MSFT's Windows and Devices as of/for the fiscal year ending June 30, 2024 was $17,026 million.
+MSFT's Windows and Devices as of/for the fiscal year ending June 30, 2023 was $17,147 million.
+MSFT's Search and News Advertising as of/for the fiscal year ending June 30, 2025 was $13,878 million.
+MSFT's Search and News Advertising as of/for the fiscal year ending June 30, 2024 was $12,306 million.
+MSFT's Search and News Advertising as of/for the fiscal year ending June 30, 2023 was $12,125 million.
+MSFT's Dynamics Products and Cloud Services as of/for the fiscal year ending June 30, 2025 was $7,827 million.
+MSFT's Dynamics Products and Cloud Services as of/for the fiscal year ending June 30, 2024 was $6,831 million.
+MSFT's Dynamics Products and Cloud Services as of/for the fiscal year ending June 30, 2023 was $5,796 million.
+MSFT's Enterprise and Partner Services as of/for the fiscal year ending June 30, 2025 was $7,760 million.
+MSFT's Enterprise and Partner Services as of/for the fiscal year ending June 30, 2024 was $7,594 million.
+MSFT's Enterprise and Partner Services as of/for the fiscal year ending June 30, 2023 was $7,900 million.
+MSFT's Microsoft 365 Consumer Products and Cloud Services as of/for the fiscal year ending June 30, 2025 was $7,404 million.
+MSFT's Microsoft 365 Consumer Products and Cloud Services as of/for the fiscal year ending June 30, 2024 was $6,648 million.
+MSFT's Microsoft 365 Consumer Products and Cloud Services as of/for the fiscal year ending June 30, 2023 was $6,417 million.
+MSFT's Other as of/for the fiscal year ending June 30, 2025 was $72 million.
+MSFT's Other as of/for the fiscal year ending June 30, 2024 was $45 million.
+MSFT's Other as of/for the fiscal year ending June 30, 2023 was $119 million.
+MSFT's Microsoft Cloud as of/for the fiscal year ending June 30, 2025 was $168,900 million.
+MSFT's Microsoft Cloud as of/for the fiscal year ending June 30, 2024 was $137,700 million.
+MSFT's Microsoft Cloud as of/for the fiscal year ending June 30, 2023 was $111,600 million.
+MSFT's Cost of revenue as of/for the fiscal year ending June 30, 2025 was $87,831 million.
+MSFT's Cost of revenue as of/for the fiscal year ending June 30, 2024 was $74,114 million.
+MSFT's Cost of revenue as of/for the fiscal year ending June 30, 2023 was $65,863 million.
+MSFT's Product as of/for the fiscal year ending June 30, 2025 was $13,501 million.
+MSFT's Product as of/for the fiscal year ending June 30, 2024 was $15,272 million.
+MSFT's Product as of/for the fiscal year ending June 30, 2023 was $17,804 million.
+MSFT's Service and Other as of/for the fiscal year ending June 30, 2025 was $74,330 million.
+MSFT's Service and Other as of/for the fiscal year ending June 30, 2024 was $58,842 million.
+MSFT's Service and Other as of/for the fiscal year ending June 30, 2023 was $48,059 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2025 was $22,422 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2024 was $19,611 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2023 was $17,202 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2025 was $40,171 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2024 was $29,611 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2023 was $24,109 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2025 was $25,238 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2024 was $24,892 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2023 was $24,552 million.
+MSFT's Gross margin as of/for the fiscal year ending June 30, 2025 was $193,893 million.
+MSFT's Gross margin as of/for the fiscal year ending June 30, 2024 was $171,008 million.
+MSFT's Gross margin as of/for the fiscal year ending June 30, 2023 was $146,052 million.
+MSFT's Research and development as of/for the fiscal year ending June 30, 2025 was $32,488 million.
+MSFT's Research and development as of/for the fiscal year ending June 30, 2024 was $29,510 million.
+MSFT's Research and development as of/for the fiscal year ending June 30, 2023 was $27,195 million.
+MSFT's Sales and marketing as of/for the fiscal year ending June 30, 2025 was $25,654 million.
+MSFT's Sales and marketing as of/for the fiscal year ending June 30, 2024 was $24,456 million.
+MSFT's Sales and marketing as of/for the fiscal year ending June 30, 2023 was $22,759 million.
+MSFT's General and administrative as of/for the fiscal year ending June 30, 2025 was $7,223 million.
+MSFT's General and administrative as of/for the fiscal year ending June 30, 2024 was $7,609 million.
+MSFT's General and administrative as of/for the fiscal year ending June 30, 2023 was $7,575 million.
+MSFT's Operating income as of/for the fiscal year ending June 30, 2025 was $128,528 million.
+MSFT's Operating income as of/for the fiscal year ending June 30, 2024 was $109,433 million.
+MSFT's Operating income as of/for the fiscal year ending June 30, 2023 was $88,523 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2025 was $69,773 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2024 was $59,661 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2023 was $50,074 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2025 was $44,589 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2024 was $37,813 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2023 was $28,411 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2025 was $14,166 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2024 was $11,959 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2023 was $10,038 million.
+MSFT's Other income (expense), net as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $4,901 million.
+MSFT's Other income (expense), net as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $1,646 million.
+MSFT's Other income (expense), net as of/for the fiscal year ending June 30, 2023 was $788 million.
+MSFT's Income before income taxes as of/for the fiscal year ending June 30, 2025 was $123,627 million.
+MSFT's Income before income taxes as of/for the fiscal year ending June 30, 2024 was $107,787 million.
+MSFT's Income before income taxes as of/for the fiscal year ending June 30, 2023 was $89,311 million.
+MSFT's Provision for income taxes as of/for the fiscal year ending June 30, 2025 was $21,795 million.
+MSFT's Provision for income taxes as of/for the fiscal year ending June 30, 2024 was $19,651 million.
+MSFT's Provision for income taxes as of/for the fiscal year ending June 30, 2023 was $16,950 million.
+MSFT's Net income as of/for the fiscal year ending June 30, 2025 was $101,832 million.
+MSFT's Net income as of/for the fiscal year ending June 30, 2024 was $88,136 million.
+MSFT's Net income as of/for the fiscal year ending June 30, 2023 was $72,361 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2025 was $101,832 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2024 was $88,136 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2023 was $72,361 million.
+MSFT's Basic as of/for the fiscal year ending June 30, 2025 was 13.7.
+MSFT's Basic as of/for the fiscal year ending June 30, 2024 was 11.86.
+MSFT's Basic as of/for the fiscal year ending June 30, 2023 was 9.72.
+MSFT's Diluted as of/for the fiscal year ending June 30, 2025 was 13.64.
+MSFT's Diluted as of/for the fiscal year ending June 30, 2024 was 11.8.
+MSFT's Diluted as of/for the fiscal year ending June 30, 2023 was 9.68.
+MSFT's Basic as of/for the fiscal year ending June 30, 2025 was $7,433 million.
+MSFT's Basic as of/for the fiscal year ending June 30, 2024 was $7,431 million.
+MSFT's Basic as of/for the fiscal year ending June 30, 2023 was $7,446 million.
+MSFT's Diluted as of/for the fiscal year ending June 30, 2025 was $7,465 million.
+MSFT's Diluted as of/for the fiscal year ending June 30, 2024 was $7,469 million.
+MSFT's Diluted as of/for the fiscal year ending June 30, 2023 was $7,472 million.
+MSFT's Cash and cash equivalents as of/for the fiscal year ending June 30, 2025 was $30,242 million.
+MSFT's Cash and cash equivalents as of/for the fiscal year ending June 30, 2024 was $18,315 million.
+MSFT's Debt Securities - Level 2 - Commercial Paper as of/for the fiscal year ending June 30, 2025 was $9,939 million.
+MSFT's Debt Securities - Level 2 - Commercial Paper as of/for the fiscal year ending June 30, 2024 was $4,666 million.
+MSFT's Debt Securities - Level 2 - Certificates of deposit as of/for the fiscal year ending June 30, 2025 was $2,309 million.
+MSFT's Debt Securities - Level 2 - Certificates of deposit as of/for the fiscal year ending June 30, 2024 was $1,503 million.
+MSFT's Debt Securities - Level 1 - U.S. government securities as of/for the fiscal year ending June 30, 2025 was $4,742 million.
+MSFT's Debt Securities - Level 1 - U.S. government securities as of/for the fiscal year ending June 30, 2024 was $14 million.
+MSFT's Debt Securities - Level 2 - U.S. agency securities as of/for the fiscal year ending June 30, 2025 was $496 million.
+MSFT's Debt Securities - Level 2 - U.S. agency securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Foreign government bonds as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Foreign government bonds as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 3 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 3 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Municipal securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Municipal securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 3 - Municipal securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 3 - Municipal securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities as of/for the fiscal year ending June 30, 2025 was $17,486 million.
+MSFT's Debt Securities as of/for the fiscal year ending June 30, 2024 was $6,183 million.
+MSFT's Level 1 - Equity Securities as of/for the fiscal year ending June 30, 2025 was $1,045 million.
+MSFT's Level 1 - Equity Securities as of/for the fiscal year ending June 30, 2024 was $561 million.
+MSFT's Equity Securities - Other as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Equity Securities - Other as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Equity Securities as of/for the fiscal year ending June 30, 2025 was $1,045 million.
+MSFT's Equity Securities as of/for the fiscal year ending June 30, 2024 was $561 million.
+MSFT's Cash as of/for the fiscal year ending June 30, 2025 was $11,711 million.
+MSFT's Cash as of/for the fiscal year ending June 30, 2024 was $11,571 million.
+MSFT's Derivatives, net as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Derivatives, net as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Short-term investments as of/for the fiscal year ending June 30, 2025 was $64,323 million.
+MSFT's Short-term investments as of/for the fiscal year ending June 30, 2024 was $57,228 million.
+MSFT's Debt Securities - Level 2 - Commercial Paper as of/for the fiscal year ending June 30, 2025 was $941 million.
+MSFT's Debt Securities - Level 2 - Commercial Paper as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Certificates of deposit as of/for the fiscal year ending June 30, 2025 was $344 million.
+MSFT's Debt Securities - Level 2 - Certificates of deposit as of/for the fiscal year ending June 30, 2024 was $44 million.
+MSFT's Debt Securities - Level 1 - U.S. government securities as of/for the fiscal year ending June 30, 2025 was $46,745 million.
+MSFT's Debt Securities - Level 1 - U.S. government securities as of/for the fiscal year ending June 30, 2024 was $46,645 million.
+MSFT's Debt Securities - Level 2 - U.S. agency securities as of/for the fiscal year ending June 30, 2025 was $2,190 million.
+MSFT's Debt Securities - Level 2 - U.S. agency securities as of/for the fiscal year ending June 30, 2024 was $17 million.
+MSFT's Debt Securities - Level 2 - Foreign government bonds as of/for the fiscal year ending June 30, 2025 was $364 million.
+MSFT's Debt Securities - Level 2 - Foreign government bonds as of/for the fiscal year ending June 30, 2024 was $306 million.
+MSFT's Debt Securities - Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending June 30, 2025 was $2,541 million.
+MSFT's Debt Securities - Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending June 30, 2024 was $912 million.
+MSFT's Debt Securities - Level 2 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2025 was $10,786 million.
+MSFT's Debt Securities - Level 2 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2024 was $8,816 million.
+MSFT's Debt Securities - Level 3 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2025 was $111 million.
+MSFT's Debt Securities - Level 3 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2024 was $140 million.
+MSFT's Debt Securities - Level 2 - Municipal securities as of/for the fiscal year ending June 30, 2025 was $201 million.
+MSFT's Debt Securities - Level 2 - Municipal securities as of/for the fiscal year ending June 30, 2024 was $249 million.
+MSFT's Debt Securities - Level 3 - Municipal securities as of/for the fiscal year ending June 30, 2025 was $90 million.
+MSFT's Debt Securities - Level 3 - Municipal securities as of/for the fiscal year ending June 30, 2024 was $87 million.
+MSFT's Debt Securities as of/for the fiscal year ending June 30, 2025 was $64,313 million.
+MSFT's Debt Securities as of/for the fiscal year ending June 30, 2024 was $57,216 million.
+MSFT's Level 1 - Equity Securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Level 1 - Equity Securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Equity Securities - Other as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Equity Securities - Other as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Equity Securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Equity Securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Cash as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Cash as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Derivatives, net as of/for the fiscal year ending June 30, 2025 was $10 million.
+MSFT's Derivatives, net as of/for the fiscal year ending June 30, 2024 was $12 million.
+MSFT's Total cash, cash equivalents, and short-term investments as of/for the fiscal year ending June 30, 2025 was $94,565 million.
+MSFT's Total cash, cash equivalents, and short-term investments as of/for the fiscal year ending June 30, 2024 was $75,543 million.
+MSFT's Accounts receivable, net of allowance for doubtful accounts of $944 and $830 as of/for the fiscal year ending June 30, 2025 was $69,905 million.
+MSFT's Accounts receivable, net of allowance for doubtful accounts of $944 and $830 as of/for the fiscal year ending June 30, 2024 was $56,924 million.
+MSFT's Inventories as of/for the fiscal year ending June 30, 2025 was $938 million.
+MSFT's Inventories as of/for the fiscal year ending June 30, 2024 was $1,246 million.
+MSFT's Other current assets as of/for the fiscal year ending June 30, 2025 was $25,723 million.
+MSFT's Other current assets as of/for the fiscal year ending June 30, 2024 was $26,021 million.
+MSFT's Total current assets as of/for the fiscal year ending June 30, 2025 was $191,131 million.
+MSFT's Total current assets as of/for the fiscal year ending June 30, 2024 was $159,734 million.
+MSFT's Property and equipment, net of accumulated depreciation of $93,653 and $76,421 as of/for the fiscal year ending June 30, 2025 was $204,966 million.
+MSFT's Property and equipment, net of accumulated depreciation of $93,653 and $76,421 as of/for the fiscal year ending June 30, 2024 was $135,591 million.
+MSFT's Finance Lease as of/for the fiscal year ending June 30, 2025 was $44,015 million.
+MSFT's Finance Lease as of/for the fiscal year ending June 30, 2024 was $25,862 million.
+MSFT's Operating lease right-of-use assets as of/for the fiscal year ending June 30, 2025 was $24,823 million.
+MSFT's Operating lease right-of-use assets as of/for the fiscal year ending June 30, 2024 was $18,961 million.
+MSFT's Equity and other investments as of/for the fiscal year ending June 30, 2025 was $15,405 million.
+MSFT's Equity and other investments as of/for the fiscal year ending June 30, 2024 was $14,600 million.
+MSFT's Debt Securities - Level 2 - Commercial Paper as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Commercial Paper as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Certificates of deposit as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Certificates of deposit as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 1 - U.S. government securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 1 - U.S. government securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - U.S. agency securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - U.S. agency securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Foreign government bonds as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Foreign government bonds as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 2 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 3 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2025 was $2,460 million.
+MSFT's Debt Securities - Level 3 - Corporate notes and bonds as of/for the fiscal year ending June 30, 2024 was $1,500 million.
+MSFT's Debt Securities - Level 2 - Municipal securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 2 - Municipal securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities - Level 3 - Municipal securities as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Debt Securities - Level 3 - Municipal securities as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Debt Securities as of/for the fiscal year ending June 30, 2025 was $2,460 million.
+MSFT's Debt Securities as of/for the fiscal year ending June 30, 2024 was $1,500 million.
+MSFT's Level 1 - Equity Securities as of/for the fiscal year ending June 30, 2025 was $3,532 million.
+MSFT's Level 1 - Equity Securities as of/for the fiscal year ending June 30, 2024 was $2,986 million.
+MSFT's Equity Securities - Other as of/for the fiscal year ending June 30, 2025 was $9,141 million.
+MSFT's Equity Securities - Other as of/for the fiscal year ending June 30, 2024 was $10,114 million.
+MSFT's Equity Securities as of/for the fiscal year ending June 30, 2025 was $12,673 million.
+MSFT's Equity Securities as of/for the fiscal year ending June 30, 2024 was $13,100 million.
+MSFT's Cash as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Cash as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Derivatives, net as of/for the fiscal year ending June 30, 2025 was $272 million.
+MSFT's Derivatives, net as of/for the fiscal year ending June 30, 2024 was 0.0.
+MSFT's Goodwill as of/for the fiscal year ending June 30, 2025 was $119,509 million.
+MSFT's Goodwill as of/for the fiscal year ending June 30, 2024 was $119,220 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2025 was $31,457 million.
+MSFT's Productivity and Business Processes as of/for the fiscal year ending June 30, 2024 was $31,361 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2025 was $25,689 million.
+MSFT's Intelligent Cloud as of/for the fiscal year ending June 30, 2024 was $25,648 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2025 was $62,363 million.
+MSFT's More Personal Computing as of/for the fiscal year ending June 30, 2024 was $62,211 million.
+MSFT's Intangible assets, net as of/for the fiscal year ending June 30, 2025 was $22,604 million.
+MSFT's Intangible assets, net as of/for the fiscal year ending June 30, 2024 was $27,597 million.
+MSFT's Marketing-related as of/for the fiscal year ending June 30, 2025 was $12,601 million.
+MSFT's Marketing-related as of/for the fiscal year ending June 30, 2024 was $13,399 million.
+MSFT's Technology-based as of/for the fiscal year ending June 30, 2025 was $7,601 million.
+MSFT's Technology-based as of/for the fiscal year ending June 30, 2024 was $11,172 million.
+MSFT's Customer-related as of/for the fiscal year ending June 30, 2025 was $2,228 million.
+MSFT's Customer-related as of/for the fiscal year ending June 30, 2024 was $2,987 million.
+MSFT's Contract-based as of/for the fiscal year ending June 30, 2025 was $174 million.
+MSFT's Contract-based as of/for the fiscal year ending June 30, 2024 was $39 million.
+MSFT's Other long-term assets as of/for the fiscal year ending June 30, 2025 was $40,565 million.
+MSFT's Other long-term assets as of/for the fiscal year ending June 30, 2024 was $36,460 million.
+MSFT's Total assets as of/for the fiscal year ending June 30, 2025 was $619,003 million.
+MSFT's Total assets as of/for the fiscal year ending June 30, 2024 was $512,163 million.
+MSFT's Accounts payable as of/for the fiscal year ending June 30, 2025 was $27,724 million.
+MSFT's Accounts payable as of/for the fiscal year ending June 30, 2024 was $21,996 million.
+MSFT's Short-term debt as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Short-term debt as of/for the fiscal year ending June 30, 2024 was $6,693 million.
+MSFT's Current portion of long-term debt as of/for the fiscal year ending June 30, 2025 was $2,999 million.
+MSFT's Current portion of long-term debt as of/for the fiscal year ending June 30, 2024 was $2,249 million.
+MSFT's Accrued compensation as of/for the fiscal year ending June 30, 2025 was $13,709 million.
+MSFT's Accrued compensation as of/for the fiscal year ending June 30, 2024 was $12,564 million.
+MSFT's Short-term income taxes as of/for the fiscal year ending June 30, 2025 was $7,211 million.
+MSFT's Short-term income taxes as of/for the fiscal year ending June 30, 2024 was $5,017 million.
+MSFT's Short-term unearned revenue as of/for the fiscal year ending June 30, 2025 was $64,555 million.
+MSFT's Short-term unearned revenue as of/for the fiscal year ending June 30, 2024 was $57,582 million.
+MSFT's Other current liabilities as of/for the fiscal year ending June 30, 2025 was $25,020 million.
+MSFT's Other current liabilities as of/for the fiscal year ending June 30, 2024 was $19,185 million.
+MSFT's Total current liabilities as of/for the fiscal year ending June 30, 2025 was $141,218 million.
+MSFT's Total current liabilities as of/for the fiscal year ending June 30, 2024 was $125,286 million.
+MSFT's Long-term debt as of/for the fiscal year ending June 30, 2025 was $40,152 million.
+MSFT's Long-term debt as of/for the fiscal year ending June 30, 2024 was $42,688 million.
+MSFT's Long-term income taxes as of/for the fiscal year ending June 30, 2025 was $25,986 million.
+MSFT's Long-term income taxes as of/for the fiscal year ending June 30, 2024 was $27,931 million.
+MSFT's Long-term unearned revenue as of/for the fiscal year ending June 30, 2025 was $2,710 million.
+MSFT's Long-term unearned revenue as of/for the fiscal year ending June 30, 2024 was $2,602 million.
+MSFT's Deferred income taxes as of/for the fiscal year ending June 30, 2025 was $2,835 million.
+MSFT's Deferred income taxes as of/for the fiscal year ending June 30, 2024 was $2,618 million.
+MSFT's Operating lease liabilities as of/for the fiscal year ending June 30, 2025 was $17,437 million.
+MSFT's Operating lease liabilities as of/for the fiscal year ending June 30, 2024 was $15,497 million.
+MSFT's Other long-term liabilities as of/for the fiscal year ending June 30, 2025 was $45,186 million.
+MSFT's Other long-term liabilities as of/for the fiscal year ending June 30, 2024 was $27,064 million.
+MSFT's Total liabilities as of/for the fiscal year ending June 30, 2025 was $275,524 million.
+MSFT's Total liabilities as of/for the fiscal year ending June 30, 2024 was $243,686 million.
+MSFT's Common stock and paid-in capital - shares authorized 24,000; outstanding 7,434 and 7,434 as of/for the fiscal year ending June 30, 2025 was $109,095 million.
+MSFT's Common stock and paid-in capital - shares authorized 24,000; outstanding 7,434 and 7,434 as of/for the fiscal year ending June 30, 2024 was $100,923 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2025 was $237,731 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2024 was $173,144 million.
+MSFT's Accumulated other comprehensive loss as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $3,347 million.
+MSFT's Accumulated other comprehensive loss as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $5,590 million.
+MSFT's Total stockholders’ equity as of/for the fiscal year ending June 30, 2025 was $343,479 million.
+MSFT's Total stockholders’ equity as of/for the fiscal year ending June 30, 2024 was $268,477 million.
+MSFT's Common stock and paid-in capital as of/for the fiscal year ending June 30, 2025 was $109,095 million.
+MSFT's Common stock and paid-in capital as of/for the fiscal year ending June 30, 2024 was $100,923 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2025 was $237,731 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2024 was $173,144 million.
+MSFT's Accumulated other comprehensive loss as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $3,347 million.
+MSFT's Accumulated other comprehensive loss as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $5,590 million.
+MSFT's Derivatives as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $8 million.
+MSFT's Derivatives as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $3 million.
+MSFT's Investments as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $1,051 million.
+MSFT's Investments as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $2,625 million.
+MSFT's Translation adjustments and other as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $2,288 million.
+MSFT's Translation adjustments and other as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $2,962 million.
+MSFT's Total liabilities and stockholders’ equity as of/for the fiscal year ending June 30, 2025 was $619,003 million.
+MSFT's Total liabilities and stockholders’ equity as of/for the fiscal year ending June 30, 2024 was $512,163 million.
+MSFT's Net income as of/for the fiscal year ending June 30, 2025 was $101,832 million.
+MSFT's Net income as of/for the fiscal year ending June 30, 2024 was $88,136 million.
+MSFT's Net income as of/for the fiscal year ending June 30, 2023 was $72,361 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2025 was $101,832 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2024 was $88,136 million.
+MSFT's Retained earnings as of/for the fiscal year ending June 30, 2023 was $72,361 million.
+MSFT's Depreciation, amortization, and other as of/for the fiscal year ending June 30, 2025 was $34,153 million.
+MSFT's Depreciation, amortization, and other as of/for the fiscal year ending June 30, 2024 was $22,287 million.
+MSFT's Depreciation, amortization, and other as of/for the fiscal year ending June 30, 2023 was $13,861 million.
+MSFT's Stock-based compensation expense as of/for the fiscal year ending June 30, 2025 was $11,974 million.
+MSFT's Stock-based compensation expense as of/for the fiscal year ending June 30, 2024 was $10,734 million.
+MSFT's Stock-based compensation expense as of/for the fiscal year ending June 30, 2023 was $9,611 million.
+MSFT's Net recognized losses on investments and derivatives as of/for the fiscal year ending June 30, 2025 was $609 million.
+MSFT's Net recognized losses on investments and derivatives as of/for the fiscal year ending June 30, 2024 was $305 million.
+MSFT's Net recognized losses on investments and derivatives as of/for the fiscal year ending June 30, 2023 was $196 million.
+MSFT's Deferred income taxes as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $7,056 million.
+MSFT's Deferred income taxes as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $4,738 million.
+MSFT's Deferred income taxes as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $6,059 million.
+MSFT's Accounts receivable as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $10,581 million.
+MSFT's Accounts receivable as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $7,191 million.
+MSFT's Accounts receivable as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $4,087 million.
+MSFT's Inventories as of/for the fiscal year ending June 30, 2025 was $309 million.
+MSFT's Inventories as of/for the fiscal year ending June 30, 2024 was $1,284 million.
+MSFT's Inventories as of/for the fiscal year ending June 30, 2023 was $1,242 million.
+MSFT's Other current assets as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $3,044 million.
+MSFT's Other current assets as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $1,648 million.
+MSFT's Other current assets as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $1,991 million.
+MSFT's Other long-term assets as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $2,950 million.
+MSFT's Other long-term assets as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $6,817 million.
+MSFT's Other long-term assets as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $2,833 million.
+MSFT's Accounts payable as of/for the fiscal year ending June 30, 2025 was $569 million.
+MSFT's Accounts payable as of/for the fiscal year ending June 30, 2024 was $3,545 million.
+MSFT's Accounts payable as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $2,721 million.
+MSFT's Unearned revenue as of/for the fiscal year ending June 30, 2025 was $5,438 million.
+MSFT's Unearned revenue as of/for the fiscal year ending June 30, 2024 was $5,348 million.
+MSFT's Unearned revenue as of/for the fiscal year ending June 30, 2023 was $5,535 million.
+MSFT's Income taxes as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $38 million.
+MSFT's Income taxes as of/for the fiscal year ending June 30, 2024 was $1,687 million.
+MSFT's Income taxes as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $358 million.
+MSFT's Other current liabilities as of/for the fiscal year ending June 30, 2025 was $5,922 million.
+MSFT's Other current liabilities as of/for the fiscal year ending June 30, 2024 was $4,867 million.
+MSFT's Other current liabilities as of/for the fiscal year ending June 30, 2023 was $2,272 million.
+MSFT's Other long-term liabilities as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $975 million.
+MSFT's Other long-term liabilities as of/for the fiscal year ending June 30, 2024 was $749 million.
+MSFT's Other long-term liabilities as of/for the fiscal year ending June 30, 2023 was $553 million.
+MSFT's Net cash from operations as of/for the fiscal year ending June 30, 2025 was $136,162 million.
+MSFT's Net cash from operations as of/for the fiscal year ending June 30, 2024 was $118,548 million.
+MSFT's Net cash from operations as of/for the fiscal year ending June 30, 2023 was $87,582 million.
+MSFT's Proceeds from issuance (repayments) of debt, maturities of 90 days or less, net as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $5,746 million.
+MSFT's Proceeds from issuance (repayments) of debt, maturities of 90 days or less, net as of/for the fiscal year ending June 30, 2024 was $5,250 million.
+MSFT's Proceeds from issuance (repayments) of debt, maturities of 90 days or less, net as of/for the fiscal year ending June 30, 2023 was 0.0.
+MSFT's Proceeds from issuance of debt as of/for the fiscal year ending June 30, 2025 was 0.0.
+MSFT's Proceeds from issuance of debt as of/for the fiscal year ending June 30, 2024 was $24,395 million.
+MSFT's Proceeds from issuance of debt as of/for the fiscal year ending June 30, 2023 was 0.0.
+MSFT's Repayments of debt as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $3,216 million.
+MSFT's Repayments of debt as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $29,070 million.
+MSFT's Repayments of debt as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $2,750 million.
+MSFT's Common stock issued as of/for the fiscal year ending June 30, 2025 was $2,056 million.
+MSFT's Common stock issued as of/for the fiscal year ending June 30, 2024 was $2,002 million.
+MSFT's Common stock issued as of/for the fiscal year ending June 30, 2023 was $1,866 million.
+MSFT's Common stock repurchased as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $18,420 million.
+MSFT's Common stock repurchased as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $17,254 million.
+MSFT's Common stock repurchased as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $22,245 million.
+MSFT's Common stock cash dividends paid as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $24,082 million.
+MSFT's Common stock cash dividends paid as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $21,771 million.
+MSFT's Common stock cash dividends paid as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $19,800 million.
+MSFT's Other, net as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $2,291 million.
+MSFT's Other, net as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $1,309 million.
+MSFT's Other, net as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $1,006 million.
+MSFT's Net cash used in financing as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $51,699 million.
+MSFT's Net cash used in financing as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $37,757 million.
+MSFT's Net cash used in financing as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $43,935 million.
+MSFT's Additions to property and equipment as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $64,551 million.
+MSFT's Additions to property and equipment as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $44,477 million.
+MSFT's Additions to property and equipment as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $28,107 million.
+MSFT's Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $5,978 million.
+MSFT's Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $69,132 million.
+MSFT's Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $1,670 million.
+MSFT's Purchases of investments as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $29,775 million.
+MSFT's Purchases of investments as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $17,732 million.
+MSFT's Purchases of investments as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $37,651 million.
+MSFT's Maturities of investments as of/for the fiscal year ending June 30, 2025 was $16,079 million.
+MSFT's Maturities of investments as of/for the fiscal year ending June 30, 2024 was $24,775 million.
+MSFT's Maturities of investments as of/for the fiscal year ending June 30, 2023 was $33,510 million.
+MSFT's Sales of investments as of/for the fiscal year ending June 30, 2025 was $9,309 million.
+MSFT's Sales of investments as of/for the fiscal year ending June 30, 2024 was $10,894 million.
+MSFT's Sales of investments as of/for the fiscal year ending June 30, 2023 was $14,354 million.
+MSFT's Other, net as of/for the fiscal year ending June 30, 2025 was $2,317 million.
+MSFT's Other, net as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $1,298 million.
+MSFT's Other, net as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $3,116 million.
+MSFT's Net cash used in investing as of/for the fiscal year ending June 30, 2025 was a decrease/outflow of $72,599 million.
+MSFT's Net cash used in investing as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $96,970 million.
+MSFT's Net cash used in investing as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $22,680 million.
+MSFT's Effect of foreign exchange rates on cash and cash equivalents as of/for the fiscal year ending June 30, 2025 was $63 million.
+MSFT's Effect of foreign exchange rates on cash and cash equivalents as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $210 million.
+MSFT's Effect of foreign exchange rates on cash and cash equivalents as of/for the fiscal year ending June 30, 2023 was a decrease/outflow of $194 million.
+MSFT's Net change in cash and cash equivalents as of/for the fiscal year ending June 30, 2025 was $11,927 million.
+MSFT's Net change in cash and cash equivalents as of/for the fiscal year ending June 30, 2024 was a decrease/outflow of $16,389 million.
+MSFT's Net change in cash and cash equivalents as of/for the fiscal year ending June 30, 2023 was $20,773 million.
+MSFT's Cash and cash equivalents, beginning of period as of/for the fiscal year ending June 30, 2025 was $18,315 million.
+MSFT's Cash and cash equivalents, beginning of period as of/for the fiscal year ending June 30, 2024 was $34,704 million.
+MSFT's Cash and cash equivalents, beginning of period as of/for the fiscal year ending June 30, 2023 was $13,931 million.
+MSFT's Cash and cash equivalents, end of period as of/for the fiscal year ending June 30, 2025 was $30,242 million.
+MSFT's Cash and cash equivalents, end of period as of/for the fiscal year ending June 30, 2024 was $18,315 million.
+MSFT's Cash and cash equivalents, end of period as of/for the fiscal year ending June 30, 2023 was $34,704 million.

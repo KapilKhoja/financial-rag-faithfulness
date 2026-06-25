@@ -1,0 +1,28 @@
+# API keys — NEVER commit this
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Old/backup corpus versions (not needed in repo)
+corpus/
+corpus_v2/
+corpus_v4/

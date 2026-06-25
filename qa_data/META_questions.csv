@@ -1,0 +1,51 @@
+Question Number,Question,Source,ticker
+1,What is the stated mission of the company?,The mission is to build the future of human connection and the technology that makes it possible. [Source: Item 1 - Business],META
+2,What are the core products included in the Family of Apps?,"Facebook, Instagram, Messenger, WhatsApp, Meta AI, and Threads. [Source: Item 1 - Business]",META
+3,What is the company's definition of 'superintelligence'?,AI that surpasses human intelligence. [Source: Item 1 - Business],META
+4,What new AR prototype was unveiled in 2024?,"The Orion prototype, a pair of true AR glasses that overlay content on top of the physical world. [Source: Item 1 - Business]",META
+5,What product combining AI glasses with an integrated display was introduced in 2025?,Meta Ray-Ban Display. [Source: Item 1 - Business],META
+6,What percentage of Reality Labs operating expenses is expected to go towards wearables in 2026?,Approximately 70%. [Source: Item 1 - Business],META
+7,What were the total investments for Family of Apps (FoA) in 2025?,$96.29 billion. [Source: Item 1 - Business],META
+8,What were the total Reality Labs (RL) investments in 2025?,$21.40 billion. [Source: Item 1 - Business],META
+9,"How many employees did the company have globally as of December 31, 2025?","78,865 employees. [Source: Item 1 - Business]",META
+10,What are the two reportable segments for financial results?,Family of Apps (FoA) and Reality Labs (RL). [Source: Item 1 - Business],META
+11,Which competitive app is mentioned as having reduced some users' engagement?,TikTok. [Source: Item 1A - Risk Factors],META
+12,"In November 2024, what option was provided to European users using free, ad-supported services?",An option to see less personalized ads (LPA). [Source: Item 1A - Risk Factors],META
+13,"What was the total revenue for the year ended December 31, 2025?",$200.97 billion. [Source: Item 7 - MD&A / META_income_statement.csv],META
+14,By what percentage did total revenue increase in 2025 compared to 2024?,22%. [Source: Item 7 - MD&A],META
+15,What was the income from operations for 2025?,$83.28 billion. [Source: Item 7 - MD&A],META
+16,"What was the net income for the year ended December 31, 2025?",$60.46 billion. [Source: Item 7 - MD&A / META_cash_flow.csv],META
+17,What was the diluted earnings per share (EPS) for 2025?,$23.49. [Source: Item 7 - MD&A],META
+18,"How much were capital expenditures for the year ended December 31, 2025?",$72.22 billion. [Source: Item 7 - MD&A],META
+19,What was the total amount spent on share repurchases of Class A common stock in 2025?,$26.26 billion. [Source: Item 7 - MD&A],META
+20,"What was the effective tax rate for the year ended December 31, 2025?",30%. [Source: Item 7 - MD&A],META
+21,What was the Family daily active people (DAP) on average for December 2025?,3.58 billion. [Source: Item 7 - MD&A],META
+22,By what percentage did ad impressions delivered across the Family of Apps increase in 2025?,12%. [Source: Item 7 - MD&A],META
+23,By what percentage did the average price per ad increase in 2025?,9%. [Source: Item 7 - MD&A],META
+24,What major legislative act enacted in July 2025 significantly impacted the effective tax rate?,The One Big Beautiful Bill Act (OBBBA). [Source: Item 7 - MD&A],META
+25,By how much did investments in Reality Labs reduce overall operating profit in 2025?,Approximately $19.19 billion. [Source: Item 7 - MD&A],META
+26,Which region experienced a 24% year-over-year increase in revenue in 2025?,Europe. [Source: Item 7 - MD&A],META
+27,What was the annual worldwide Average Revenue Per Person (ARPP) in 2025?,$57.03. [Source: Item 7 - MD&A],META
+28,What was the total advertising revenue for the Family of Apps in 2025?,$196.175 billion. [Source: Item 7 - MD&A / META_income_statement.csv],META
+29,How much was Other revenue for the Family of Apps in 2025?,$2.584 billion. [Source: Item 7 - MD&A / META_income_statement.csv],META
+30,What was the total Reality Labs (RL) revenue in 2025?,$2.207 billion. [Source: Item 7 - MD&A],META
+31,Which business vertical was the largest contributor to the increase in advertising revenue in 2025?,The online commerce vertical. [Source: Item 7 - MD&A],META
+32,What primarily drove the increase in Other revenue for the Family of Apps in 2025?,Paid messaging from WhatsApp and Meta Verified subscriptions. [Source: Item 7 - MD&A],META
+33,By how much did the cost of revenue increase in 2025 compared to 2024?,$6.01 billion (20%). [Source: Item 7 - MD&A],META
+34,What was the total research and development expense in 2025?,$57.372 billion. [Source: Item 7 - MD&A],META
+35,What drove the 31% increase in research and development expenses in 2025?,"Higher employee compensation and infrastructure costs related to R&D, including AI initiatives. [Source: Item 7 - MD&A]",META
+36,What was the total marketing and sales expense in 2025?,$11.991 billion. [Source: Item 7 - MD&A],META
+37,What was the total general and administrative expense in 2025?,$12.152 billion. [Source: Item 7 - MD&A],META
+38,What primarily caused the 25% increase in general and administrative expenses in 2025?,"Higher legal-related costs, including the lapping of a $1.55 billion decrease in accrued losses for legal proceedings in the prior year. [Source: Item 7 - MD&A]",META
+39,How much net cash was provided by operating activities in 2025?,$115.80 billion. [Source: Item 7 - MD&A / META_cash_flow.csv],META
+40,How much cash was used in investing activities in 2025?,$102.003 billion. [Source: Item 7 - MD&A],META
+41,How much cash was used in financing activities in 2025?,$20.370 billion. [Source: Item 7 - MD&A],META
+42,"What was the total free cash flow for the year ended December 31, 2025?",$43.585 billion. [Source: Item 7 - MD&A],META
+43,"What were the total cash, cash equivalents, and marketable securities as of December 31, 2025?",$81.59 billion. [Source: Item 7 - MD&A],META
+44,"What was the carrying value of Cash and cash equivalents as of December 31, 2025?",$35.873 billion. [Source: META_balance_sheet.csv],META
+45,"What was the value of Current Marketable Securities as of December 31, 2025?",$45.719 billion. [Source: META_balance_sheet.csv],META
+46,"How much was paid in dividends and dividend equivalents for the year ended December 31, 2025?",$5.32 billion. [Source: Item 7 - MD&A],META
+47,"What was the outstanding long-term debt amount as of December 31, 2025?",$58.74 billion. [Source: Item 7 - MD&A],META
+48,What is the expected capital expenditure range for 2026?,Approximately $115 billion to $135 billion. [Source: Item 7 - MD&A],META
+49,What was the revenue generated in the United States & Canada in 2025?,$78.866 billion. [Source: META_income_statement.csv],META
+50,What was the revenue generated in Europe in 2025?,$46.569 billion. [Source: META_income_statement.csv],META

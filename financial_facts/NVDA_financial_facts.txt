@@ -1,0 +1,306 @@
+NVDA's Revenue as of/for the fiscal year ending January 25, 2026 was $215,938 million.
+NVDA's Revenue as of/for the fiscal year ending January 26, 2025 was $130,497 million.
+NVDA's Revenue as of/for the fiscal year ending January 28, 2024 was $60,922 million.
+NVDA's Operating Segments as of/for the fiscal year ending January 25, 2026 was $215,938 million.
+NVDA's Operating Segments as of/for the fiscal year ending January 26, 2025 was $130,497 million.
+NVDA's Operating Segments as of/for the fiscal year ending January 28, 2024 was $60,922 million.
+NVDA's United States as of/for the fiscal year ending January 25, 2026 was $149,617 million.
+NVDA's United States as of/for the fiscal year ending January 26, 2025 was $77,482 million.
+NVDA's United States as of/for the fiscal year ending January 28, 2024 was $31,533 million.
+NVDA's Taiwan as of/for the fiscal year ending January 25, 2026 was $42,345 million.
+NVDA's Taiwan as of/for the fiscal year ending January 26, 2025 was $23,600 million.
+NVDA's Taiwan as of/for the fiscal year ending January 28, 2024 was $14,912 million.
+NVDA's China (including Hong Kong) as of/for the fiscal year ending January 25, 2026 was $19,677 million.
+NVDA's China (including Hong Kong) as of/for the fiscal year ending January 26, 2025 was $25,048 million.
+NVDA's China (including Hong Kong) as of/for the fiscal year ending January 28, 2024 was $12,330 million.
+NVDA's Other as of/for the fiscal year ending January 25, 2026 was $4,299 million.
+NVDA's Other as of/for the fiscal year ending January 26, 2025 was $4,367 million.
+NVDA's Other as of/for the fiscal year ending January 28, 2024 was $2,147 million.
+NVDA's Data Center as of/for the fiscal year ending January 25, 2026 was $193,737 million.
+NVDA's Data Center as of/for the fiscal year ending January 26, 2025 was $115,186 million.
+NVDA's Data Center as of/for the fiscal year ending January 28, 2024 was $47,525 million.
+NVDA's Compute as of/for the fiscal year ending January 25, 2026 was $162,361 million.
+NVDA's Compute as of/for the fiscal year ending January 26, 2025 was $102,196 million.
+NVDA's Compute as of/for the fiscal year ending January 28, 2024 was $38,950 million.
+NVDA's Networking as of/for the fiscal year ending January 25, 2026 was $31,376 million.
+NVDA's Networking as of/for the fiscal year ending January 26, 2025 was $12,990 million.
+NVDA's Networking as of/for the fiscal year ending January 28, 2024 was $8,575 million.
+NVDA's Gaming as of/for the fiscal year ending January 25, 2026 was $16,042 million.
+NVDA's Gaming as of/for the fiscal year ending January 26, 2025 was $11,350 million.
+NVDA's Gaming as of/for the fiscal year ending January 28, 2024 was $10,447 million.
+NVDA's Professional Visualization as of/for the fiscal year ending January 25, 2026 was $3,191 million.
+NVDA's Professional Visualization as of/for the fiscal year ending January 26, 2025 was $1,878 million.
+NVDA's Professional Visualization as of/for the fiscal year ending January 28, 2024 was $1,553 million.
+NVDA's Automotive as of/for the fiscal year ending January 25, 2026 was $2,349 million.
+NVDA's Automotive as of/for the fiscal year ending January 26, 2025 was $1,694 million.
+NVDA's Automotive as of/for the fiscal year ending January 28, 2024 was $1,091 million.
+NVDA's OEM and Other as of/for the fiscal year ending January 25, 2026 was $619 million.
+NVDA's OEM and Other as of/for the fiscal year ending January 26, 2025 was $389 million.
+NVDA's OEM and Other as of/for the fiscal year ending January 28, 2024 was $306 million.
+NVDA's Cost of revenue as of/for the fiscal year ending January 25, 2026 was $62,475 million.
+NVDA's Cost of revenue as of/for the fiscal year ending January 26, 2025 was $32,639 million.
+NVDA's Cost of revenue as of/for the fiscal year ending January 28, 2024 was $16,621 million.
+NVDA's Inventory purchase obligations in excess of projections as of/for the fiscal year ending January 25, 2026 was $3,200 million.
+NVDA's Inventory purchase obligations in excess of projections as of/for the fiscal year ending January 26, 2025 was $2,000 million.
+NVDA's Gross profit as of/for the fiscal year ending January 25, 2026 was $153,463 million.
+NVDA's Gross profit as of/for the fiscal year ending January 26, 2025 was $97,858 million.
+NVDA's Gross profit as of/for the fiscal year ending January 28, 2024 was $44,301 million.
+NVDA's Research and development as of/for the fiscal year ending January 25, 2026 was $18,497 million.
+NVDA's Research and development as of/for the fiscal year ending January 26, 2025 was $12,914 million.
+NVDA's Research and development as of/for the fiscal year ending January 28, 2024 was $8,675 million.
+NVDA's Sales, general and administrative as of/for the fiscal year ending January 25, 2026 was $4,579 million.
+NVDA's Sales, general and administrative as of/for the fiscal year ending January 26, 2025 was $3,491 million.
+NVDA's Sales, general and administrative as of/for the fiscal year ending January 28, 2024 was $2,654 million.
+NVDA's Total operating expenses as of/for the fiscal year ending January 25, 2026 was $23,076 million.
+NVDA's Total operating expenses as of/for the fiscal year ending January 26, 2025 was $16,405 million.
+NVDA's Total operating expenses as of/for the fiscal year ending January 28, 2024 was $11,329 million.
+NVDA's Operating income as of/for the fiscal year ending January 25, 2026 was $130,387 million.
+NVDA's Operating income as of/for the fiscal year ending January 26, 2025 was $81,453 million.
+NVDA's Operating income as of/for the fiscal year ending January 28, 2024 was $32,972 million.
+NVDA's Operating Segments - Compute & Networking as of/for the fiscal year ending January 25, 2026 was $130,141 million.
+NVDA's Operating Segments - Compute & Networking as of/for the fiscal year ending January 26, 2025 was $82,875 million.
+NVDA's Operating Segments - Compute & Networking as of/for the fiscal year ending January 28, 2024 was $32,016 million.
+NVDA's Operating Segments - Graphics as of/for the fiscal year ending January 25, 2026 was $9,156 million.
+NVDA's Operating Segments - Graphics as of/for the fiscal year ending January 26, 2025 was $5,085 million.
+NVDA's Operating Segments - Graphics as of/for the fiscal year ending January 28, 2024 was $5,846 million.
+NVDA's Operating Segments as of/for the fiscal year ending January 25, 2026 was $139,297 million.
+NVDA's Operating Segments as of/for the fiscal year ending January 26, 2025 was $87,960 million.
+NVDA's Operating Segments as of/for the fiscal year ending January 28, 2024 was $37,862 million.
+NVDA's All Other as of/for the fiscal year ending January 25, 2026 was $139,297 million.
+NVDA's All Other as of/for the fiscal year ending January 26, 2025 was $87,960 million.
+NVDA's All Other as of/for the fiscal year ending January 28, 2024 was $37,862 million.
+NVDA's Interest income as of/for the fiscal year ending January 25, 2026 was $2,300 million.
+NVDA's Interest income as of/for the fiscal year ending January 26, 2025 was $1,786 million.
+NVDA's Interest income as of/for the fiscal year ending January 28, 2024 was $866 million.
+NVDA's All Other as of/for the fiscal year ending January 25, 2026 was $2,300 million.
+NVDA's All Other as of/for the fiscal year ending January 26, 2025 was $1,786 million.
+NVDA's All Other as of/for the fiscal year ending January 28, 2024 was $866 million.
+NVDA's Interest expense as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $259 million.
+NVDA's Interest expense as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $247 million.
+NVDA's Interest expense as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $257 million.
+NVDA's All Other as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $259 million.
+NVDA's All Other as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $247 million.
+NVDA's All Other as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $257 million.
+NVDA's Other income, net as of/for the fiscal year ending January 25, 2026 was $9,022 million.
+NVDA's Other income, net as of/for the fiscal year ending January 26, 2025 was $1,034 million.
+NVDA's Other income, net as of/for the fiscal year ending January 28, 2024 was $237 million.
+NVDA's All Other as of/for the fiscal year ending January 25, 2026 was $9,022 million.
+NVDA's All Other as of/for the fiscal year ending January 26, 2025 was $1,034 million.
+NVDA's All Other as of/for the fiscal year ending January 28, 2024 was $237 million.
+NVDA's Total other income, net as of/for the fiscal year ending January 25, 2026 was $11,063 million.
+NVDA's Total other income, net as of/for the fiscal year ending January 26, 2025 was $2,573 million.
+NVDA's Total other income, net as of/for the fiscal year ending January 28, 2024 was $846 million.
+NVDA's Income before income tax as of/for the fiscal year ending January 25, 2026 was $141,450 million.
+NVDA's Income before income tax as of/for the fiscal year ending January 26, 2025 was $84,026 million.
+NVDA's Income before income tax as of/for the fiscal year ending January 28, 2024 was $33,818 million.
+NVDA's All Other as of/for the fiscal year ending January 25, 2026 was $141,450 million.
+NVDA's All Other as of/for the fiscal year ending January 26, 2025 was $84,026 million.
+NVDA's All Other as of/for the fiscal year ending January 28, 2024 was $33,818 million.
+NVDA's Income tax expense as of/for the fiscal year ending January 25, 2026 was $21,383 million.
+NVDA's Income tax expense as of/for the fiscal year ending January 26, 2025 was $11,146 million.
+NVDA's Income tax expense as of/for the fiscal year ending January 28, 2024 was $4,058 million.
+NVDA's Net income as of/for the fiscal year ending January 25, 2026 was $120,067 million.
+NVDA's Net income as of/for the fiscal year ending January 26, 2025 was $72,880 million.
+NVDA's Net income as of/for the fiscal year ending January 28, 2024 was $29,760 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 25, 2026 was $120,067 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 26, 2025 was $72,880 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 28, 2024 was $29,760 million.
+NVDA's Basic (in USD per share) as of/for the fiscal year ending January 25, 2026 was $4.93 per share.
+NVDA's Basic (in USD per share) as of/for the fiscal year ending January 26, 2025 was $2.97 per share.
+NVDA's Basic (in USD per share) as of/for the fiscal year ending January 28, 2024 was $1.21 per share.
+NVDA's Diluted (in USD per share) as of/for the fiscal year ending January 25, 2026 was $4.90 per share.
+NVDA's Diluted (in USD per share) as of/for the fiscal year ending January 26, 2025 was $2.94 per share.
+NVDA's Diluted (in USD per share) as of/for the fiscal year ending January 28, 2024 was $1.19 per share.
+NVDA's Basic (in shares) as of/for the fiscal year ending January 25, 2026 was 24,359,000,000 shares.
+NVDA's Basic (in shares) as of/for the fiscal year ending January 26, 2025 was 24,555,000,000 shares.
+NVDA's Basic (in shares) as of/for the fiscal year ending January 28, 2024 was 24,690,000,000 shares.
+NVDA's Diluted (in shares) as of/for the fiscal year ending January 25, 2026 was 24,514,000,000 shares.
+NVDA's Diluted (in shares) as of/for the fiscal year ending January 26, 2025 was 24,804,000,000 shares.
+NVDA's Diluted (in shares) as of/for the fiscal year ending January 28, 2024 was 24,940,000,000 shares.
+NVDA's Cash and cash equivalents as of/for the fiscal year ending January 25, 2026 was $10,605 million.
+NVDA's Cash and cash equivalents as of/for the fiscal year ending January 26, 2025 was $8,589 million.
+NVDA's Marketable securities as of/for the fiscal year ending January 25, 2026 was $51,951 million.
+NVDA's Marketable securities as of/for the fiscal year ending January 26, 2025 was $34,621 million.
+NVDA's Marketable Securities as of/for the fiscal year ending January 25, 2026 was $51,951 million.
+NVDA's Accounts receivable, net as of/for the fiscal year ending January 25, 2026 was $38,466 million.
+NVDA's Accounts receivable, net as of/for the fiscal year ending January 26, 2025 was $23,065 million.
+NVDA's Inventories as of/for the fiscal year ending January 25, 2026 was $21,403 million.
+NVDA's Inventories as of/for the fiscal year ending January 26, 2025 was $10,080 million.
+NVDA's Prepaid expenses and other current assets as of/for the fiscal year ending January 25, 2026 was $3,180 million.
+NVDA's Prepaid expenses and other current assets as of/for the fiscal year ending January 26, 2025 was $3,771 million.
+NVDA's Total current assets as of/for the fiscal year ending January 25, 2026 was $125,605 million.
+NVDA's Total current assets as of/for the fiscal year ending January 26, 2025 was $80,126 million.
+NVDA's Property and equipment, net as of/for the fiscal year ending January 25, 2026 was $10,383 million.
+NVDA's Property and equipment, net as of/for the fiscal year ending January 26, 2025 was $6,283 million.
+NVDA's Operating lease assets as of/for the fiscal year ending January 25, 2026 was $2,867 million.
+NVDA's Operating lease assets as of/for the fiscal year ending January 26, 2025 was $1,793 million.
+NVDA's Goodwill as of/for the fiscal year ending January 25, 2026 was $20,832 million.
+NVDA's Goodwill as of/for the fiscal year ending January 26, 2025 was $5,188 million.
+NVDA's Compute & Networking as of/for the fiscal year ending January 25, 2026 was $20,500 million.
+NVDA's Compute & Networking as of/for the fiscal year ending January 26, 2025 was $4,800 million.
+NVDA's Graphics as of/for the fiscal year ending January 25, 2026 was $370 million.
+NVDA's Graphics as of/for the fiscal year ending January 26, 2025 was $370 million.
+NVDA's Intangible assets, net as of/for the fiscal year ending January 25, 2026 was $3,306 million.
+NVDA's Intangible assets, net as of/for the fiscal year ending January 26, 2025 was $807 million.
+NVDA's Deferred income tax assets as of/for the fiscal year ending January 25, 2026 was $13,258 million.
+NVDA's Deferred income tax assets as of/for the fiscal year ending January 26, 2025 was $10,979 million.
+NVDA's Non-marketable equity securities as of/for the fiscal year ending January 25, 2026 was $22,251 million.
+NVDA's Non-marketable equity securities as of/for the fiscal year ending January 26, 2025 was $3,387 million.
+NVDA's Other assets as of/for the fiscal year ending January 25, 2026 was $8,301 million.
+NVDA's Other assets as of/for the fiscal year ending January 26, 2025 was $3,038 million.
+NVDA's Total assets as of/for the fiscal year ending January 25, 2026 was $206,803 million.
+NVDA's Total assets as of/for the fiscal year ending January 26, 2025 was $111,601 million.
+NVDA's Accounts payable as of/for the fiscal year ending January 25, 2026 was $9,812 million.
+NVDA's Accounts payable as of/for the fiscal year ending January 26, 2025 was $6,310 million.
+NVDA's Accrued and other current liabilities as of/for the fiscal year ending January 25, 2026 was $21,352 million.
+NVDA's Accrued and other current liabilities as of/for the fiscal year ending January 26, 2025 was $11,737 million.
+NVDA's Short-term debt as of/for the fiscal year ending January 25, 2026 was $999 million.
+NVDA's Short-term debt as of/for the fiscal year ending January 26, 2025 was 0.0.
+NVDA's Total current liabilities as of/for the fiscal year ending January 25, 2026 was $32,163 million.
+NVDA's Total current liabilities as of/for the fiscal year ending January 26, 2025 was $18,047 million.
+NVDA's Long-term debt as of/for the fiscal year ending January 25, 2026 was $7,469 million.
+NVDA's Long-term debt as of/for the fiscal year ending January 26, 2025 was $8,463 million.
+NVDA's Long-term operating lease liabilities as of/for the fiscal year ending January 25, 2026 was $2,572 million.
+NVDA's Long-term operating lease liabilities as of/for the fiscal year ending January 26, 2025 was $1,519 million.
+NVDA's Other long-term liabilities as of/for the fiscal year ending January 25, 2026 was $7,306 million.
+NVDA's Other long-term liabilities as of/for the fiscal year ending January 26, 2025 was $4,245 million.
+NVDA's Total liabilities as of/for the fiscal year ending January 25, 2026 was $49,510 million.
+NVDA's Total liabilities as of/for the fiscal year ending January 26, 2025 was $32,274 million.
+NVDA's Commitments and contingencies - see Note 12 as of/for the fiscal year ending January 25, 2026 was 0.0.
+NVDA's Commitments and contingencies - see Note 12 as of/for the fiscal year ending January 26, 2025 was 0.0.
+NVDA's Preferred stock, $0.001 par value; 2 shares authorized; none issued as of/for the fiscal year ending January 25, 2026 was 0.0.
+NVDA's Preferred stock, $0.001 par value; 2 shares authorized; none issued as of/for the fiscal year ending January 26, 2025 was 0.0.
+NVDA's Common stock, $0.001 par value; 80,000 shares authorized; 24,304 shares issued and outstanding as of January 25, 2026; 24,477 shares issued and outstanding as of January 26, 2025 as of/for the fiscal year ending January 25, 2026 was $24 million.
+NVDA's Common stock, $0.001 par value; 80,000 shares authorized; 24,304 shares issued and outstanding as of January 25, 2026; 24,477 shares issued and outstanding as of January 26, 2025 as of/for the fiscal year ending January 26, 2025 was $24 million.
+NVDA's Additional paid-in capital as of/for the fiscal year ending January 25, 2026 was $10,118 million.
+NVDA's Additional paid-in capital as of/for the fiscal year ending January 26, 2025 was $11,237 million.
+NVDA's Accumulated other comprehensive income as of/for the fiscal year ending January 25, 2026 was $178 million.
+NVDA's Accumulated other comprehensive income as of/for the fiscal year ending January 26, 2025 was $28 million.
+NVDA's Retained earnings as of/for the fiscal year ending January 25, 2026 was $146,973 million.
+NVDA's Retained earnings as of/for the fiscal year ending January 26, 2025 was $68,038 million.
+NVDA's Total shareholders' equity as of/for the fiscal year ending January 25, 2026 was $157,293 million.
+NVDA's Total shareholders' equity as of/for the fiscal year ending January 26, 2025 was $79,327 million.
+NVDA's Common Stock Outstanding as of/for the fiscal year ending January 25, 2026 was $24 million.
+NVDA's Common Stock Outstanding as of/for the fiscal year ending January 26, 2025 was $24 million.
+NVDA's Additional Paid-in Capital as of/for the fiscal year ending January 25, 2026 was $10,118 million.
+NVDA's Additional Paid-in Capital as of/for the fiscal year ending January 26, 2025 was $11,237 million.
+NVDA's Accumulated Other Comprehensive Income (Loss) as of/for the fiscal year ending January 25, 2026 was $178 million.
+NVDA's Accumulated Other Comprehensive Income (Loss) as of/for the fiscal year ending January 26, 2025 was $28 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 25, 2026 was $146,973 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 26, 2025 was $68,038 million.
+NVDA's Total liabilities and shareholders' equity as of/for the fiscal year ending January 25, 2026 was $206,803 million.
+NVDA's Total liabilities and shareholders' equity as of/for the fiscal year ending January 26, 2025 was $111,601 million.
+NVDA's Net income as of/for the fiscal year ending January 25, 2026 was $120,067 million.
+NVDA's Net income as of/for the fiscal year ending January 26, 2025 was $72,880 million.
+NVDA's Net income as of/for the fiscal year ending January 28, 2024 was $29,760 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 25, 2026 was $120,067 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 26, 2025 was $72,880 million.
+NVDA's Retained Earnings as of/for the fiscal year ending January 28, 2024 was $29,760 million.
+NVDA's Stock-based compensation expense as of/for the fiscal year ending January 25, 2026 was $6,386 million.
+NVDA's Stock-based compensation expense as of/for the fiscal year ending January 26, 2025 was $4,737 million.
+NVDA's Stock-based compensation expense as of/for the fiscal year ending January 28, 2024 was $3,549 million.
+NVDA's Depreciation and amortization as of/for the fiscal year ending January 25, 2026 was $2,843 million.
+NVDA's Depreciation and amortization as of/for the fiscal year ending January 26, 2025 was $1,864 million.
+NVDA's Depreciation and amortization as of/for the fiscal year ending January 28, 2024 was $1,508 million.
+NVDA's Compute & Networking as of/for the fiscal year ending January 25, 2026 was $1,600 million.
+NVDA's Compute & Networking as of/for the fiscal year ending January 26, 2025 was $732 million.
+NVDA's Compute & Networking as of/for the fiscal year ending January 28, 2024 was $457 million.
+NVDA's Graphics as of/for the fiscal year ending January 25, 2026 was $590 million.
+NVDA's Graphics as of/for the fiscal year ending January 26, 2025 was $372 million.
+NVDA's Graphics as of/for the fiscal year ending January 28, 2024 was $307 million.
+NVDA's Gains on non-marketable equity securities and publicly-held equity securities, net as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $8,918 million.
+NVDA's Gains on non-marketable equity securities and publicly-held equity securities, net as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $1,030 million.
+NVDA's Gains on non-marketable equity securities and publicly-held equity securities, net as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $238 million.
+NVDA's Deferred income taxes as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $1,424 million.
+NVDA's Deferred income taxes as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $4,477 million.
+NVDA's Deferred income taxes as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $2,489 million.
+NVDA's Other as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $287 million.
+NVDA's Other as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $502 million.
+NVDA's Other as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $278 million.
+NVDA's Accounts receivable as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $15,399 million.
+NVDA's Accounts receivable as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $13,063 million.
+NVDA's Accounts receivable as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $6,172 million.
+NVDA's Inventories as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $11,324 million.
+NVDA's Inventories as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $4,781 million.
+NVDA's Inventories as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $98 million.
+NVDA's Prepaid expenses and other assets as of/for the fiscal year ending January 25, 2026 was $577 million.
+NVDA's Prepaid expenses and other assets as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $395 million.
+NVDA's Prepaid expenses and other assets as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $1,522 million.
+NVDA's Accounts payable as of/for the fiscal year ending January 25, 2026 was $3,096 million.
+NVDA's Accounts payable as of/for the fiscal year ending January 26, 2025 was $3,357 million.
+NVDA's Accounts payable as of/for the fiscal year ending January 28, 2024 was $1,531 million.
+NVDA's Accrued and other current liabilities as of/for the fiscal year ending January 25, 2026 was $5,257 million.
+NVDA's Accrued and other current liabilities as of/for the fiscal year ending January 26, 2025 was $4,278 million.
+NVDA's Accrued and other current liabilities as of/for the fiscal year ending January 28, 2024 was $2,025 million.
+NVDA's Other long-term liabilities as of/for the fiscal year ending January 25, 2026 was $1,844 million.
+NVDA's Other long-term liabilities as of/for the fiscal year ending January 26, 2025 was $1,221 million.
+NVDA's Other long-term liabilities as of/for the fiscal year ending January 28, 2024 was $514 million.
+NVDA's Net cash provided by operating activities as of/for the fiscal year ending January 25, 2026 was $102,718 million.
+NVDA's Net cash provided by operating activities as of/for the fiscal year ending January 26, 2025 was $64,089 million.
+NVDA's Net cash provided by operating activities as of/for the fiscal year ending January 28, 2024 was $28,090 million.
+NVDA's Proceeds from sales of marketable securities as of/for the fiscal year ending January 25, 2026 was $15,157 million.
+NVDA's Proceeds from sales of marketable securities as of/for the fiscal year ending January 26, 2025 was $495 million.
+NVDA's Proceeds from sales of marketable securities as of/for the fiscal year ending January 28, 2024 was $50 million.
+NVDA's Proceeds from maturities of marketable securities as of/for the fiscal year ending January 25, 2026 was $11,226 million.
+NVDA's Proceeds from maturities of marketable securities as of/for the fiscal year ending January 26, 2025 was $11,195 million.
+NVDA's Proceeds from maturities of marketable securities as of/for the fiscal year ending January 28, 2024 was $9,732 million.
+NVDA's Proceeds from sales of non-marketable equity securities as of/for the fiscal year ending January 25, 2026 was $84 million.
+NVDA's Proceeds from sales of non-marketable equity securities as of/for the fiscal year ending January 26, 2025 was $171 million.
+NVDA's Proceeds from sales of non-marketable equity securities as of/for the fiscal year ending January 28, 2024 was $1 million.
+NVDA's Purchases of marketable securities as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $40,616 million.
+NVDA's Purchases of marketable securities as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $26,575 million.
+NVDA's Purchases of marketable securities as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $18,211 million.
+NVDA's Purchases of non-marketable equity securities as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $17,502 million.
+NVDA's Purchases of non-marketable equity securities as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $1,486 million.
+NVDA's Purchases of non-marketable equity securities as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $862 million.
+NVDA's Groq, Inc. as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $13,000 million.
+NVDA's Groq, Inc. as of/for the fiscal year ending January 26, 2025 was 0.0.
+NVDA's Groq, Inc. as of/for the fiscal year ending January 28, 2024 was 0.0.
+NVDA's Purchases related to property and equipment and intangible assets as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $6,042 million.
+NVDA's Purchases related to property and equipment and intangible assets as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $3,236 million.
+NVDA's Purchases related to property and equipment and intangible assets as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $1,069 million.
+NVDA's Acquisitions, net of cash acquired as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $1,535 million.
+NVDA's Acquisitions, net of cash acquired as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $1,007 million.
+NVDA's Acquisitions, net of cash acquired as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $83 million.
+NVDA's Other as of/for the fiscal year ending January 25, 2026 was 0.0.
+NVDA's Other as of/for the fiscal year ending January 26, 2025 was $22 million.
+NVDA's Other as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $124 million.
+NVDA's Net cash used in investing activities as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $52,228 million.
+NVDA's Net cash used in investing activities as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $20,421 million.
+NVDA's Net cash used in investing activities as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $10,566 million.
+NVDA's Proceeds related to employee stock plans as of/for the fiscal year ending January 25, 2026 was $644 million.
+NVDA's Proceeds related to employee stock plans as of/for the fiscal year ending January 26, 2025 was $490 million.
+NVDA's Proceeds related to employee stock plans as of/for the fiscal year ending January 28, 2024 was $403 million.
+NVDA's Payments related to repurchases of common stock as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $40,086 million.
+NVDA's Payments related to repurchases of common stock as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $33,706 million.
+NVDA's Payments related to repurchases of common stock as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $9,533 million.
+NVDA's Payments related to employee stock plan taxes as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $7,948 million.
+NVDA's Payments related to employee stock plan taxes as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $6,930 million.
+NVDA's Payments related to employee stock plan taxes as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $2,783 million.
+NVDA's Dividends paid as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $974 million.
+NVDA's Dividends paid as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $834 million.
+NVDA's Dividends paid as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $395 million.
+NVDA's Principal payments on property and equipment and intangible assets as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $101 million.
+NVDA's Principal payments on property and equipment and intangible assets as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $129 million.
+NVDA's Principal payments on property and equipment and intangible assets as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $74 million.
+NVDA's Repayment of debt as of/for the fiscal year ending January 25, 2026 was 0.0.
+NVDA's Repayment of debt as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $1,250 million.
+NVDA's Repayment of debt as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $1,250 million.
+NVDA's Other as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $9 million.
+NVDA's Other as of/for the fiscal year ending January 26, 2025 was 0.0.
+NVDA's Other as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $1 million.
+NVDA's Net cash used in financing activities as of/for the fiscal year ending January 25, 2026 was a decrease/outflow of $48,474 million.
+NVDA's Net cash used in financing activities as of/for the fiscal year ending January 26, 2025 was a decrease/outflow of $42,359 million.
+NVDA's Net cash used in financing activities as of/for the fiscal year ending January 28, 2024 was a decrease/outflow of $13,633 million.
+NVDA's Change in cash and cash equivalents as of/for the fiscal year ending January 25, 2026 was $2,016 million.
+NVDA's Change in cash and cash equivalents as of/for the fiscal year ending January 26, 2025 was $1,309 million.
+NVDA's Change in cash and cash equivalents as of/for the fiscal year ending January 28, 2024 was $3,891 million.
+NVDA's Cash and cash equivalents at beginning of period as of/for the fiscal year ending January 25, 2026 was $8,589 million.
+NVDA's Cash and cash equivalents at beginning of period as of/for the fiscal year ending January 26, 2025 was $7,280 million.
+NVDA's Cash and cash equivalents at beginning of period as of/for the fiscal year ending January 28, 2024 was $3,389 million.
+NVDA's Cash and cash equivalents at end of period as of/for the fiscal year ending January 25, 2026 was $10,605 million.
+NVDA's Cash and cash equivalents at end of period as of/for the fiscal year ending January 26, 2025 was $8,589 million.
+NVDA's Cash and cash equivalents at end of period as of/for the fiscal year ending January 28, 2024 was $7,280 million.
+NVDA's Cash paid for income taxes, net as of/for the fiscal year ending January 25, 2026 was $20,288 million.
+NVDA's Cash paid for income taxes, net as of/for the fiscal year ending January 26, 2025 was $15,118 million.
+NVDA's Cash paid for income taxes, net as of/for the fiscal year ending January 28, 2024 was $6,549 million.

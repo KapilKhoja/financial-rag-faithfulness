@@ -1,0 +1,367 @@
+AAPL's Net sales as of/for the fiscal year ending September 27, 2025 was $416,161 million.
+AAPL's Net sales as of/for the fiscal year ending September 28, 2024 was $391,035 million.
+AAPL's Net sales as of/for the fiscal year ending September 30, 2023 was $383,285 million.
+AAPL's Products as of/for the fiscal year ending September 27, 2025 was $307,003 million.
+AAPL's Products as of/for the fiscal year ending September 28, 2024 was $294,866 million.
+AAPL's Products as of/for the fiscal year ending September 30, 2023 was $298,085 million.
+AAPL's iPhone as of/for the fiscal year ending September 27, 2025 was $209,586 million.
+AAPL's iPhone as of/for the fiscal year ending September 28, 2024 was $201,183 million.
+AAPL's iPhone as of/for the fiscal year ending September 30, 2023 was $200,583 million.
+AAPL's Mac as of/for the fiscal year ending September 27, 2025 was $33,708 million.
+AAPL's Mac as of/for the fiscal year ending September 28, 2024 was $29,984 million.
+AAPL's Mac as of/for the fiscal year ending September 30, 2023 was $29,357 million.
+AAPL's iPad as of/for the fiscal year ending September 27, 2025 was $28,023 million.
+AAPL's iPad as of/for the fiscal year ending September 28, 2024 was $26,694 million.
+AAPL's iPad as of/for the fiscal year ending September 30, 2023 was $28,300 million.
+AAPL's Wearables, Home and Accessories as of/for the fiscal year ending September 27, 2025 was $35,686 million.
+AAPL's Wearables, Home and Accessories as of/for the fiscal year ending September 28, 2024 was $37,005 million.
+AAPL's Wearables, Home and Accessories as of/for the fiscal year ending September 30, 2023 was $39,845 million.
+AAPL's Services as of/for the fiscal year ending September 27, 2025 was $109,158 million.
+AAPL's Services as of/for the fiscal year ending September 28, 2024 was $96,169 million.
+AAPL's Services as of/for the fiscal year ending September 30, 2023 was $85,200 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 27, 2025 was $178,353 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 28, 2024 was $167,045 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 30, 2023 was $162,560 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 27, 2025 was $111,032 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 28, 2024 was $101,328 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 30, 2023 was $94,294 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 27, 2025 was $64,377 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 28, 2024 was $66,952 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 30, 2023 was $72,559 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 27, 2025 was $28,703 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 28, 2024 was $25,052 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 30, 2023 was $24,257 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 27, 2025 was $33,696 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 28, 2024 was $30,658 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 30, 2023 was $29,615 million.
+AAPL's U.S. as of/for the fiscal year ending September 27, 2025 was $151,790 million.
+AAPL's U.S. as of/for the fiscal year ending September 28, 2024 was $142,196 million.
+AAPL's U.S. as of/for the fiscal year ending September 30, 2023 was $138,573 million.
+AAPL's China as of/for the fiscal year ending September 27, 2025 was $64,377 million.
+AAPL's China as of/for the fiscal year ending September 28, 2024 was $66,952 million.
+AAPL's China as of/for the fiscal year ending September 30, 2023 was $72,559 million.
+AAPL's Other countries as of/for the fiscal year ending September 27, 2025 was $199,994 million.
+AAPL's Other countries as of/for the fiscal year ending September 28, 2024 was $181,887 million.
+AAPL's Other countries as of/for the fiscal year ending September 30, 2023 was $172,153 million.
+AAPL's Cost of sales as of/for the fiscal year ending September 27, 2025 was $220,960 million.
+AAPL's Cost of sales as of/for the fiscal year ending September 28, 2024 was $210,352 million.
+AAPL's Cost of sales as of/for the fiscal year ending September 30, 2023 was $214,137 million.
+AAPL's Products as of/for the fiscal year ending September 27, 2025 was $194,116 million.
+AAPL's Products as of/for the fiscal year ending September 28, 2024 was $185,233 million.
+AAPL's Products as of/for the fiscal year ending September 30, 2023 was $189,282 million.
+AAPL's Services as of/for the fiscal year ending September 27, 2025 was $26,844 million.
+AAPL's Services as of/for the fiscal year ending September 28, 2024 was $25,119 million.
+AAPL's Services as of/for the fiscal year ending September 30, 2023 was $24,855 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 27, 2025 was $95,699 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 28, 2024 was $89,587 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 30, 2023 was $92,394 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 27, 2025 was $58,617 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 28, 2024 was $55,197 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 30, 2023 was $54,101 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 27, 2025 was $35,141 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 28, 2024 was $37,519 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 30, 2023 was $39,787 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 27, 2025 was $13,779 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 28, 2024 was $11,744 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 30, 2023 was $11,542 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 27, 2025 was $17,724 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 28, 2024 was $16,305 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 30, 2023 was $16,313 million.
+AAPL's Gross margin as of/for the fiscal year ending September 27, 2025 was $195,201 million.
+AAPL's Gross margin as of/for the fiscal year ending September 28, 2024 was $180,683 million.
+AAPL's Gross margin as of/for the fiscal year ending September 30, 2023 was $169,148 million.
+AAPL's Research and development as of/for the fiscal year ending September 27, 2025 was $34,550 million.
+AAPL's Research and development as of/for the fiscal year ending September 28, 2024 was $31,370 million.
+AAPL's Research and development as of/for the fiscal year ending September 30, 2023 was $29,915 million.
+AAPL's Corporate non-segment as of/for the fiscal year ending September 27, 2025 was $34,550 million.
+AAPL's Corporate non-segment as of/for the fiscal year ending September 28, 2024 was $31,370 million.
+AAPL's Corporate non-segment as of/for the fiscal year ending September 30, 2023 was $29,915 million.
+AAPL's Selling, general and administrative as of/for the fiscal year ending September 27, 2025 was $27,601 million.
+AAPL's Selling, general and administrative as of/for the fiscal year ending September 28, 2024 was $26,097 million.
+AAPL's Selling, general and administrative as of/for the fiscal year ending September 30, 2023 was $24,932 million.
+AAPL's Total operating expenses as of/for the fiscal year ending September 27, 2025 was $62,151 million.
+AAPL's Total operating expenses as of/for the fiscal year ending September 28, 2024 was $57,467 million.
+AAPL's Total operating expenses as of/for the fiscal year ending September 30, 2023 was $54,847 million.
+AAPL's Operating income as of/for the fiscal year ending September 27, 2025 was $133,050 million.
+AAPL's Operating income as of/for the fiscal year ending September 28, 2024 was $123,216 million.
+AAPL's Operating income as of/for the fiscal year ending September 30, 2023 was $114,301 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 27, 2025 was $72,480 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 28, 2024 was $67,656 million.
+AAPL's Operating segments - Americas as of/for the fiscal year ending September 30, 2023 was $60,508 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 27, 2025 was $47,739 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 28, 2024 was $41,790 million.
+AAPL's Operating segments - Europe as of/for the fiscal year ending September 30, 2023 was $36,098 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 27, 2025 was $26,917 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 28, 2024 was $27,082 million.
+AAPL's Operating segments - Greater China as of/for the fiscal year ending September 30, 2023 was $30,328 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 27, 2025 was $13,955 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 28, 2024 was $12,454 million.
+AAPL's Operating segments - Japan as of/for the fiscal year ending September 30, 2023 was $11,888 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 27, 2025 was $14,586 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 28, 2024 was $13,062 million.
+AAPL's Operating segments - Rest of Asia Pacific as of/for the fiscal year ending September 30, 2023 was $12,066 million.
+AAPL's Corporate non-segment as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $42,627 million.
+AAPL's Corporate non-segment as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $38,828 million.
+AAPL's Corporate non-segment as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $36,587 million.
+AAPL's Other income/(expense), net as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $321 million.
+AAPL's Other income/(expense), net as of/for the fiscal year ending September 28, 2024 was $269 million.
+AAPL's Other income/(expense), net as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $565 million.
+AAPL's Income before provision for income taxes as of/for the fiscal year ending September 27, 2025 was $132,729 million.
+AAPL's Income before provision for income taxes as of/for the fiscal year ending September 28, 2024 was $123,485 million.
+AAPL's Income before provision for income taxes as of/for the fiscal year ending September 30, 2023 was $113,736 million.
+AAPL's Provision for income taxes as of/for the fiscal year ending September 27, 2025 was $20,719 million.
+AAPL's Provision for income taxes as of/for the fiscal year ending September 28, 2024 was $29,749 million.
+AAPL's Provision for income taxes as of/for the fiscal year ending September 30, 2023 was $16,741 million.
+AAPL's Net income as of/for the fiscal year ending September 27, 2025 was $112,010 million.
+AAPL's Net income as of/for the fiscal year ending September 28, 2024 was $93,736 million.
+AAPL's Net income as of/for the fiscal year ending September 30, 2023 was $96,995 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 27, 2025 was $112,010 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 28, 2024 was $93,736 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 30, 2023 was $96,995 million.
+AAPL's Basic (in dollars per share) as of/for the fiscal year ending September 27, 2025 was $7.49 per share.
+AAPL's Basic (in dollars per share) as of/for the fiscal year ending September 28, 2024 was $6.11 per share.
+AAPL's Basic (in dollars per share) as of/for the fiscal year ending September 30, 2023 was $6.16 per share.
+AAPL's Diluted (in dollars per share) as of/for the fiscal year ending September 27, 2025 was $7.46 per share.
+AAPL's Diluted (in dollars per share) as of/for the fiscal year ending September 28, 2024 was $6.08 per share.
+AAPL's Diluted (in dollars per share) as of/for the fiscal year ending September 30, 2023 was $6.13 per share.
+AAPL's Basic (in shares) as of/for the fiscal year ending September 27, 2025 was 14,948,500,000 shares.
+AAPL's Basic (in shares) as of/for the fiscal year ending September 28, 2024 was 15,343,783,000 shares.
+AAPL's Basic (in shares) as of/for the fiscal year ending September 30, 2023 was 15,744,231,000 shares.
+AAPL's Diluted (in shares) as of/for the fiscal year ending September 27, 2025 was 15,004,697,000 shares.
+AAPL's Diluted (in shares) as of/for the fiscal year ending September 28, 2024 was 15,408,095,000 shares.
+AAPL's Diluted (in shares) as of/for the fiscal year ending September 30, 2023 was 15,812,547,000 shares.
+AAPL's Cash and cash equivalents as of/for the fiscal year ending September 27, 2025 was $35,934 million.
+AAPL's Cash and cash equivalents as of/for the fiscal year ending September 28, 2024 was $29,943 million.
+AAPL's Cash as of/for the fiscal year ending September 27, 2025 was $28,267 million.
+AAPL's Cash as of/for the fiscal year ending September 28, 2024 was $27,199 million.
+AAPL's Level 1 - Money market funds as of/for the fiscal year ending September 27, 2025 was $5,272 million.
+AAPL's Level 1 - Money market funds as of/for the fiscal year ending September 28, 2024 was $778 million.
+AAPL's Level 1 - Mutual funds as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 1 - Mutual funds as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 1 as of/for the fiscal year ending September 27, 2025 was $5,272 million.
+AAPL's Level 1 as of/for the fiscal year ending September 28, 2024 was $778 million.
+AAPL's Level 2 - U.S. Treasury securities as of/for the fiscal year ending September 27, 2025 was $1,190 million.
+AAPL's Level 2 - U.S. Treasury securities as of/for the fiscal year ending September 28, 2024 was $212 million.
+AAPL's Level 2 - U.S. agency securities as of/for the fiscal year ending September 27, 2025 was $251 million.
+AAPL's Level 2 - U.S. agency securities as of/for the fiscal year ending September 28, 2024 was $155 million.
+AAPL's Level 2 - Non-U.S. government securities as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 2 - Non-U.S. government securities as of/for the fiscal year ending September 28, 2024 was $1,158 million.
+AAPL's Level 2 - Certificates of deposit and time deposits as of/for the fiscal year ending September 27, 2025 was $904 million.
+AAPL's Level 2 - Certificates of deposit and time deposits as of/for the fiscal year ending September 28, 2024 was $387 million.
+AAPL's Level 2 - Commercial paper as of/for the fiscal year ending September 27, 2025 was $50 million.
+AAPL's Level 2 - Commercial paper as of/for the fiscal year ending September 28, 2024 was $28 million.
+AAPL's Level 2 - Corporate debt securities as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 2 - Corporate debt securities as of/for the fiscal year ending September 28, 2024 was $26 million.
+AAPL's Level 2 - Municipal securities as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 2 - Municipal securities as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 2 as of/for the fiscal year ending September 27, 2025 was $2,395 million.
+AAPL's Level 2 as of/for the fiscal year ending September 28, 2024 was $1,966 million.
+AAPL's Marketable securities as of/for the fiscal year ending September 27, 2025 was $18,763 million.
+AAPL's Marketable securities as of/for the fiscal year ending September 28, 2024 was $35,228 million.
+AAPL's Level 1 - Money market funds as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 1 - Money market funds as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 1 - Mutual funds as of/for the fiscal year ending September 27, 2025 was $854 million.
+AAPL's Level 1 - Mutual funds as of/for the fiscal year ending September 28, 2024 was $617 million.
+AAPL's Level 1 as of/for the fiscal year ending September 27, 2025 was $854 million.
+AAPL's Level 1 as of/for the fiscal year ending September 28, 2024 was $617 million.
+AAPL's Level 2 - U.S. Treasury securities as of/for the fiscal year ending September 27, 2025 was $3,712 million.
+AAPL's Level 2 - U.S. Treasury securities as of/for the fiscal year ending September 28, 2024 was $4,087 million.
+AAPL's Level 2 - U.S. agency securities as of/for the fiscal year ending September 27, 2025 was $2,456 million.
+AAPL's Level 2 - U.S. agency securities as of/for the fiscal year ending September 28, 2024 was $703 million.
+AAPL's Level 2 - Non-U.S. government securities as of/for the fiscal year ending September 27, 2025 was $855 million.
+AAPL's Level 2 - Non-U.S. government securities as of/for the fiscal year ending September 28, 2024 was $10,810 million.
+AAPL's Level 2 - Certificates of deposit and time deposits as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 2 - Certificates of deposit and time deposits as of/for the fiscal year ending September 28, 2024 was $478 million.
+AAPL's Level 2 - Commercial paper as of/for the fiscal year ending September 27, 2025 was $50 million.
+AAPL's Level 2 - Commercial paper as of/for the fiscal year ending September 28, 2024 was $1,038 million.
+AAPL's Level 2 - Corporate debt securities as of/for the fiscal year ending September 27, 2025 was $10,623 million.
+AAPL's Level 2 - Corporate debt securities as of/for the fiscal year ending September 28, 2024 was $16,027 million.
+AAPL's Level 2 - Municipal securities as of/for the fiscal year ending September 27, 2025 was $119 million.
+AAPL's Level 2 - Municipal securities as of/for the fiscal year ending September 28, 2024 was $190 million.
+AAPL's Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending September 27, 2025 was $94 million.
+AAPL's Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending September 28, 2024 was $1,278 million.
+AAPL's Level 2 as of/for the fiscal year ending September 27, 2025 was $17,909 million.
+AAPL's Level 2 as of/for the fiscal year ending September 28, 2024 was $34,611 million.
+AAPL's Accounts receivable, net as of/for the fiscal year ending September 27, 2025 was $39,777 million.
+AAPL's Accounts receivable, net as of/for the fiscal year ending September 28, 2024 was $33,410 million.
+AAPL's Vendor non-trade receivables as of/for the fiscal year ending September 27, 2025 was $33,180 million.
+AAPL's Vendor non-trade receivables as of/for the fiscal year ending September 28, 2024 was $32,833 million.
+AAPL's Inventories as of/for the fiscal year ending September 27, 2025 was $5,718 million.
+AAPL's Inventories as of/for the fiscal year ending September 28, 2024 was $7,286 million.
+AAPL's Other current assets as of/for the fiscal year ending September 27, 2025 was $14,585 million.
+AAPL's Other current assets as of/for the fiscal year ending September 28, 2024 was $14,287 million.
+AAPL's Total current assets as of/for the fiscal year ending September 27, 2025 was $147,957 million.
+AAPL's Total current assets as of/for the fiscal year ending September 28, 2024 was $152,987 million.
+AAPL's Marketable securities as of/for the fiscal year ending September 27, 2025 was $77,723 million.
+AAPL's Marketable securities as of/for the fiscal year ending September 28, 2024 was $91,479 million.
+AAPL's Level 1 - Money market funds as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 1 - Money market funds as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 1 - Mutual funds as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 1 - Mutual funds as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 1 as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 1 as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 2 - U.S. Treasury securities as of/for the fiscal year ending September 27, 2025 was $10,946 million.
+AAPL's Level 2 - U.S. Treasury securities as of/for the fiscal year ending September 28, 2024 was $11,380 million.
+AAPL's Level 2 - U.S. agency securities as of/for the fiscal year ending September 27, 2025 was $2,413 million.
+AAPL's Level 2 - U.S. agency securities as of/for the fiscal year ending September 28, 2024 was $4,301 million.
+AAPL's Level 2 - Non-U.S. government securities as of/for the fiscal year ending September 27, 2025 was $5,418 million.
+AAPL's Level 2 - Non-U.S. government securities as of/for the fiscal year ending September 28, 2024 was $5,600 million.
+AAPL's Level 2 - Certificates of deposit and time deposits as of/for the fiscal year ending September 27, 2025 was $13 million.
+AAPL's Level 2 - Certificates of deposit and time deposits as of/for the fiscal year ending September 28, 2024 was $8 million.
+AAPL's Level 2 - Commercial paper as of/for the fiscal year ending September 27, 2025 was 0.0.
+AAPL's Level 2 - Commercial paper as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Level 2 - Corporate debt securities as of/for the fiscal year ending September 27, 2025 was $35,937 million.
+AAPL's Level 2 - Corporate debt securities as of/for the fiscal year ending September 28, 2024 was $47,886 million.
+AAPL's Level 2 - Municipal securities as of/for the fiscal year ending September 27, 2025 was $86 million.
+AAPL's Level 2 - Municipal securities as of/for the fiscal year ending September 28, 2024 was $215 million.
+AAPL's Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending September 27, 2025 was $22,910 million.
+AAPL's Level 2 - Mortgage- and asset-backed securities as of/for the fiscal year ending September 28, 2024 was $22,089 million.
+AAPL's Level 2 as of/for the fiscal year ending September 27, 2025 was $77,723 million.
+AAPL's Level 2 as of/for the fiscal year ending September 28, 2024 was $91,479 million.
+AAPL's Property, plant and equipment, net as of/for the fiscal year ending September 27, 2025 was $49,834 million.
+AAPL's Property, plant and equipment, net as of/for the fiscal year ending September 28, 2024 was $45,680 million.
+AAPL's Other non-current assets as of/for the fiscal year ending September 27, 2025 was $83,727 million.
+AAPL's Other non-current assets as of/for the fiscal year ending September 28, 2024 was $74,834 million.
+AAPL's Total non-current assets as of/for the fiscal year ending September 27, 2025 was $211,284 million.
+AAPL's Total non-current assets as of/for the fiscal year ending September 28, 2024 was $211,993 million.
+AAPL's Total assets as of/for the fiscal year ending September 27, 2025 was $359,241 million.
+AAPL's Total assets as of/for the fiscal year ending September 28, 2024 was $364,980 million.
+AAPL's Accounts payable as of/for the fiscal year ending September 27, 2025 was $69,860 million.
+AAPL's Accounts payable as of/for the fiscal year ending September 28, 2024 was $68,960 million.
+AAPL's Other current liabilities as of/for the fiscal year ending September 27, 2025 was $66,387 million.
+AAPL's Other current liabilities as of/for the fiscal year ending September 28, 2024 was $78,304 million.
+AAPL's Deferred revenue as of/for the fiscal year ending September 27, 2025 was $9,055 million.
+AAPL's Deferred revenue as of/for the fiscal year ending September 28, 2024 was $8,249 million.
+AAPL's Commercial paper as of/for the fiscal year ending September 27, 2025 was $7,979 million.
+AAPL's Commercial paper as of/for the fiscal year ending September 28, 2024 was $9,967 million.
+AAPL's Commercial paper as of/for the fiscal year ending September 27, 2025 was $8,000 million.
+AAPL's Commercial paper as of/for the fiscal year ending September 28, 2024 was $10,000 million.
+AAPL's Term debt as of/for the fiscal year ending September 27, 2025 was $12,350 million.
+AAPL's Term debt as of/for the fiscal year ending September 28, 2024 was $10,912 million.
+AAPL's Total current liabilities as of/for the fiscal year ending September 27, 2025 was $165,631 million.
+AAPL's Total current liabilities as of/for the fiscal year ending September 28, 2024 was $176,392 million.
+AAPL's Term debt as of/for the fiscal year ending September 27, 2025 was $78,328 million.
+AAPL's Term debt as of/for the fiscal year ending September 28, 2024 was $85,750 million.
+AAPL's Other non-current liabilities as of/for the fiscal year ending September 27, 2025 was $41,549 million.
+AAPL's Other non-current liabilities as of/for the fiscal year ending September 28, 2024 was $45,888 million.
+AAPL's Total non-current liabilities as of/for the fiscal year ending September 27, 2025 was $119,877 million.
+AAPL's Total non-current liabilities as of/for the fiscal year ending September 28, 2024 was $131,638 million.
+AAPL's Total liabilities as of/for the fiscal year ending September 27, 2025 was $285,508 million.
+AAPL's Total liabilities as of/for the fiscal year ending September 28, 2024 was $308,030 million.
+AAPL's Common stock, shares outstanding (in shares) as of/for the fiscal year ending September 27, 2025 was 14,773,260,000 shares.
+AAPL's Common stock, shares outstanding (in shares) as of/for the fiscal year ending September 28, 2024 was 15,116,786,000 shares.
+AAPL's Common Stock, $0.00001 par value per share as of/for the fiscal year ending September 27, 2025 was $14773260000.00 per share.
+AAPL's Common Stock, $0.00001 par value per share as of/for the fiscal year ending September 28, 2024 was $15116786000.00 per share.
+AAPL's Common stock, shares issued (in shares) as of/for the fiscal year ending September 27, 2025 was 14,773,260,000 shares.
+AAPL's Common stock, shares issued (in shares) as of/for the fiscal year ending September 28, 2024 was 15,116,786,000 shares.
+AAPL's Common stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 14,773,260 and 15,116,786 shares issued and outstanding, respectively as of/for the fiscal year ending September 27, 2025 was $93,568 million.
+AAPL's Common stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 14,773,260 and 15,116,786 shares issued and outstanding, respectively as of/for the fiscal year ending September 28, 2024 was $83,276 million.
+AAPL's Accumulated deficit as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $14,264 million.
+AAPL's Accumulated deficit as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $19,154 million.
+AAPL's Accumulated other comprehensive loss as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $5,571 million.
+AAPL's Accumulated other comprehensive loss as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $7,172 million.
+AAPL's Total shareholders’ equity as of/for the fiscal year ending September 27, 2025 was $73,733 million.
+AAPL's Total shareholders’ equity as of/for the fiscal year ending September 28, 2024 was $56,950 million.
+AAPL's Common stock and additional paid-in capital as of/for the fiscal year ending September 27, 2025 was $93,568 million.
+AAPL's Common stock and additional paid-in capital as of/for the fiscal year ending September 28, 2024 was $83,276 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $14,264 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $19,154 million.
+AAPL's Accumulated other comprehensive income/(loss) as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $5,571 million.
+AAPL's Accumulated other comprehensive income/(loss) as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $7,172 million.
+AAPL's Total liabilities and shareholders’ equity as of/for the fiscal year ending September 27, 2025 was $359,241 million.
+AAPL's Total liabilities and shareholders’ equity as of/for the fiscal year ending September 28, 2024 was $364,980 million.
+AAPL's Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances as of/for the fiscal year ending September 27, 2025 was $29,943 million.
+AAPL's Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances as of/for the fiscal year ending September 28, 2024 was $30,737 million.
+AAPL's Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances as of/for the fiscal year ending September 30, 2023 was $24,977 million.
+AAPL's Net income as of/for the fiscal year ending September 27, 2025 was $112,010 million.
+AAPL's Net income as of/for the fiscal year ending September 28, 2024 was $93,736 million.
+AAPL's Net income as of/for the fiscal year ending September 30, 2023 was $96,995 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 27, 2025 was $112,010 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 28, 2024 was $93,736 million.
+AAPL's Retained earnings/(Accumulated deficit) as of/for the fiscal year ending September 30, 2023 was $96,995 million.
+AAPL's Depreciation and amortization as of/for the fiscal year ending September 27, 2025 was $11,698 million.
+AAPL's Depreciation and amortization as of/for the fiscal year ending September 28, 2024 was $11,445 million.
+AAPL's Depreciation and amortization as of/for the fiscal year ending September 30, 2023 was $11,519 million.
+AAPL's Share-based compensation expense as of/for the fiscal year ending September 27, 2025 was $12,863 million.
+AAPL's Share-based compensation expense as of/for the fiscal year ending September 28, 2024 was $11,688 million.
+AAPL's Share-based compensation expense as of/for the fiscal year ending September 30, 2023 was $10,833 million.
+AAPL's Other as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $89 million.
+AAPL's Other as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $2,266 million.
+AAPL's Other as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $2,227 million.
+AAPL's Accounts receivable, net as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $6,682 million.
+AAPL's Accounts receivable, net as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $3,788 million.
+AAPL's Accounts receivable, net as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $1,688 million.
+AAPL's Vendor non-trade receivables as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $347 million.
+AAPL's Vendor non-trade receivables as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $1,356 million.
+AAPL's Vendor non-trade receivables as of/for the fiscal year ending September 30, 2023 was $1,271 million.
+AAPL's Inventories as of/for the fiscal year ending September 27, 2025 was $1,400 million.
+AAPL's Inventories as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $1,046 million.
+AAPL's Inventories as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $1,618 million.
+AAPL's Other current and non-current assets as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $9,197 million.
+AAPL's Other current and non-current assets as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $11,731 million.
+AAPL's Other current and non-current assets as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $5,684 million.
+AAPL's Accounts payable as of/for the fiscal year ending September 27, 2025 was $902 million.
+AAPL's Accounts payable as of/for the fiscal year ending September 28, 2024 was $6,020 million.
+AAPL's Accounts payable as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $1,889 million.
+AAPL's Other current and non-current liabilities as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $11,076 million.
+AAPL's Other current and non-current liabilities as of/for the fiscal year ending September 28, 2024 was $15,552 million.
+AAPL's Other current and non-current liabilities as of/for the fiscal year ending September 30, 2023 was $3,031 million.
+AAPL's Cash generated by operating activities as of/for the fiscal year ending September 27, 2025 was $111,482 million.
+AAPL's Cash generated by operating activities as of/for the fiscal year ending September 28, 2024 was $118,254 million.
+AAPL's Cash generated by operating activities as of/for the fiscal year ending September 30, 2023 was $110,543 million.
+AAPL's Purchases of marketable securities as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $24,407 million.
+AAPL's Purchases of marketable securities as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $48,656 million.
+AAPL's Purchases of marketable securities as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $29,513 million.
+AAPL's Proceeds from maturities of marketable securities as of/for the fiscal year ending September 27, 2025 was $40,907 million.
+AAPL's Proceeds from maturities of marketable securities as of/for the fiscal year ending September 28, 2024 was $51,211 million.
+AAPL's Proceeds from maturities of marketable securities as of/for the fiscal year ending September 30, 2023 was $39,686 million.
+AAPL's Proceeds from sales of marketable securities as of/for the fiscal year ending September 27, 2025 was $12,890 million.
+AAPL's Proceeds from sales of marketable securities as of/for the fiscal year ending September 28, 2024 was $11,135 million.
+AAPL's Proceeds from sales of marketable securities as of/for the fiscal year ending September 30, 2023 was $5,828 million.
+AAPL's Payments for acquisition of property, plant and equipment as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $12,715 million.
+AAPL's Payments for acquisition of property, plant and equipment as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $9,447 million.
+AAPL's Payments for acquisition of property, plant and equipment as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $10,959 million.
+AAPL's Other as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $1,480 million.
+AAPL's Other as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $1,308 million.
+AAPL's Other as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $1,337 million.
+AAPL's Cash generated by investing activities as of/for the fiscal year ending September 27, 2025 was $15,195 million.
+AAPL's Cash generated by investing activities as of/for the fiscal year ending September 28, 2024 was $2,935 million.
+AAPL's Cash generated by investing activities as of/for the fiscal year ending September 30, 2023 was $3,705 million.
+AAPL's Payments for taxes related to net share settlement of equity awards as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $5,960 million.
+AAPL's Payments for taxes related to net share settlement of equity awards as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $5,441 million.
+AAPL's Payments for taxes related to net share settlement of equity awards as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $5,431 million.
+AAPL's Restricted stock units as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $6,100 million.
+AAPL's Restricted stock units as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $5,600 million.
+AAPL's Restricted stock units as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $5,600 million.
+AAPL's Payments for dividends and dividend equivalents as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $15,421 million.
+AAPL's Payments for dividends and dividend equivalents as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $15,234 million.
+AAPL's Payments for dividends and dividend equivalents as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $15,025 million.
+AAPL's Repurchases of common stock as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $90,711 million.
+AAPL's Repurchases of common stock as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $94,949 million.
+AAPL's Repurchases of common stock as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $77,550 million.
+AAPL's Proceeds from issuance of term debt, net as of/for the fiscal year ending September 27, 2025 was $4,481 million.
+AAPL's Proceeds from issuance of term debt, net as of/for the fiscal year ending September 28, 2024 was 0.0.
+AAPL's Proceeds from issuance of term debt, net as of/for the fiscal year ending September 30, 2023 was $5,228 million.
+AAPL's Repayments of term debt as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $10,932 million.
+AAPL's Repayments of term debt as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $9,958 million.
+AAPL's Repayments of term debt as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $11,151 million.
+AAPL's Proceeds from/(Repayments of) commercial paper, net as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $2,032 million.
+AAPL's Proceeds from/(Repayments of) commercial paper, net as of/for the fiscal year ending September 28, 2024 was $3,960 million.
+AAPL's Proceeds from/(Repayments of) commercial paper, net as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $3,978 million.
+AAPL's Other as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $111 million.
+AAPL's Other as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $361 million.
+AAPL's Other as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $581 million.
+AAPL's Cash used in financing activities as of/for the fiscal year ending September 27, 2025 was a decrease/outflow of $120,686 million.
+AAPL's Cash used in financing activities as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $121,983 million.
+AAPL's Cash used in financing activities as of/for the fiscal year ending September 30, 2023 was a decrease/outflow of $108,488 million.
+AAPL's Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents as of/for the fiscal year ending September 27, 2025 was $5,991 million.
+AAPL's Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents as of/for the fiscal year ending September 28, 2024 was a decrease/outflow of $794 million.
+AAPL's Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents as of/for the fiscal year ending September 30, 2023 was $5,760 million.
+AAPL's Cash, cash equivalents, and restricted cash and cash equivalents, ending balances as of/for the fiscal year ending September 27, 2025 was $35,934 million.
+AAPL's Cash, cash equivalents, and restricted cash and cash equivalents, ending balances as of/for the fiscal year ending September 28, 2024 was $29,943 million.
+AAPL's Cash, cash equivalents, and restricted cash and cash equivalents, ending balances as of/for the fiscal year ending September 30, 2023 was $30,737 million.
+AAPL's Cash paid for income taxes, net as of/for the fiscal year ending September 27, 2025 was $43,369 million.
+AAPL's Cash paid for income taxes, net as of/for the fiscal year ending September 28, 2024 was $26,102 million.
+AAPL's Cash paid for income taxes, net as of/for the fiscal year ending September 30, 2023 was $18,679 million.

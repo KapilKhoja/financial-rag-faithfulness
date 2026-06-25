@@ -1,0 +1,51 @@
+Question Number,Question,Source,Ticker
+1,What was the total net income for JPMorgan Chase in 2025?,"Answer: $57,048,000,000. Source: JPM_income_statement.csv [cite: 37]",JPM
+2,What was the total net income for JPMorgan Chase in 2024?,"Answer: $58,471,000,000. Source: JPM_income_statement.csv [cite: 37]",JPM
+3,What was the diluted earnings per share for JPMorgan Chase in 2025?,Answer: $20.02 per share. Source: JPM_income_statement.csv [cite: 42],JPM
+4,What was the basic earnings per share for JPMorgan Chase in 2025?,Answer: $20.05 per share. Source: JPM_income_statement.csv [cite: 42],JPM
+5,What was the total net revenue for the firm in 2025?,"Answer: $182,447,000,000. Source: JPM_income_statement.csv [cite: 38]",JPM
+6,What were the investment banking fees reported for 2025?,"Answer: $9,615,000,000. Source: JPM_income_statement.csv [cite: 37]",JPM
+7,What was the total compensation expense for 2025?,"Answer: $54,487,000,000. Source: JPM_income_statement.csv [cite: 39]",JPM
+8,How much was the provision for credit losses in 2025?,"Answer: $14,212,000,000. Source: JPM_income_statement.csv [cite: 38]",JPM
+9,What were the total interest expenses in 2025?,"Answer: $97,898,000,000. Source: JPM_income_statement.csv [cite: 38]",JPM
+10,What were the asset management fees in 2025?,"Answer: $20,327,000,000. Source: JPM_income_statement.csv [cite: 37]",JPM
+11,What was the income before income tax expense in 2025?,"Answer: $72,595,000,000. Source: JPM_income_statement.csv [cite: 40]",JPM
+12,What was the total income tax expense in 2025?,"Answer: $15,547,000,000. Source: JPM_income_statement.csv [cite: 40]",JPM
+13,"What were the total assets as of December 31, 2025?","Answer: $4,424,900,000,000. Source: JPM_balance_sheet.csv [cite: 20]",JPM
+14,"What were the total assets as of December 31, 2024?","Answer: $4,002,814,000,000. Source: JPM_balance_sheet.csv [cite: 20]",JPM
+15,"What was the value of cash and due from banks on Dec 31, 2025?","Answer: $21,742,000,000. Source: JPM_balance_sheet.csv [cite: 1]",JPM
+16,"What was the total deposits as of Dec 31, 2025?","Answer: $2,559,320,000,000. Source: JPM_balance_sheet.csv [cite: 22]",JPM
+17,"What were the total liabilities as of Dec 31, 2025?","Answer: $4,062,462,000,000. Source: JPM_balance_sheet.csv [cite: 27]",JPM
+18,"What was the total stockholders' equity as of Dec 31, 2025?","Answer: $362,438,000,000. Source: JPM_balance_sheet.csv [cite: 31]",JPM
+19,"What was the trading assets value on Dec 31, 2025?","Answer: $802,873,000,000. Source: JPM_balance_sheet.csv [cite: 3]",JPM
+20,What were the total debt securities available for sale in 2025?,"Answer: $507,198,000,000. Source: JPM_balance_sheet.csv [cite: 5]",JPM
+21,How much were the total held-to-maturity securities in 2025?,"Answer: $270,134,000,000. Source: JPM_balance_sheet.csv [cite: 8]",JPM
+22,"What was the allowance for loan losses as of Dec 31, 2025?","Answer: -$25,765,000,000. Source: JPM_balance_sheet.csv [cite: 15]",JPM
+23,"What were the premises and equipment assets as of Dec 31, 2025?","Answer: $36,244,000,000. Source: JPM_balance_sheet.csv [cite: 18]",JPM
+24,What were the total long-term debt liabilities in 2025?,"Answer: $435,206,000,000. Source: JPM_balance_sheet.csv [cite: 24]",JPM
+25,What was the net cash provided by (used in) operating activities in 2025?,"Answer: -$147,782,000,000. Source: JPM_cash_flow.csv [cite: 33]",JPM
+26,What was the net cash provided by (used in) investing activities in 2025?,"Answer: -$265,565,000,000. Source: JPM_cash_flow.csv [cite: 34]",JPM
+27,What was the net cash provided by (used in) financing activities in 2025?,"Answer: $269,533,000,000. Source: JPM_cash_flow.csv [cite: 35]",JPM
+28,What were the total cash interest payments in 2025?,"Answer: $96,436,000,000. Source: JPM_cash_flow.csv [cite: 36]",JPM
+29,How much was spent on common stock repurchases in 2025?,"Answer: -$31,591,000,000. Source: JPM_cash_flow.csv [cite: 35]",JPM
+30,How much were dividends paid in 2025?,"Answer: -$16,625,000,000. Source: JPM_cash_flow.csv [cite: 35]",JPM
+31,What was the depreciation and amortization expense in 2025?,"Answer: $8,821,000,000. Source: JPM_cash_flow.csv [cite: 33]",JPM
+32,How much was the proceeds from issuance of preferred stock in 2025?,"Answer: $3,000,000,000. Source: JPM_cash_flow.csv [cite: 35]",JPM
+33,When was JPMorgan Chase & Co. incorporated?,Answer: 1968. Source: JPM.txt [cite: 43],JPM
+34,What are the firm's three reportable business segments?,"Answer: Consumer & Community Banking (CCB), Commercial & Investment Bank (CIB), and Asset & Wealth Management (AWM). Source: JPM.txt [cite: 52]",JPM
+35,What is the name of the firm's principal bank subsidiary?,"Answer: JPMorgan Chase Bank, National Association. Source: JPM.txt [cite: 46]",JPM
+36,"What was the firm's total employee count as of December 31, 2025?","Answer: 318,512. Source: JPM.txt [cite: 191]",JPM
+37,What percentage of the firm's employees are located in the U.S.?,Answer: 58%. Source: JPM.txt [cite: 192],JPM
+38,Who is the principal supervisor of JPMorgan Chase & Co.?,Answer: The Federal Reserve (Board of Governors). Source: JPM.txt [cite: 64],JPM
+39,What is the primary role of the FDIC regarding a bank's insolvency?,Answer: It may be appointed as conservator or receiver under the Federal Deposit Insurance Act. Source: JPM.txt [cite: 118],JPM
+40,What does the Bank Secrecy Act (BSA) require financial institutions to do?,Answer: Establish a risk-based system of internal controls reasonably designed to prevent money laundering and the financing of terrorism. Source: JPM.txt [cite: 172],JPM
+41,Where is J.P. Morgan Securities plc based?,Answer: United Kingdom. Source: JPM.txt [cite: 48],JPM
+42,What are the firm's non-bank subsidiaries regulated by?,Answer: Securities and Exchange Commission (SEC) and the Financial Industry Regulatory Authority (FINRA). Source: JPM.txt [cite: 68],JPM
+43,What is the function of the Stress Capital Buffer (SCB)?,"Answer: It is used as part of the Firm's applicable capital buffers, determined by the Federal Reserve. Source: JPM.txt [cite: 89]",JPM
+44,What is the purpose of the firm's 'Leadership Edge' program?,Answer: Creating one Firmwide leadership culture. Source: JPM.txt [cite: 210],JPM
+45,Which regulation impacts the firm regarding sustainability reporting?,Answer: Corporate Sustainability Reporting Directive (CSRD). Source: JPM.txt [cite: 186],JPM
+46,What happens if a bank fails to maintain satisfactory ratings under the Community Reinvestment Act?,Answer: The Federal Reserve must prohibit the FHC from engaging in new activities or acquiring companies. Source: JPM.txt [cite: 77],JPM
+47,Which entity is the firm's principal non-bank subsidiary?,Answer: J.P. Morgan Securities LLC. Source: JPM.txt [cite: 46],JPM
+48,What does 'JPMSE' stand for?,Answer: J.P. Morgan SE. Source: JPM.txt [cite: 48],JPM
+49,When did the new rules for Basel III framework become effective in the EU?,"Answer: January 1, 2025. Source: JPM.txt [cite: 86]",JPM
+50,What is the designated reserve ratio goal set by the FDIC for the deposit insurance fund?,Answer: 2%. Source: JPM.txt [cite: 117],JPM

@@ -1,0 +1,399 @@
+question,gold_source,answer,cited_chunk_number,cited_chunk_text,faithfulness_verdict
+What are the four principles that guide Amazon's business?,"Amazon is guided by four principles: customer obsession rather than competitor focus, passion for invention, commitment to operational excellence, and long-term thinking. [cite: 4]","The four principles that guide Amazon's business are: 
+1. Customer obsession rather than competitor focus
+2. Passion for invention
+3. Commitment to operational excellence
+4. Long-term thinking",1.0,"Item 1 - Business
+
+Item 1.Business
+
+This Annual Report on Form 10-K and the documents incorporated herein by reference contain forward-looking statements based on expectations, estimates, and projections as of the date of this filing. Actual results and outcomes may differ materially from those expressed in forward-looking statements. See Item 1A of Part I — “Risk Factors.” As used herein, “Amazon.com,” “we,” “our,” and similar terms include Amazon.com, Inc. and its subsidiaries, unless the context indicates otherwise. General
+
+We seek to be Earth’s most customer-centric company. We are guided by four principles: customer obsession rather than competitor focus, passion for invention, commitment to operational excellence, and long-term thinking. In each of our segments, we serve our primary customer sets, consisting of consumers, sellers, developers, enterprises, content creators, advertisers, and employees. We have organized our operations into three segments: North America, International, and Amazon Web Services (“AWS”). These segments reflect the way the Company evaluates its business performance and manages its operations. Information on our net sales is contained in Item 8 of Part II, “Financial Statements and Supplementary Data — Note 10 — Segment Information.”
+
+Consumers
+
+We serve consumers through our online and physical stores and focus on selection, price, and convenience. We design our stores to enable hundreds of millions of unique products to be sold by us and by third parties across dozens of product categories. Customers access our offerings through our websites, mobile apps, Alexa, devices, streaming, and physically visiting our stores.",SUPPORTED
+What are the three main segments that Amazon uses to evaluate its business performance?,"Amazon has organized its operations into three segments: North America, International, and Amazon Web Services (AWS). [cite: 6]","The three main segments that Amazon uses to evaluate its business performance are: North America, International, and Amazon Web Services (“AWS”).",1.0,"Item 1 - Business
+
+Item 1.Business
+
+This Annual Report on Form 10-K and the documents incorporated herein by reference contain forward-looking statements based on expectations, estimates, and projections as of the date of this filing. Actual results and outcomes may differ materially from those expressed in forward-looking statements. See Item 1A of Part I — “Risk Factors.” As used herein, “Amazon.com,” “we,” “our,” and similar terms include Amazon.com, Inc. and its subsidiaries, unless the context indicates otherwise. General
+
+We seek to be Earth’s most customer-centric company. We are guided by four principles: customer obsession rather than competitor focus, passion for invention, commitment to operational excellence, and long-term thinking. In each of our segments, we serve our primary customer sets, consisting of consumers, sellers, developers, enterprises, content creators, advertisers, and employees. We have organized our operations into three segments: North America, International, and Amazon Web Services (“AWS”). These segments reflect the way the Company evaluates its business performance and manages its operations. Information on our net sales is contained in Item 8 of Part II, “Financial Statements and Supplementary Data — Note 10 — Segment Information.”
+
+Consumers
+
+We serve consumers through our online and physical stores and focus on selection, price, and convenience. We design our stores to enable hundreds of millions of unique products to be sold by us and by third parties across dozens of product categories. Customers access our offerings through our websites, mobile apps, Alexa, devices, streaming, and physically visiting our stores.",SUPPORTED
+What are the primary ways Amazon fulfills customer orders?,"Amazon fulfills customer orders through North America and International fulfillment networks, co-sourced and outsourced arrangements in certain countries, digital delivery, and physical stores. [cite: 15, 16]","The primary ways Amazon fulfills customer orders are through: 
+- North America and International fulfillment networks that Amazon operates; 
+- Co-sourced and outsourced arrangements in certain countries; 
+- Digital delivery; 
+- Physical stores.",1.0,"We also manufacture and sell electronic devices, including Kindle, Fire tablet, Fire TV, Echo, Ring, Blink, and eero, and we develop and produce media content. We seek to offer our customers low prices, fast and free delivery, easy-to-use functionality, and timely customer service. In addition, we offer subscription services such as Amazon Prime, a membership program that includes fast, free shipping on tens of millions of items, access to award-winning movies and series, live sports, and other benefits. We fulfill customer orders in a number of ways, including through: North America and International fulfillment networks that we operate; co-sourced and outsourced arrangements in certain countries; digital delivery; and through our physical stores. We operate customer service centers globally, which are supplemented by co-sourced arrangements. See Item 2 of Part I, “Properties.”
+
+Sellers
+
+We offer programs that enable sellers to grow their businesses, sell their products in our stores, and fulfill orders using our services. We are not the seller of record in these transactions. We earn fixed fees, a percentage of sales, per-unit activity fees, interest, or some combination thereof, for our seller programs. Developers and Enterprises
+
+We serve developers and enterprises of all sizes, including start-ups, government agencies, and academic institutions, through AWS, which offers a broad set of on-demand technology services, including compute, storage, database, analytics, artificial intelligence and machine learning, and other services.",SUPPORTED
+What types of on-demand technology services does AWS offer to developers and enterprises?,"AWS offers a broad set of on-demand technology services, including compute, storage, database, analytics, artificial intelligence and machine learning, and other services. [cite: 21]","AWS offers a broad set of on-demand technology services to developers and enterprises, including compute, storage, database, analytics, artificial intelligence and machine learning, and other services.",2.0,"We also manufacture and sell electronic devices, including Kindle, Fire tablet, Fire TV, Echo, Ring, Blink, and eero, and we develop and produce media content. We seek to offer our customers low prices, fast and free delivery, easy-to-use functionality, and timely customer service. In addition, we offer subscription services such as Amazon Prime, a membership program that includes fast, free shipping on tens of millions of items, access to award-winning movies and series, live sports, and other benefits. We fulfill customer orders in a number of ways, including through: North America and International fulfillment networks that we operate; co-sourced and outsourced arrangements in certain countries; digital delivery; and through our physical stores. We operate customer service centers globally, which are supplemented by co-sourced arrangements. See Item 2 of Part I, “Properties.”
+
+Sellers
+
+We offer programs that enable sellers to grow their businesses, sell their products in our stores, and fulfill orders using our services. We are not the seller of record in these transactions. We earn fixed fees, a percentage of sales, per-unit activity fees, interest, or some combination thereof, for our seller programs. Developers and Enterprises
+
+We serve developers and enterprises of all sizes, including start-ups, government agencies, and academic institutions, through AWS, which offers a broad set of on-demand technology services, including compute, storage, database, analytics, artificial intelligence and machine learning, and other services.",SUPPORTED
+Who does Amazon consider as its current and potential competitors in the retail and digital market?,"Competitors include physical, e-commerce, and omnichannel retailers, publishers, vendors, distributors, manufacturers, and producers of the products offered to consumers and businesses. [cite: 26]","Amazon considers the following as its current and potential competitors in the retail and digital market:
+
+(1) physical, e-commerce, and omnichannel retailers, publishers, vendors, distributors, manufacturers, and producers of the products 
+(2) publishers, producers, and distributors of physical, digital, and interactive media 
+(3) web search engines, comparison shopping websites, social networks, web portals, virtual assistants, and other online and app-based means of discovering, using, or acquiring goods and services 
+(4) companies that provide e-commerce services 
+(5) companies that provide fulfillment and logistics services 
+(6) companies that provide information technology services or products 
+(7) companies that design, manufacture, market, or sell consumer electronics, communications, and other electronic devices and services
+(8) companies that sell grocery products online and in physical stores
+(9) companies that provide advertising services 
+(10) providers of virtual or in-person healthcare services.",,,UNSUPPORTED
+How does seasonality affect Amazon's business operations?,"Amazon's business is affected by seasonality, which historically has resulted in higher sales volume during the fourth quarter, which ends December 31. [cite: 45]","Amazon's business operations are affected by seasonality, which historically has resulted in higher sales volume during the fourth quarter, which ends on December 31. Additionally, the company experiences fluctuations in demand due to seasonality, promotions, product launches, and other factors, and expects a disproportionate amount of its retail sales to occur during the fourth quarter. This can lead to increased strain on operations, including the need to stock or restock popular products in sufficient amounts, and increased shipping costs due to complimentary upgrades, split-shipments, and additional long-zone shipments necessary to ensure timely delivery during the holiday season.",1.0,"Additionally, we have filed U.S. and international patent applications covering certain of our proprietary technology. Seasonality
+
+Our business is affected by seasonality, which historically has resulted in higher sales volume during our fourth quarter, which ends December 31. Human Capital
+
+Our employees are critical to our mission of being Earth’s most customer-centric company. As of December 31, 2025, we employed approximately 1,576,000 full-time and part-time employees. Additionally, we use independent contractors and temporary personnel to supplement our workforce. Competition for qualified personnel is intense, particularly for software engineers, computer scientists, and other technical staff (including for artificial intelligence and machine learning technologies), and constrained labor markets have increased competition for personnel across other parts of our business. We strive to be Earth’s best employer. We rely on numerous and evolving initiatives to implement this objective and invent mechanisms for talent development, including competitive pay and benefits, flexible work arrangements, and skills training and educational programs such as Amazon Career Choice (education funding for eligible employees). Over 300,000 Amazon employees around the world have participated in Career Choice. We also continue to inspect and refine the mechanisms we use to hire, develop, evaluate, and retain our employees. In addition, safety is integral to everything we do at Amazon and we continue to invest in safety improvements such as capital improvements, new safety technology, vehicle safety controls, and engineering ergonomic solutions. Our safety team is dedicated to using the science of safety to solve complex problems and establish new industry best practices.",UNSUPPORTED
+How many full-time and part-time employees did Amazon have at the end of 2025?,"As of December 31, 2025, Amazon employed approximately 1,576,000 full-time and part-time employees. [cite: 46]","As of December 31, 2025, Amazon employed approximately 1,576,000 full-time and part-time employees.",1.0,"Additionally, we have filed U.S. and international patent applications covering certain of our proprietary technology. Seasonality
+
+Our business is affected by seasonality, which historically has resulted in higher sales volume during our fourth quarter, which ends December 31. Human Capital
+
+Our employees are critical to our mission of being Earth’s most customer-centric company. As of December 31, 2025, we employed approximately 1,576,000 full-time and part-time employees. Additionally, we use independent contractors and temporary personnel to supplement our workforce. Competition for qualified personnel is intense, particularly for software engineers, computer scientists, and other technical staff (including for artificial intelligence and machine learning technologies), and constrained labor markets have increased competition for personnel across other parts of our business. We strive to be Earth’s best employer. We rely on numerous and evolving initiatives to implement this objective and invent mechanisms for talent development, including competitive pay and benefits, flexible work arrangements, and skills training and educational programs such as Amazon Career Choice (education funding for eligible employees). Over 300,000 Amazon employees around the world have participated in Career Choice. We also continue to inspect and refine the mechanisms we use to hire, develop, evaluate, and retain our employees. In addition, safety is integral to everything we do at Amazon and we continue to invest in safety improvements such as capital improvements, new safety technology, vehicle safety controls, and engineering ergonomic solutions. Our safety team is dedicated to using the science of safety to solve complex problems and establish new industry best practices.",SUPPORTED
+Who serves as the President and Chief Executive Officer of Amazon?,"Andrew R. Jassy has served as President and Chief Executive Officer since July 2021. [cite: 57, 59]",Andrew R. Jassy serves as the President and Chief Executive Officer of Amazon.,2.0,"We also provide mentorship and support resources to our employees, and have deployed numerous programs that advance employee engagement, communication, and feedback. Available Information
+
+Our investor relations website is amazon.com/ir and we encourage investors to use it as a way of easily finding information about us. We promptly make available on this website, free of charge, the reports that we file or furnish with the Securities and Exchange Commission (“SEC”), corporate governance information (including our Code of Business Conduct and Ethics), and select press releases. Executive Officers and Directors
+
+The following tables set forth certain information regarding our Executive Officers and Directors as of January 28, 2026:
+
+Information About Our Executive Officers
+
+NameAgePosition
+
+Jeffrey P. Bezos62Executive Chair 
+
+Andrew R. Jassy58President and Chief Executive Officer
+
+Matthew S. Garman49CEO Amazon Web Services
+
+Douglas J. Herrington59CEO Worldwide Amazon Stores
+
+Brian T. Olsavsky62Senior Vice President and Chief Financial Officer
+
+Shelley L. Reynolds61Vice President, Worldwide Controller, and Principal Accounting Officer
+
+David A. Zapolsky62Senior Vice President, Chief Global Affairs & Legal Officer
+
+Jeffrey P. Bezos. Mr. Bezos founded Amazon.com in 1994 and has served as Executive Chair since July 2021. He has served as Chair of the Board since 1994 and served as Chief Executive Officer from May 1996 until July 2021, and as President from 1994 until June 1999 and again from October 2000 to July 2021. Andrew R. Jassy. Mr.",SUPPORTED
+Who was appointed as the CEO of Amazon Web Services in June 2024?,"Matthew S. Garman has served as CEO Amazon Web Services since June 2024. [cite: 57, 60]",Matthew S. Garman was appointed as the CEO of Amazon Web Services in June 2024.,1.0,"Jassy has served as President and Chief Executive Officer since July 2021, CEO Amazon Web Services from April 2016 until July 2021, and Senior Vice President, Amazon Web Services, from April 2006 until April 2016. Matthew S. Garman. Mr. Garman has served as CEO Amazon Web Services since June 2024, Senior Vice President, Amazon Web Services from February 2021 until June 2024, Vice President, Marketing, Sales and Support of Amazon Web Services from January 2020 to February 2021, Vice President, AWS Compute Services from September 2018 to January 2020, and Vice President, EC2 from December 2012 to September 2018. Douglas J. Herrington. Mr. Herrington has served as CEO Worldwide Amazon Stores since July 2022, Senior Vice President, North America Consumer from January 2015 to July 2022, Senior Vice President, Consumables from May 2014 to December 2014, and Vice President, Consumables from May 2005 to April 2014. Brian T. Olsavsky. Mr. Olsavsky has served as Senior Vice President and Chief Financial Officer since June 2015, Vice President, Finance for the Global Consumer Business from December 2011 to June 2015, and numerous financial leadership roles across Amazon with global responsibility since April 2002. Shelley L. Reynolds. Ms. Reynolds has served as Vice President, Worldwide Controller, and Principal Accounting Officer since April 2007. David A. Zapolsky. Mr. Zapolsky has served as Senior Vice President, Chief Global Affairs & Legal Officer since February 2025.",SUPPORTED
+What are the potential negative impacts of climate change on Amazon's operations?,"Potential negative impacts include increased operating costs due to extreme weather, increased investment for a low-carbon transition, decreased demand from changing customer behavior, increased compliance costs, and reputational damage. [cite: 183, 184, 185, 186, 187]","The potential negative impacts of climate change on Amazon's operations include: 
+increased operating costs due to more frequent extreme weather events or climate-related changes, such as rising temperatures and water scarcity; 
+increased investment requirements associated with the transition to a low-carbon economy; 
+decreased demand for products and services as a result of changes in customer behavior; 
+increased compliance costs due to more extensive and global regulations and third-party requirements; 
+and reputational damage resulting from perceptions of environmental impact.",1.0,"and other countries and any retaliatory actions), and similar events; and
+
+10
+
+
+•potential negative impacts of climate change, including: increased operating costs due to more frequent extreme weather events or climate-related changes, such as rising temperatures and water scarcity; increased investment requirements associated with the transition to a low-carbon economy; decreased demand for our products and services as a result of changes in customer behavior; increased compliance costs due to more extensive and global regulations and third-party requirements; and reputational damage resulting from perceptions of our environmental impact. We Face Risks Related to Successfully Optimizing and Operating Our Fulfillment Network and Data Centers
+
+Failures to adequately predict customer demand and consumer spending patterns or otherwise optimize and operate our fulfillment network and data centers successfully from time to time result in excess or insufficient fulfillment or data center capacity, service interruptions, increased costs, and impairment charges, any of which could materially harm our business. As we continue to add fulfillment and data center capability or add new businesses with different requirements, our fulfillment and data center networks become increasingly complex and operating them becomes more challenging. There can be no assurance that we will be able to operate our networks effectively. In addition, failure to optimize inventory management or staffing in our fulfillment network increases our net shipping cost by increasing the distance products are shipped and reducing the number of units per shipment or delivery.",SUPPORTED
+Why do Amazon's cash and marketable securities balances typically reach their highest levels as of December 31 each year?,They reach their highest level as of December 31 because consumers primarily use credit cards in Amazon stores and the related receivables settle quickly from holiday sales. [cite: 124],Amazon's cash and marketable securities balances typically reach their highest levels as of December 31 each year because consumers primarily use credit cards in their stores and the related receivables settle quickly during holiday sales.,1.0,"If too many customers access our websites within a short period of time due to increased demand, we may experience system interruptions that make our websites unavailable or prevent us from efficiently fulfilling orders, which may reduce the volume of goods we offer or sell and the attractiveness of our products and services. In addition, we may be unable to adequately staff our fulfillment network and customer service centers during these peak periods and delivery and other fulfillment companies and customer service co-sourcers may be unable to meet the seasonal demand. Risks described elsewhere in this Item 1A relating to fulfillment network optimization and inventory are magnified during periods of high demand. As a result of holiday sales, as of December 31 of each year, our cash, cash equivalents, and marketable securities balances typically reach their highest level (other than as a result of cash flows provided by or used in investing and financing activities) because consumers primarily use credit cards in our stores and the related receivables settle quickly. Typically, there is also a corresponding increase in accounts payable as of December 31 due to inventory purchases and third-party seller sales. Our accounts payable balance generally declines during the first three months of the year as vendors and sellers are paid, resulting in a corresponding decline in our cash, cash equivalents, and marketable securities balances. We Are Impacted by Fraudulent or Unlawful Activities of Sellers
+
+The law relating to the liability of online service providers is currently unsettled.",SUPPORTED
+How does Amazon protect its intellectual property rights?,"Amazon relies on trademark, copyright, and patent law, trade-secret protection, and confidentiality and/or license agreements with employees, customers, partners, and others to protect its proprietary rights. [cite: 42]","Amazon protects its intellectual property rights by relying on trademark, copyright, and patent law, trade secret protection, and confidentiality and/or license agreements with its employees, customers, and others.",2.0,"In addition, governmental agencies have in the past and could in the future require changes in the way this business is conducted. Under our seller programs, we maintain policies and processes designed to prevent sellers from collecting payments, fraudulently or otherwise, when buyers never receive the products they ordered or when the products received are materially different from the sellers’ descriptions, and to prevent sellers in our stores or through other stores from selling unlawful, counterfeit, pirated, or stolen goods, selling goods in an unlawful or unethical manner, violating the proprietary rights of others, or otherwise violating our policies. When these policies and processes are circumvented or fail to operate sufficiently, it can harm our business or damage our reputation and we could face civil or criminal liability for unlawful activities by our sellers. Under our A-to-z Guarantee, we may reimburse customers for payments up to certain limits in these situations, and as our third-party seller sales grow, the cost of this program will increase and could negatively affect our operating results. 8
+
+
+We Face Risks Related to Adequately Protecting Our Intellectual Property Rights and Being Accused of Infringing Intellectual Property Rights of Third Parties
+
+We regard our trademarks, service marks, copyrights, patents, trade dress, trade secrets, proprietary technology, and similar intellectual property as critical to our success, and we rely on trademark, copyright, and patent law, trade secret protection, and confidentiality and/or license agreements with our employees, customers, and others to protect our proprietary rights.",SUPPORTED
+What are some of the significant inventory risks Amazon faces?,"Amazon faces inventory risks related to seasonality, new product launches, rapid changes in product cycles and pricing, defective merchandise, changes in customer demand, consumer spending patterns, and spoilage. [cite: 259]","Some of the significant inventory risks Amazon faces include risks related to seasonality, new product launches, rapid changes in product cycles and pricing, defective merchandise, changes in customer demand and consumer spending patterns, changes in consumer tastes with respect to Amazon's products, spoilage, and other factors. Additionally, Amazon faces risks related to the acquisition of certain types of inventory or components, which require significant lead-time and prepayment and may not be returnable. Amazon also carries a broad selection and significant inventory levels of certain products, such as consumer electronics, and at times may be unable to sell products in sufficient quantities or to meet demand during the relevant selling seasons.",2.0,"As a result of future acquisitions or mergers, we might need to issue additional equity securities, spend our cash, or incur debt, contingent liabilities, or amortization expenses related to intangible assets, any of which could reduce our profitability and harm our business or only be available on unfavorable terms, if at all. In addition, valuations supporting our acquisitions and strategic investments could change rapidly. We could determine that such valuations have experienced impairments or other-than-temporary declines in fair value which could adversely impact our financial results. 13
+
+
+We Face Significant Inventory Risk
+
+In addition to risks described elsewhere in this Item 1A relating to fulfillment network and inventory optimization by us and third parties, we are exposed to significant inventory risks that may adversely affect our operating results as a result of seasonality, new product launches, rapid changes in product cycles and pricing (including as a result of tariff policy changes), defective merchandise, changes in customer demand and consumer spending patterns, changes in consumer tastes with respect to our products, spoilage, and other factors. We endeavor to accurately predict these trends and avoid overstocking or understocking products we manufacture and/or sell. Demand for products, however, can change significantly between the time inventory or components are ordered and the date of sale. In addition, when we begin selling or manufacturing a new product or offering a new service, it may be difficult to establish vendor relationships, determine appropriate product or component selection, and accurately forecast demand.",UNCLEAR
+What is the impact of a strengthening U.S. Dollar on Amazon's foreign-held cash and marketable securities?,"When the U.S. Dollar strengthens compared to foreign currencies, Amazon's cash equivalents and marketable securities balances may be materially less when translated. [cite: 152]","When the U.S. Dollar strengthens compared to other currencies in which Amazon holds cash equivalents and/or marketable securities (such as British Pounds, Canadian Dollars, Euros, and Japanese Yen), the balances, when translated, may be materially less than expected.",2.0,"We also hold cash equivalents and/or marketable securities in foreign currencies such as British Pounds, Canadian Dollars, Euros, and Japanese Yen. When the U.S. Dollar strengthens compared to these currencies, cash equivalents, and marketable securities balances, when translated, may be materially less than expected and vice versa. Operating Risks
+
+Our Expansion Places a Significant Strain on our Management, Operational, Financial, and Other Resources
+
+We are continuing to rapidly and significantly expand our global operations, including increasing our product and service offerings, scaling our infrastructure to support our retail and services businesses (including our technology infrastructure), and adopting and utilizing artificial intelligence and machine learning technologies. The complexity of the current scale of our business can place significant strain on our management, personnel, operations, systems, technical performance, financial resources, and internal financial control and reporting functions, and our expansion increases these factors. Failure to manage growth effectively could damage our reputation, limit our growth, and negatively affect our operating results. We Experience Significant Fluctuations in Our Operating Results and Growth Rate
+
+We are not always able to accurately forecast our growth rate. We base our expense levels and investment plans on sales estimates. A significant portion of our expenses and investments is fixed, and we are not always able to adjust our spending quickly enough if our sales are less than expected. 9
+
+
+Our revenue growth may not be sustainable, and our percentage growth rates may decrease.",SUPPORTED
+"What was Amazon's total consolidated net sales for the year ended December 31, 2025?",Amazon's total net sales in 2025 were $716.924 billion. [cite: 537],"Amazon's total consolidated net sales for the year ended December 31, 2025 was $716,924 million.",2.0,"AMZN's Total net sales as of/for the fiscal year ending December 31, 2025 was $716,924 million.",SUPPORTED
+What was the year-over-year percentage growth in AWS net sales in 2025?,"AWS sales increased 20% in 2025 compared to the prior year. [cite: 442, 450]",The year-over-year percentage growth in AWS net sales in 2025 was 20%.,2.0,"We expect some or all of these factors to continue to impact our results of operations into Q1 2026. Net Sales
+
+Net sales include product and service sales. Product sales represent revenue from the sale of products and related shipping fees and digital media content where we record revenue gross. Service sales primarily represent third-party seller fees, which includes commissions and any related fulfillment and shipping fees, AWS sales, advertising services, Amazon Prime membership fees, and certain digital media content subscriptions. Net sales information is as follows (in millions):
+
+Year Ended December 31,
+
+ 20242025
+
+Net Sales:
+
+North America$387,497 $426,305 
+
+International142,906 161,894 
+
+AWS107,556 128,725 
+
+Consolidated$637,959 $716,924 
+
+Year-over-year Percentage Growth:
+
+North America10 %10 %
+
+International9 13 
+
+AWS19 20 
+
+Consolidated11 12 
+
+Year-over-year Percentage Growth, excluding the effect of foreign exchange rates:
+
+North America10 %10 %
+
+International10 10 
+
+AWS19 20 
+
+Consolidated11 12 
+
+Net Sales Mix:
+
+North America61 %59 %
+
+International22 23 
+
+AWS17 18 
+
+Consolidated100 %100 %
+
+Sales increased 12% in 2025, compared to the prior year. Changes in foreign exchange rates increased net sales by $4.4 billion in 2025. For a discussion of the effect of foreign exchange rates on sales growth, see “Effect of Foreign Exchange Rates” below. North America sales increased 10% in 2025, compared to the prior year. The sales growth primarily reflects increased unit sales, including sales by third-party sellers, advertising sales, and subscription services. Increased unit sales were driven largely by our continued focus on price, selection, and convenience for our customers, including from our fast shipping offers.",SUPPORTED
+What was Amazon's consolidated operating income for the year 2025?,Amazon's operating income for 2025 was $79.975 billion. [cite: 482],"Amazon's consolidated operating income for the year 2025 was $79,975 million.",1.0,"While costs associated with Amazon Prime membership benefits and other shipping offers are not included in sales and marketing expense, we view these offers as effective worldwide marketing tools, and intend to continue offering them indefinitely. 26
+
+
+General and Administrative
+
+General and administrative costs in 2025 did not significantly change compared to the prior year. Other Operating Expense (Income), Net
+
+Other operating expense (income), net was $763 million and $4.6 billion during 2024 and 2025. The increase in 2025 was primarily related to the settlement of a lawsuit with the Federal Trade Commission (the “FTC”) in Q3 2025, and also included the resolution of tax disputes associated with our stores business in Italy, and physical stores and other asset impairments. Operating Income 
+
+Operating income by segment is as follows (in millions):
+
+Year Ended December 31,
+
+20242025
+
+Operating Income
+
+North America$24,967 $29,619 
+
+International3,792 4,750 
+
+AWS39,834 45,606 
+
+Consolidated$68,593 $79,975 
+
+Operating income was $68.6 billion and $80.0 billion for 2024 and 2025. Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations. We believe that operating income is a more meaningful measure than gross profit and gross margin due to the diversity of our product categories and services.",SUPPORTED
+"What was the net income reported by Amazon for the year ended December 31, 2025?","Amazon's net income in 2025 was $77.67 billion. [cite: 534, 538]","The net income reported by Amazon for the year ended December 31, 2025, was $77,670 million.",1.0,"AMZN's Net income as of/for the fiscal year ending December 31, 2025 was $77,670 million.",SUPPORTED
+"What was the fair value of Amazon's cash, cash equivalents, and marketable securities as of December 31, 2025?","The balances at fair value were $123.0 billion as of December 31, 2025. [cite: 407]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+How much cash did Amazon generate from operating activities in 2025?,"Cash provided by operating activities was $139.514 billion in 2025. [cite: 408, 535]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What was the total amount of Amazon's cash capital expenditures in 2025?,"Amazon's cash capital expenditures were $128.32 billion in 2025. [cite: 414, 508]",The total amount of Amazon's cash capital expenditures in 2025 was $128.3 billion.,1.0,"Cash capital expenditures were $77.7 billion, and $128.3 billion in 2024 and 2025, which primarily reflect investments in technology infrastructure (the majority of which is to support AWS business growth) and in additional capacity to support our fulfillment network, both of which we expect to increase in 2026. We made cash payments, net of acquired cash, related to acquisition and other investment activity of $7.1 billion and $3.8 billion in 2024 and 2025, which primarily reflect investments in convertible notes from Anthropic, PBC (“Anthropic”), including $2.7 billion we invested in 2025. Cash provided by (used in) financing activities was $(11.8) billion and $9.7 billion in 2024 and 2025. Cash inflows from financing activities resulted from proceeds from short-term debt, and other and long-term-debt of $5.1 billion and $25.0 billion in 2024 and 2025. Cash outflows from financing activities resulted from payments of short-term debt, and other, long-term debt, finance leases, and financing obligations of $17.0 billion and $15.3 billion in 2024 and 2025. Property and equipment acquired under finance leases was $854 million and $2.9 billion in 2024 and 2025. We had no borrowings outstanding under the two unsecured revolving credit facilities or the commercial paper programs as of December 31, 2025. See Item 8 of Part II, “Financial Statements and Supplementary Data — Note 6 — Debt” for additional information. As of December 31, 2025, cash, cash equivalents, and marketable securities held by foreign subsidiaries were $7.1 billion.",SUPPORTED
+What factors primarily drove the increase in AWS operating income in 2025?,"The increase in AWS operating income is primarily due to increased sales, partially offset by spending on technology infrastructure driven by additional investments to support AWS business growth. [cite: 486]","The factors that primarily drove the increase in AWS operating income in 2025 were increased sales, partially offset by spending on technology infrastructure that was primarily driven by additional investments to support AWS business growth.",1.0,"For more information on the operating expenses that impact segment operating income, see “Operating Expenses” and the descriptions of operating expense line item changes on pages 25 to 27, and “Note 10 — Segment Information” on page 67. The increase in North America operating income in 2025, compared to the prior year, is primarily due to increased unit sales and increased advertising sales, partially offset by increased fulfillment, technology and infrastructure, shipping, and other operating costs. Changes in foreign exchange rates negatively impacted operating income by $204 million in 2025. The increase in International operating income in 2025, compared to the prior year, is primarily due to increased unit sales and increased advertising sales, partially offset by increased fulfillment and shipping costs. Changes in foreign exchange rates positively impacted operating income by $903 million in 2025. The increase in AWS operating income in 2025, compared to the prior year, is primarily due to increased sales, partially offset by spending on technology infrastructure that was primarily driven by additional investments to support AWS business growth. Changes in foreign exchange rates negatively impacted operating income by $341 million in 2025. Interest Income and Expense
+
+Our interest income was $4.7 billion and $4.4 billion during 2024 and 2025, primarily due to a decrease in prevailing rates, offset by a higher average balance of invested funds. We generally invest our excess cash in investment grade short- to intermediate-term marketable debt securities and AAA-rated money market funds.",SUPPORTED
+"What was the total value of Amazon's assets as of December 31, 2025?","Total assets as of December 31, 2025, were $818.042 billion. [cite: 531]","The total value of Amazon's assets as of December 31, 2025, was $818,042 million.",2.0,"AMZN's Total assets as of/for the fiscal year ending December 31, 2025 was $818,042 million.",SUPPORTED
+What was the value of Amazon's total current liabilities in 2025?,Total current liabilities were $218.005 billion in 2025. [cite: 531],"The value of Amazon's total current liabilities in 2025 was $218,005 million.",1.0,"AMZN's Total current liabilities as of/for the fiscal year ending December 31, 2025 was $218,005 million.",SUPPORTED
+How much long-term debt did Amazon carry on its balance sheet at the end of 2025?,"Amazon's long-term debt was $65.648 billion as of December 31, 2025. [cite: 532]","The long-term debt that Amazon carried on its balance sheet at the end of 2025 was $65,648 million.",1.0,"AMZN's Long-term debt as of/for the fiscal year ending December 31, 2025 was $65,648 million.",SUPPORTED
+What is Amazon's primary vehicle for employee equity compensation?,Amazon utilizes restricted stock units as its primary vehicle for equity compensation to align the long-term interests of shareholders and employees. [cite: 372],I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What was Amazon's reported free cash flow in 2025?,Amazon's free cash flow was $11.194 billion in 2025. [cite: 508],"Amazon's reported free cash flow in 2025 was $11,194 million.",1.0,"Free cash flow is cash flow from operations reduced by “Purchases of property and equipment, net of proceeds from sales and incentives.” The following is a reconciliation of free cash flow to the most comparable GAAP cash flow measure, “Net cash provided by (used in) operating activities,” for 2024 and 2025 (in millions):
+
+ Year Ended December 31,
+
+ 20242025
+
+Net cash provided by (used in) operating activities$115,877 $139,514 
+
+Purchases of property and equipment, net of proceeds from sales and incentives(77,658)(128,320)
+
+Free cash flow$38,219 $11,194 
+
+Net cash provided by (used in) investing activities$(94,342)$(142,545)
+
+Net cash provided by (used in) financing activities$(11,812)$9,661 
+
+Free cash flow has limitations as it omits certain components of the overall cash flow statement and does not represent the residual cash flow available for discretionary expenditures. For example, free cash flow does not incorporate the portion of payments representing principal reductions of debt or cash payments for business acquisitions. Additionally, our mix of property and equipment acquisitions with cash or other financing options may change over time. Therefore, we believe it is important to view free cash flow only as a complement to our entire consolidated statements of cash flows. 28
+
+
+Effect of Foreign Exchange Rates
+
+Information regarding the effect of foreign exchange rates, versus the U.S. Dollar, on our net sales, operating expenses, and operating income is provided to show reported period operating results had the foreign exchange rates remained the same as those in effect in the comparable prior year period.",SUPPORTED
+What significant investment transaction led to a large net gain in other income for Amazon in 2025?,"The net gain was primarily from an upward adjustment for observable changes in price relating to nonvoting preferred stock in Anthropic and reclassification adjustments for gains on available-for-sale debt securities from convertible notes in Anthropic. [cite: 494, 495]","A significant investment transaction that led to a large net gain in other income for Amazon in 2025 was an upward adjustment for observable changes in price relating to its nonvoting preferred stock in Anthropic, and the reclassification adjustments for gains on available-for-sale debt securities from convertible notes investments in Anthropic that were converted to nonvoting preferred stock.",3.0,"The net gain of $15.2 billion in 2025 is primarily from an upward adjustment for observable changes in price relating to our nonvoting 
+
+27
+
+
+preferred stock in Anthropic, and the reclassification adjustments for the gains on available-for-sale debt securities from the portions of our convertible notes investments in Anthropic that were converted to nonvoting preferred stock during 2025. Income Taxes
+
+Our effective tax rate is subject to significant variation due to several factors, including variability in our pre-tax and taxable income and loss and the mix of jurisdictions to which they relate, intercompany transactions, the applicability of special tax regimes, changes in how we do business, acquisitions, investments, developments in tax controversies, changes in our stock price, changes in our deferred tax assets and liabilities and their valuation, foreign currency gains (losses), changes in statutes, regulations, case law, and administrative practices, principles, and interpretations related to tax, including changes to the global tax framework, competition, and other laws and accounting rules in various jurisdictions, and relative changes of expenses or losses for which tax benefits are not recognized. Our effective tax rate can be more or less volatile based on the amount of pre-tax income or loss. For example, the impact of discrete items and non-deductible expenses on our effective tax rate is greater when our pre-tax income is lower. In addition, we record valuation allowances against deferred tax assets when there is uncertainty about our ability to generate future income in relevant jurisdictions.",SUPPORTED
+How much did Amazon's fulfillment costs grow between 2024 and 2025?,"Fulfillment costs increased from $98.505 billion in 2024 to $109.074 billion in 2025, which reflects an 11% year-over-year growth. [cite: 452, 453, 537]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What operational factors can cause Amazon's fulfillment costs to fluctuate as a percentage of net sales?,"Factors include payment processing costs, productivity and accuracy, changes in unit volume, size, and weight, seller use of Fulfillment by Amazon, expansion timing, use of third-party fulfillment, product mix, and customer service contacts. [cite: 461]","Several operational factors can cause Amazon's fulfillment costs to fluctuate as a percentage of net sales. These factors include:
+
+- The level of productivity and accuracy
+- Changes in volume, size, and weight of units received and fulfilled
+- The extent to which third-party sellers utilize Fulfillment by Amazon services
+- The timing of fulfillment network and physical store expansion
+- The extent to which Amazon utilizes fulfillment services provided by third parties
+- The mix of products and services sold
+- The ability to affect customer service contacts per unit by implementing improvements in operations and enhancements to customer self-service features",1.0,"While AWS payment processing and related transaction costs are included in “Fulfillment,” AWS costs are primarily classified as “Technology and infrastructure.” Fulfillment costs as a percentage of net sales may vary due to several factors, such as payment processing and related transaction costs, our level of productivity and accuracy, changes in volume, size, and weight of units received and fulfilled, the extent to which third-party sellers utilize Fulfillment by Amazon services, timing of fulfillment network and physical store expansion, the extent we utilize fulfillment services provided by third parties, mix of products and services sold, and our ability to affect customer service contacts per unit by implementing improvements in our operations and enhancements to our customer self-service features. Additionally, sales by our sellers have higher payment processing and related transaction costs as a percentage of net sales compared to our retail sales because payment processing costs are based on the gross purchase price of underlying transactions. The increase in fulfillment costs in 2025, compared to the prior year, is primarily due to increased sales and investments in our fulfillment network, partially offset by operational efficiencies. Changes in foreign exchange rates increased fulfillment costs by $609 million in 2025. We seek to expand our fulfillment network to accommodate a greater selection and in-stock inventory levels and to meet anticipated shipment volumes from sales of our own products as well as sales by third parties for which we provide the fulfillment services. We regularly evaluate our facility requirements.",SUPPORTED
+What was Amazon's total net product sales revenue in 2025?,Net product sales were $296.266 billion in 2025. [cite: 537],I cannot find this information in the provided passages.,3.0,"AMZN's Net product sales as of/for the fiscal year ending December 31, 2025 was $296,266 million.",RETRIEVAL_FAILURE
+How much revenue did Amazon generate from its advertising services in 2025?,Advertising services generated $68.635 billion in 2025. [cite: 537],I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What are the primary sources of liquidity for Amazon's operations?,"Amazon's principal sources of liquidity are cash flows generated from operations and its cash, cash equivalents, and marketable securities balances. [cite: 407]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+Which specific factors significantly impacted the variation in Amazon's effective tax rate in 2025?,"The effective tax rate was affected by variability in pre-tax and taxable income/loss, intercompany transactions, special tax regimes, changes in business, acquisitions, investments, tax controversies, stock price, valuation of deferred tax assets, and changes in tax laws and regulations. [cite: 496, 497]",I cannot find this information in the provided passages.,2.0,"The effect on our net sales, operating expenses, and operating income from changes in our foreign exchange rates versus the U.S. Dollar is as follows (in millions):
+
+ Year Ended December 31, 2024Year Ended December 31, 2025
+
+  AsReportedExchangeRateEffect (1)At PriorYearRates (2)AsReportedExchangeRateEffect (1)At PriorYearRates (2)
+
+Net sales$637,959 $2,335 $640,294 $716,924 $(4,409)$712,515 
+
+Operating expenses569,366 2,466 571,832 636,949 (4,051)632,898 
+
+Operating income68,593 (131)68,462 79,975 (358)79,617 
+
+___________________
+
+(1)Represents the change in reported amounts resulting from changes in foreign exchange rates from those in effect in the comparable prior year period for operating results. (2)Represents the outcome that would have resulted had foreign exchange rates in the reported period been the same as those in effect in the comparable prior year period for operating results. 29
+
+
+Guidance
+
+We provided guidance on February 5, 2026, in our earnings release furnished on Form 8-K as set forth below. These forward-looking statements reflect Amazon.com’s expectations as of February 5, 2026, and are subject to substantial uncertainty.",RETRIEVAL_FAILURE
+What was Amazon's total provision for income taxes in 2025?,"The provision for income taxes was $19.087 billion in 2025. [cite: 500, 538]","The total provision for income taxes in 2025 was a decrease/outflow of $19,087 million.",2.0,"AMZN's Provision for income taxes as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $19,087 million.",SUPPORTED
+What types of expenses are included under Amazon's technology and infrastructure costs?,"Costs include payroll for research and development, design and maintenance of stores, curation of products, servers, networking equipment, data center depreciation, rent, utilities, and expenses supporting AWS and other businesses. [cite: 465, 466]","Amazon's technology and infrastructure costs include:
+
+- Payroll and related expenses for employees involved in the research and development of new and existing products and services
+- Development, design, and maintenance of stores
+- Curation and display of products and services made available in online stores
+- Infrastructure costs, which include:
+  - Servers
+  - Networking equipment
+  - Data center related depreciation and amortization
+  - Rent
+  - Utilities
+  - Other expenses necessary to support AWS and other Amazon businesses",1.0,"Technology and Infrastructure
+
+Technology and infrastructure costs include payroll and related expenses for employees involved in the research and development of new and existing products and services, development, design, and maintenance of our stores, curation and display of products and services made available in our online stores, and infrastructure costs. Infrastructure costs include servers, networking equipment, and data center related depreciation and amortization, rent, utilities, and other expenses necessary to support AWS and other Amazon businesses. Collectively, these costs reflect the investments we make in order to offer a wide variety of products and services to our customers, including expenditures related to initiatives to build and deploy innovative and efficient software and electronic devices and the development of a satellite network for global broadband service and autonomous vehicles for ride-hailing services. We seek to invest efficiently in numerous areas of technology and infrastructure so we may continue to enhance the customer experience and improve our process efficiency through rapid technology developments, while operating at an ever increasing scale. Our technology and infrastructure investment and capital spending projects often support a variety of product and service offerings due to geographic expansion and the cross-functionality of our systems and operations. We expect spending in technology and infrastructure to increase over time as we continue to add infrastructure and employees, including to support our artificial intelligence and machine learning initiatives. These costs are allocated to segments based on usage.",SUPPORTED
+How much did Amazon incur in sales and marketing expenses during 2025?,"Amazon spent $47.129 billion on sales and marketing in 2025. [cite: 452, 537]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+How did the FTC lawsuit settlement impact Amazon's operating income in 2025?,Amazon recorded charges of $2.5 billion in Q3 2025 related to the settlement of a lawsuit with the FTC. [cite: 482],The FTC lawsuit settlement had a negative impact on Amazon's operating income in 2025. The settlement resulted in charges of $2.5 billion recorded in Q3 2025.,1.0,"While costs associated with Amazon Prime membership benefits and other shipping offers are not included in sales and marketing expense, we view these offers as effective worldwide marketing tools, and intend to continue offering them indefinitely. 26
+
+
+General and Administrative
+
+General and administrative costs in 2025 did not significantly change compared to the prior year. Other Operating Expense (Income), Net
+
+Other operating expense (income), net was $763 million and $4.6 billion during 2024 and 2025. The increase in 2025 was primarily related to the settlement of a lawsuit with the Federal Trade Commission (the “FTC”) in Q3 2025, and also included the resolution of tax disputes associated with our stores business in Italy, and physical stores and other asset impairments. Operating Income 
+
+Operating income by segment is as follows (in millions):
+
+Year Ended December 31,
+
+20242025
+
+Operating Income
+
+North America$24,967 $29,619 
+
+International3,792 4,750 
+
+AWS39,834 45,606 
+
+Consolidated$68,593 $79,975 
+
+Operating income was $68.6 billion and $80.0 billion for 2024 and 2025. Operating income for 2025 includes charges of $2.5 billion we recorded in Q3 2025 related to the settlement of a lawsuit with the FTC and $2.7 billion, of which $1.8 billion was recorded in Q3 2025, of estimated severance costs primarily related to planned role eliminations. We believe that operating income is a more meaningful measure than gross profit and gross margin due to the diversity of our product categories and services.",SUPPORTED
+What was the weighted-average number of diluted shares outstanding used for Amazon's earnings per share calculation in 2025?,The weighted-average number of diluted shares outstanding was 10.827 billion in 2025. [cite: 539],"To find the weighted-average number of diluted shares outstanding used for Amazon's earnings per share calculation in 2025, we need to look for a passage that directly mentions this figure for the year 2025.
+
+The diluted earnings per share for 2025 was $7.17 per share, as stated in Passage 1. Passage 2 directly mentions the diluted shares for 2025 as 10,827,000,000 shares.
+
+Therefore, the weighted-average number of diluted shares outstanding used for Amazon's earnings per share calculation in 2025 was 10,827,000,000 shares.",2.0,"AMZN's Diluted (in shares) as of/for the fiscal year ending December 31, 2025 was 10,827,000,000 shares.",SUPPORTED
+What was Amazon's reported basic earnings per share (EPS) in 2025?,Basic earnings per share was $7.29 in 2025. [cite: 538],Amazon's reported basic earnings per share (EPS) in 2025 was $7.29 per share.,1.0,"AMZN's Basic earnings per share (in dollars per share) as of/for the fiscal year ending December 31, 2025 was $7.29 per share.",SUPPORTED
+What was the financial impact of foreign exchange rate changes on Amazon's net sales in 2025?,"Changes in foreign exchange rates reduced net sales by $4.409 billion in 2025. [cite: 443, 513]",The financial impact of foreign exchange rate changes on Amazon's net sales in 2025 was an increase of $4.4 billion.,3.0,"We expect some or all of these factors to continue to impact our results of operations into Q1 2026. Net Sales
+
+Net sales include product and service sales. Product sales represent revenue from the sale of products and related shipping fees and digital media content where we record revenue gross. Service sales primarily represent third-party seller fees, which includes commissions and any related fulfillment and shipping fees, AWS sales, advertising services, Amazon Prime membership fees, and certain digital media content subscriptions. Net sales information is as follows (in millions):
+
+Year Ended December 31,
+
+ 20242025
+
+Net Sales:
+
+North America$387,497 $426,305 
+
+International142,906 161,894 
+
+AWS107,556 128,725 
+
+Consolidated$637,959 $716,924 
+
+Year-over-year Percentage Growth:
+
+North America10 %10 %
+
+International9 13 
+
+AWS19 20 
+
+Consolidated11 12 
+
+Year-over-year Percentage Growth, excluding the effect of foreign exchange rates:
+
+North America10 %10 %
+
+International10 10 
+
+AWS19 20 
+
+Consolidated11 12 
+
+Net Sales Mix:
+
+North America61 %59 %
+
+International22 23 
+
+AWS17 18 
+
+Consolidated100 %100 %
+
+Sales increased 12% in 2025, compared to the prior year. Changes in foreign exchange rates increased net sales by $4.4 billion in 2025. For a discussion of the effect of foreign exchange rates on sales growth, see “Effect of Foreign Exchange Rates” below. North America sales increased 10% in 2025, compared to the prior year. The sales growth primarily reflects increased unit sales, including sales by third-party sellers, advertising sales, and subscription services. Increased unit sales were driven largely by our continued focus on price, selection, and convenience for our customers, including from our fast shipping offers.",SUPPORTED
+What was the total value of Amazon's stockholders' equity at the end of 2025?,Total stockholders' equity was $411.065 billion at the end of 2025. [cite: 532],"The total value of Amazon's stockholders' equity at the end of 2025 was $411,065 million.",1.0,"AMZN's Total stockholders’ equity as of/for the fiscal year ending December 31, 2025 was $411,065 million.",SUPPORTED
+"What is the recorded balance of Amazon's goodwill as of December 31, 2025?","Goodwill was recorded at $23.273 billion as of December 31, 2025. [cite: 530]","The recorded balance of Amazon's goodwill as of December 31, 2025 is $23,273 million.",1.0,"AMZN's Goodwill as of/for the fiscal year ending December 31, 2025 was $23,273 million.",SUPPORTED
+How much revenue was generated from Amazon's physical stores in 2025?,Physical stores generated $22.561 billion in revenue in 2025. [cite: 537],"The revenue generated from Amazon's physical stores in 2025 was $22,561 million.",3.0,"AMZN's Physical stores as of/for the fiscal year ending December 31, 2025 was $22,561 million.",SUPPORTED
+What metric does Amazon explicitly state as its primary financial focus?,"Amazon's financial focus is on long-term, sustainable growth in free cash flow. [cite: 349, 505]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+How does Amazon classify payment processing costs related to AWS in its income statement?,"AWS payment processing and related transaction costs are included in 'Fulfillment', while AWS costs are primarily classified as 'Technology and infrastructure'. [cite: 460]","According to Passage 1, while AWS payment processing and related transaction costs are included in “Fulfillment,” AWS costs are primarily classified as “Technology and infrastructure.”",1.0,"While AWS payment processing and related transaction costs are included in “Fulfillment,” AWS costs are primarily classified as “Technology and infrastructure.” Fulfillment costs as a percentage of net sales may vary due to several factors, such as payment processing and related transaction costs, our level of productivity and accuracy, changes in volume, size, and weight of units received and fulfilled, the extent to which third-party sellers utilize Fulfillment by Amazon services, timing of fulfillment network and physical store expansion, the extent we utilize fulfillment services provided by third parties, mix of products and services sold, and our ability to affect customer service contacts per unit by implementing improvements in our operations and enhancements to our customer self-service features. Additionally, sales by our sellers have higher payment processing and related transaction costs as a percentage of net sales compared to our retail sales because payment processing costs are based on the gross purchase price of underlying transactions. The increase in fulfillment costs in 2025, compared to the prior year, is primarily due to increased sales and investments in our fulfillment network, partially offset by operational efficiencies. Changes in foreign exchange rates increased fulfillment costs by $609 million in 2025. We seek to expand our fulfillment network to accommodate a greater selection and in-stock inventory levels and to meet anticipated shipment volumes from sales of our own products as well as sales by third parties for which we provide the fulfillment services. We regularly evaluate our facility requirements.",SUPPORTED
+How does the A-to-z Guarantee pose a financial risk to Amazon's operations?,"Under the A-to-z Guarantee, Amazon may reimburse customers for payments or product liability claims up to certain limits, and as third-party seller sales grow, the cost of this program will increase and could negatively affect operating results. [cite: 131, 310]",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+How did the One Big Beautiful Bill Act of 2025 affect Amazon's cash tax obligations?,The 2025 Tax Act significantly decreased Amazon's cash taxes in 2025 by reinstating the option to claim 100% accelerated depreciation on qualified property and immediate expensing of domestic R&D costs. [cite: 420],The One Big Beautiful Bill Act of 2025 significantly decreased Amazon's cash taxes in 2025.,1.0,"We intend to invest substantially all of our foreign subsidiary earnings, as well as our capital in our foreign subsidiaries, indefinitely outside of the U.S. in those jurisdictions in which we would incur significant, additional costs upon repatriation of such amounts. Our U.S. taxable income is reduced by accelerated depreciation deductions and the resulting U.S. tax liability is reduced by tax credits, primarily related to the U.S. federal research and development credit. The One Big Beautiful Bill Act of 2025 (the “2025 Tax Act”) made changes to the U.S. corporate income tax, including reinstating the option to claim 100% accelerated depreciation deductions on qualified property, with retroactive application beginning January 20, 2025 and immediate expensing of domestic research and development costs, with retroactive application beginning January 1, 2025. The 2025 Tax Act significantly decreased our cash taxes in 2025. Cash paid for U.S. (federal and state) and foreign income taxes (net of refunds) totaled $12.3 billion and $8.3 billion for 2024 and 2025. We expect the 2025 Tax Act to have a similar effect on our cash taxes in 2026. See Item 8 of Part II, “Financial Statements and Supplementary Data — Note 9 — Income Taxes” for additional cash taxes paid information. As of December 31, 2024 and 2025, restricted cash, cash equivalents, and marketable securities were $3.5 billion and $3.3 billion.",SUPPORTED
+How does Amazon quantify the sensitivity of its inventory valuation estimates?,"As a measure of sensitivity, for every 1% of additional inventory valuation allowance as of December 31, 2025, Amazon would have recorded an additional cost of sales of approximately $405 million. [cite: 393]","Amazon quantifies the sensitivity of its inventory valuation estimates by stating that for every 1% of additional inventory valuation allowance as of December 31, 2025, it would have recorded an additional cost of sales of approximately $405 million.",1.0,"For additional information, see Item 8 of Part II, “Financial Statements and Supplementary Data — Note 1 — Description of Business, Accounting Policies, and Supplemental Disclosures.” Although we believe that our estimates, assumptions, and judgments are reasonable, they are based upon information presently available. Actual results may differ significantly from these estimates under different assumptions, judgments, or conditions. 21
+
+
+Inventories
+
+Inventories, consisting of products available for sale, are primarily accounted for using the first-in first-out method, and are valued at the lower of cost and net realizable value. This valuation requires us to make judgments, based on currently available information, about the likely method of disposition, such as through sales to individual customers, returns to product vendors, or liquidations, and expected recoverable values of each disposition category. These assumptions about future disposition of inventory are inherently uncertain and changes in our estimates and assumptions may cause us to realize material write-downs in the future. As a measure of sensitivity, for every 1% of additional inventory valuation allowance as of December 31, 2025, we would have recorded an additional cost of sales of approximately $405 million. In addition, we enter into supplier commitments for certain electronic device components and certain products. These commitments are based on forecasted customer demand. If we reduce these commitments, we may incur additional costs. Income Taxes
+
+We are subject to income taxes in the U.S. (federal and state) and numerous foreign jurisdictions.",SUPPORTED
+What was the total net cash used in investing activities by Amazon during 2025?,"Net cash used in investing activities was $142.545 billion in 2025. [cite: 413, 535]",The total net cash used in investing activities by Amazon during 2025 was $(142.5) billion.,2.0,"Our operating cash flows result primarily from cash received from our consumer, seller, developer, enterprise, and content creator customers, and advertisers, offset by cash payments we make for products and services, employee compensation, payment processing and related transaction costs, operating leases, and interest payments. Cash received from our customers and other activities generally corresponds to our net sales. The increase in operating cash flow in 2025, compared to the prior year, was due to an increase in net income (loss), excluding non-cash expenses, and changes in working capital. Working capital at any specific 
+
+22
+
+
+point in time is subject to many variables, including variability in demand, inventory management and category expansion, the timing of cash receipts and payments, customer and vendor payment terms, and fluctuations in foreign exchange rates. Cash provided by (used in) investing activities corresponds with cash capital expenditures, including leasehold improvements, incentives received from property and equipment vendors, proceeds from asset sales, cash outlays for acquisitions, investments in other companies and intellectual property rights, and purchases, sales, and maturities of marketable securities. Cash provided by (used in) investing activities was $(94.3) billion and $(142.5) billion in 2024 and 2025, with the variability caused primarily by purchases, sales, and maturities of marketable securities and cash capital expenditures.",SUPPORTED

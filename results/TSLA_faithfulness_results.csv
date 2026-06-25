@@ -1,0 +1,370 @@
+question,gold_source,answer,cited_chunk_number,cited_chunk_text,faithfulness_verdict
+"What was Tesla's total revenues for the year ended December 31, 2025?",Tesla's total revenues were $94.827 billion in 2025.,"The total revenues for Tesla for the year ended December 31, 2025, was $92,614 million.",1.0,"TSLA's Total revenues from sales and services as of/for the fiscal year ending December 31, 2025 was $92,614 million.",SUPPORTED
+How much revenue did Tesla generate from automotive sales in 2025?,Tesla generated $65.821 billion from automotive sales in 2025.,"The revenue generated from automotive sales in 2025 was $65,821 million.",2.0,"2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Automotive sales$65,821 $72,480 $78,509 $(6,659)(9)%$(6,029)(8)%
+
+Automotive regulatory credits1,993 2,763 1,790 (770)(28)%973 54 %
+
+Automotive leasing1,712 1,827 2,120 (115)(6)%(293)(14)%
+
+Total automotive revenues69,526 77,070 82,419 (7,544)(10)%(5,349)(6)%
+
+Services and other12,530 10,534 8,319 1,996 19 %2,215 27 %
+
+Total automotive & services and other segment revenue82,056 87,604 90,738 (5,548)(6)%(3,134)(3)%
+
+Energy generation and storage segment revenue12,771 10,086 6,035 2,685 27 %4,051 67 %
+
+Total revenues$94,827 $97,690 $96,773 $(2,863)(3)%$917 1 %
+
+Automotive & Services and Other Segment
+
+Automotive sales revenue includes revenues related to cash and financing deliveries of new vehicles, including internet connectivity, access to our FSD (Supervised) features and their ongoing maintenance, free Supercharging programs and over-the-air software updates. These deliveries are vehicles that are not subject to lease accounting. Automotive regulatory credits includes sales of regulatory credits to other automotive manufacturers. Our revenue from automotive regulatory credits is directly related to our new vehicle production, sales and pricing negotiated with our customers. We monetize them proactively as new vehicles are sold based on standing arrangements with buyers of such credits, typically as close as possible to the production and delivery of the vehicle or changes in regulation impacting the credits. Automotive leasing revenue includes the amortization of revenue for vehicles under direct operating lease agreements and lease buyout revenue. Additionally, automotive leasing revenue includes direct sales-type leasing programs where we recognize all revenue associated with the sales-type lease upon delivery to the customer.",SUPPORTED
+What was the value of Tesla's cash and cash equivalents at the end of 2025?,"Tesla's cash and cash equivalents were valued at $16.513 billion as of December 31, 2025.",The value of Tesla's cash and cash equivalents at the end of 2025 was $16.51 billion.,3.0,"As of December 31, 2025, we had $16.51 billion and $27.55 billion of cash and cash equivalents and short-term investments, respectively. Balances held in foreign currencies had a U.S. dollar equivalent of $4.37 billion and consisted primarily of Chinese yuan and euro. We had $6.43 billion of unused committed credit amounts as of December 31, 2025. For details regarding our indebtedness, refer to Note 9, Debt, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K. We continue adapting our strategy to meet our liquidity and risk objectives, such as investing in U.S. government securities and other investments, investing in autonomy, further vertically integrating our supply chain, expanding our product roadmap and providing financing options to our customers. Summary of Cash Flows
+
+ Year Ended December 31,
+
+(Dollars in millions)202520242023
+
+Net cash provided by operating activities
+
+$14,747 $14,923 $13,256 
+
+Net cash used in investing activities
+
+$(15,478)$(18,787)$(15,584)
+
+Net cash provided by financing activities
+
+$1,139 $3,853 $2,589 
+
+Cash Flows from Operating Activities
+
+Our cash flows from operating activities are significantly affected by our cash investments to support the growth of our business in areas such as research and development and selling, general and administrative and working capital. Our operating cash inflows include cash from vehicle sales and related servicing, sales of energy generation and storage products, customer lease and financing payments, sales of regulatory credits and interest income on our cash and investments portfolio.",SUPPORTED
+How much inventory did Tesla have recorded on its balance sheet at the end of 2025?,"Tesla's inventory was recorded at $12.392 billion as of December 31, 2025.","The inventory recorded on Tesla's balance sheet at the end of 2025 was $12,392 million.",3.0,"TSLA's Inventory as of/for the fiscal year ending December 31, 2025 was $12,392 million.",SUPPORTED
+What was the net income reported in Tesla's cash flows from operating activities for 2025?,The net income reported in the cash flow statement for 2025 was $3.855 billion.,I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What are Tesla's lithium-ion battery energy storage products?,Tesla's lithium-ion battery energy storage products are Powerwall and Megapack.,"Tesla's lithium-ion battery energy storage products are not explicitly listed by name in the provided passages. However, the passages mention that Tesla has developed a new proprietary lithium-ion battery cell and improved manufacturing processes to enable a greater supply of cells for their products with higher energy density at lower costs. They also mention specific energy storage products: Powerwall and Megapack.",1.0,"In order to enable a greater supply of cells for our products with higher energy density at lower costs, we have developed a new proprietary lithium-ion battery cell and improved manufacturing processes. Energy Generation and Storage
+
+Energy Storage Products
+
+We leverage many of the component-level technologies from our vehicles in our energy storage products. By taking a modular approach to the design of battery systems, we can optimize manufacturing capacity of our energy storage products. Additionally, our expertise in power electronics enables our battery systems to interconnect with electricity grids while providing fast-acting systems for power injection and absorption. We have also developed software to remotely control and dispatch our energy storage systems. Further leveraging our capabilities in AI, every Tesla energy storage product is capable of being enhanced through firmware updates and optimized by our software platforms, particularly Powerhub (for distributed energy resources, including Powerwall-enabled virtual power plants) and Autobidder (for Megapack batteries). Energy Generation Systems
+
+We began manufacturing a new residential retrofit solar panel in 2025, and began initial customer deliveries in January 2026. We continue to manufacture Solar Roof, which has been engineered over numerous iterations to combine aesthetic appeal and durability with power generation. The efficiency of our energy generation products is aided by our own solar inverter, which incorporates our power electronics technologies. We designed both products to integrate with Powerwall. Infrastructure
+
+To support our businesses in clean energy and transport and autonomous robots, we are investing in and developing the necessary supporting infrastructure.",SUPPORTED
+What software platforms does Tesla use to remotely control and dispatch its energy storage systems?,Autobidder for Megapack batteries and Powerhub for distributed energy resources like Powerwall.,"Tesla uses the following software platforms to remotely control and dispatch its energy storage systems: 
+- Autobidder (for Megapack batteries)
+- Powerhub (for distributed energy resources, including Powerwall-enabled virtual power plants).",3.0,"In order to enable a greater supply of cells for our products with higher energy density at lower costs, we have developed a new proprietary lithium-ion battery cell and improved manufacturing processes. Energy Generation and Storage
+
+Energy Storage Products
+
+We leverage many of the component-level technologies from our vehicles in our energy storage products. By taking a modular approach to the design of battery systems, we can optimize manufacturing capacity of our energy storage products. Additionally, our expertise in power electronics enables our battery systems to interconnect with electricity grids while providing fast-acting systems for power injection and absorption. We have also developed software to remotely control and dispatch our energy storage systems. Further leveraging our capabilities in AI, every Tesla energy storage product is capable of being enhanced through firmware updates and optimized by our software platforms, particularly Powerhub (for distributed energy resources, including Powerwall-enabled virtual power plants) and Autobidder (for Megapack batteries). Energy Generation Systems
+
+We began manufacturing a new residential retrofit solar panel in 2025, and began initial customer deliveries in January 2026. We continue to manufacture Solar Roof, which has been engineered over numerous iterations to combine aesthetic appeal and durability with power generation. The efficiency of our energy generation products is aided by our own solar inverter, which incorporates our power electronics technologies. We designed both products to integrate with Powerwall. Infrastructure
+
+To support our businesses in clean energy and transport and autonomous robots, we are investing in and developing the necessary supporting infrastructure.",SUPPORTED
+What is Optimus?,"Optimus is a general purpose, autonomous humanoid robot in development by Tesla.","Optimus is a general purpose, autonomous humanoid robot.",3.0,"We are also capitalizing on our strengths in real-world AI data to advance the development of Optimus, a general purpose, autonomous humanoid robot. These plans are subject to uncertainties inherent in establishing and ramping manufacturing operations, which may be exacerbated by new product and manufacturing technologies we introduce, the number of concurrent international projects, any industry-wide component constraints, labor shortages and any future impact from events outside of our control. For example, changes to fiscal and trade policy with respect to tariffs, export controls and other restrictions may impact our global supply chain cost structure and availability, affecting not only vehicle production, but also facility expansions. Moreover, we have set ambitious technological targets with our plans for battery cells as well as for iterative manufacturing and design improvements for our vehicles. Automotive and AI Enabled Products—Demand, Sales, Deliveries and Infrastructure
+
+Our cost reduction efforts, cost innovation strategies, and additional localized procurement and manufacturing are key to our vehicles’ affordability and have allowed us to competitively price our vehicles. We will also continue to generate demand by improving our vehicles’ performance and functionality, including through product offerings and features utilizing artificial intelligence such as FSD (Supervised) and other software, and delivering new vehicles and vehicle options. In addition, we believe the launch of our Robotaxi service unlocks the potential for significant business growth to advance a service-driven business model. We will continue to improve safety and profitability while scaling the network.",SUPPORTED
+How does Tesla improve vehicle functions for its customers over time?,Through over-the-air software updates.,Tesla improves vehicle functions for its customers over time through over-the-air software updates.,1.0,"As with other vehicle systems, we improve these functions in our customer vehicles through over-the-air software updates. Every Tesla vehicle delivered today is designed for autonomy, and we believe our capabilities and advancements in AI differentiate us from our competitors. Vehicle Control and Infotainment Software
+
+The performance and safety systems of our vehicles and their battery packs utilize sophisticated control software. Control systems in our vehicles optimize performance, customize vehicle behavior, manage charging and control all infotainment functions. We develop almost all of this software, including most of the user interfaces, internally and update our vehicles’ software regularly through over-the-air updates, and work to actively improve our software security with every release. Battery and Powertrain
+
+Our core vehicle technology competencies include powertrain engineering and manufacturing and our ability to design vehicles that utilize the unique advantages of an electric powertrain. We have designed our proprietary powertrain systems to be adaptable, efficient, reliable and cost-effective while withstanding the rigors of an automotive environment. We offer dual motor powertrain vehicles, which use two electric motors to maximize traction and performance in an all-wheel drive configuration, as well as vehicle powertrain technology featuring three electric motors for further increased performance in certain versions of Model S and Model X, Cybertruck and the Tesla Semi. We maintain extensive testing and R&D capabilities for battery cells, packs and systems, and have built an expansive body of knowledge on lithium-ion cell chemistry types and performance characteristics.",UNCLEAR
+What training cluster did Tesla expand at Gigafactory Texas in 2025?,"Tesla expanded Cortex, its training cluster, at Gigafactory Texas.","In 2025, Tesla expanded Cortex, its training cluster at Gigafactory Texas.",1.0,"This includes additional compute hardware to better enable the massive amounts of field data captured by our vehicles to continually train and improve these artificial neural networks for real-world performance. In 2025, we further expanded Cortex, our training cluster at Gigafactory Texas, and announced a new collaboration with Samsung to manufacture advanced semiconductors for AI inference and training in the U.S. We are currently building Cortex 2 at Gigafactory Texas to further increase our AI training compute capacity. In 2026, we will be ramping six new production lines across vehicle, Bots, energy storage and battery manufacturing, while further leveraging our existing factory, charging and service center footprints to support future growth. We are also focused on exploring additional opportunities independently and with strategic partners to develop bespoke and scalable solutions, including through vertical integration, to optimize for cost, functionality, efficiency and safety. Design and Engineering
+
+Automotive
+
+We have established significant in-house capabilities in the design and test engineering of electric vehicles and their components and systems. Our team has significant experience in computer-aided design as well as durability, strength and crash test simulations, which reduces the product development time of new models. We have also achieved complex engineering feats in stamping, casting and thermal systems, and developed a method to integrate batteries directly with vehicle body structures without separate battery packs to optimize manufacturability, weight, range and cost characteristics.",SUPPORTED
+Who did Tesla announce a new collaboration with in 2025 to manufacture advanced semiconductors in the U.S.?,Tesla announced a new collaboration with Samsung.,Tesla announced a new collaboration with Samsung to manufacture advanced semiconductors in the U.S. in 2025.,1.0,"This includes additional compute hardware to better enable the massive amounts of field data captured by our vehicles to continually train and improve these artificial neural networks for real-world performance. In 2025, we further expanded Cortex, our training cluster at Gigafactory Texas, and announced a new collaboration with Samsung to manufacture advanced semiconductors for AI inference and training in the U.S. We are currently building Cortex 2 at Gigafactory Texas to further increase our AI training compute capacity. In 2026, we will be ramping six new production lines across vehicle, Bots, energy storage and battery manufacturing, while further leveraging our existing factory, charging and service center footprints to support future growth. We are also focused on exploring additional opportunities independently and with strategic partners to develop bespoke and scalable solutions, including through vertical integration, to optimize for cost, functionality, efficiency and safety. Design and Engineering
+
+Automotive
+
+We have established significant in-house capabilities in the design and test engineering of electric vehicles and their components and systems. Our team has significant experience in computer-aided design as well as durability, strength and crash test simulations, which reduces the product development time of new models. We have also achieved complex engineering feats in stamping, casting and thermal systems, and developed a method to integrate batteries directly with vehicle body structures without separate battery packs to optimize manufacturability, weight, range and cost characteristics.",SUPPORTED
+How many new production lines will Tesla be ramping in 2026?,"Six new production lines across vehicle, Bots, energy storage, and battery manufacturing.",I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What does Tesla's used vehicle business do?,"It supports new vehicle sales by integrating the trade-in of a customer's existing vehicle with the sale of a new Tesla vehicle, and remarkets acquired vehicles.","Tesla's used vehicle business supports new vehicle sales by integrating the trade-in of a customer's existing Tesla or non-Tesla vehicle with the sale of a new Tesla vehicle. The Tesla and non-Tesla vehicles acquired as trade-ins, along with vehicles returned upon lease-end, are subsequently remarketed, either directly by Tesla or through third parties.",1.0,"We believe this infrastructure enables us to better control costs of inventory, manage warranty service and pricing, educate consumers about electric vehicles, make our vehicles more affordable, maintain and strengthen the Tesla brand and obtain rapid customer feedback. We reevaluate our sales strategy both globally and at a location-by-location level from time to time to optimize our sales channels. However, sales of vehicles in the automobile industry tend to be cyclical in many markets, which may expose us to volatility from time to time. Used Vehicle Sales
+
+Our used vehicle business supports new vehicle sales by integrating the trade-in of a customer’s existing Tesla or non-Tesla vehicle with the sale of a new Tesla vehicle. The Tesla and non-Tesla vehicles we acquire as trade-ins, along with vehicles returned upon lease-end are subsequently remarketed, either directly by us or through third parties. Public Charging
+
+We have a growing global network of Tesla Superchargers, which are our industrial-grade, high-speed vehicle chargers. Where possible, we co-locate Superchargers with our solar and energy storage systems to reduce costs and promote renewable power. Supercharger stations are typically placed along well-traveled routes and in and around dense city centers to allow vehicle owners the ability to enjoy quick, reliable charging along an extensive network with convenient stops. Use of the Supercharger network either requires payment of a fee or is free under certain sales programs.",SUPPORTED
+What charging standard are all major automakers adopting in certain markets?,The North American Charging Standard (NACS).,The charging standard that all major automakers are adopting in certain markets is the North American Charging Standard (NACS).,1.0,"We offer Supercharger access to non-Tesla vehicles in support of our mission, with all major automakers announcing their adoption of the North American Charging Standard (NACS) in certain markets. We continue to monitor and increase our network of Tesla Superchargers in anticipation of future demand, including with respect to our Robotaxi services. We also work with a wide variety of hospitality, retail and public destinations, as well as businesses with commuting employees, to offer additional charging options for our customers, as well as single-family homeowners and multi-family residential entities, to deploy home charging solutions. To accelerate dependable charging ubiquity, Superchargers are also available through our Supercharger for Business program, where third parties can purchase and install Superchargers and set the charging price, while Tesla remains responsible for software updates, network operations, maintenance and driver support. In 2025, we opened the first Tesla Diner in California, which offers Supercharging as well as Tesla themed food and merchandise. In-App Upgrades 
+
+As our vehicles are capable of being updated remotely over-the-air, our customers may purchase additional paid options and features through the Tesla app or through the in-vehicle user interface, which also allows us to offer certain options and features on a subscription basis.",UNCLEAR
+Where did Tesla open its first Tesla Diner?,"California, in 2025.",The first Tesla Diner was opened in California.,1.0,"We offer Supercharger access to non-Tesla vehicles in support of our mission, with all major automakers announcing their adoption of the North American Charging Standard (NACS) in certain markets. We continue to monitor and increase our network of Tesla Superchargers in anticipation of future demand, including with respect to our Robotaxi services. We also work with a wide variety of hospitality, retail and public destinations, as well as businesses with commuting employees, to offer additional charging options for our customers, as well as single-family homeowners and multi-family residential entities, to deploy home charging solutions. To accelerate dependable charging ubiquity, Superchargers are also available through our Supercharger for Business program, where third parties can purchase and install Superchargers and set the charging price, while Tesla remains responsible for software updates, network operations, maintenance and driver support. In 2025, we opened the first Tesla Diner in California, which offers Supercharging as well as Tesla themed food and merchandise. In-App Upgrades 
+
+As our vehicles are capable of being updated remotely over-the-air, our customers may purchase additional paid options and features through the Tesla app or through the in-vehicle user interface, which also allows us to offer certain options and features on a subscription basis.",SUPPORTED
+In how many states are Tesla's insurance products currently available?,Tesla's insurance products are available in 13 states.,Tesla's insurance products are currently available in 13 states.,1.0,"Our insurance products are currently available in 13 states and we plan to expand the markets in which we offer insurance products, as part of our ongoing effort to decrease the total cost of ownership for our customers. Energy Generation and Storage
+
+We offer certain financing options to our residential customers, including a new lease product that was launched in the fourth quarter of 2025, which enable choices to our customers to purchase and own or lease energy systems comprised of solar and/or Powerwall batteries. Our solar PPAs, offered primarily to commercial customers, charge a fee per kilowatt-hour based on the amount of electricity produced by our energy generation systems. 6
+
+
+Manufacturing
+
+We currently have manufacturing facilities in the U.S. in California, New York, Texas and Nevada. At these facilities, we manufacture and assemble, among other things, vehicles, certain vehicle parts and components, such as our battery packs and battery cells, energy storage components and systems and solar products and components. Internationally, we also have manufacturing facilities in China and Germany, which allows us to increase the affordability of our vehicles for customers in local markets by reducing transportation and manufacturing costs and limiting the impact of unfavorable tariffs. Generally, we continue to expand production capacity at our existing facilities, and strive to increase cost-competitiveness in our significant markets by strategically adding local manufacturing, including through partnerships with suppliers. Supply Chain
+
+Our products use parts sourced from thousands of suppliers globally.",SUPPORTED
+Where does Tesla currently have manufacturing facilities in the U.S.?,"California, New York, Texas, and Nevada.","Tesla currently has manufacturing facilities in the U.S. in California, New York, Texas, and Nevada.",1.0,"Our insurance products are currently available in 13 states and we plan to expand the markets in which we offer insurance products, as part of our ongoing effort to decrease the total cost of ownership for our customers. Energy Generation and Storage
+
+We offer certain financing options to our residential customers, including a new lease product that was launched in the fourth quarter of 2025, which enable choices to our customers to purchase and own or lease energy systems comprised of solar and/or Powerwall batteries. Our solar PPAs, offered primarily to commercial customers, charge a fee per kilowatt-hour based on the amount of electricity produced by our energy generation systems. 6
+
+
+Manufacturing
+
+We currently have manufacturing facilities in the U.S. in California, New York, Texas and Nevada. At these facilities, we manufacture and assemble, among other things, vehicles, certain vehicle parts and components, such as our battery packs and battery cells, energy storage components and systems and solar products and components. Internationally, we also have manufacturing facilities in China and Germany, which allows us to increase the affordability of our vehicles for customers in local markets by reducing transportation and manufacturing costs and limiting the impact of unfavorable tariffs. Generally, we continue to expand production capacity at our existing facilities, and strive to increase cost-competitiveness in our significant markets by strategically adding local manufacturing, including through partnerships with suppliers. Supply Chain
+
+Our products use parts sourced from thousands of suppliers globally.",SUPPORTED
+In what year did Tesla's in-house lithium refinery in Texas begin operations?,January 2026.,The year Tesla's in-house lithium refinery in Texas began operations is 2026.,1.0,"We have developed close relationships with key partners that supply battery cells, electronics and complex vehicle assemblies. Certain components purchased from these suppliers are shared or are similar across many product lines, allowing us to take advantage of pricing efficiencies through economies of scale. As is the case for some OEM companies, some of our procured components and systems are sourced from single suppliers. Where multiple sources are available for certain key components, we work to qualify multiple suppliers for them where it is sensible to do so in order to minimize potential production risks due to disruptions in their supply. We also mitigate risk by maintaining safety stock for key parts and assemblies and die banks for components with lengthy procurement lead times. Our products use various raw materials including aluminum, steel, lithium, nickel and copper. Pricing for these materials is governed by market conditions and may fluctuate due to various factors outside of our control, such as supply and demand and market speculation. We strive to execute long-term supply contracts for such materials at competitive pricing when feasible, and actively manage supply of raw materials to meet the needs of our operations. We continue to localize and de-risk our supply chains across regions, including through vertical integration where possible, such as our in-house lithium refinery in Texas, which began operations in January 2026. Governmental Programs, Incentives and Regulations
+
+Globally, the ownership of our products by our customers is impacted by various government credits, incentives, and policies.",SUPPORTED
+"What act enacted on July 4, 2025, curtailed the IRA incentives for electric vehicles?",The One Big Beautiful Bill Act (OBBBA).,"The One Big Beautiful Bill Act (the “OBBBA”) enacted on July 4, 2025, curtailed the IRA incentives for electric vehicles.",1.0,"Our business and products are also subject to numerous governmental regulations that vary among jurisdictions. The operation of our business is also impacted by various government programs, incentives, and other arrangements. See Note 2, Summary of Significant Accounting Policies, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details. Programs and Incentives
+
+Inflation Reduction Act Modified by the OBBBA 
+
+On August 16, 2022, the Inflation Reduction Act of 2022 (“IRA”) was enacted into law and is effective for taxable years beginning after December 31, 2022. The IRA included multiple incentives to promote clean energy, electric vehicles, battery and energy storage manufacture or purchase, including through providing tax credits to consumers. These IRA incentives were subsequently substantially curtailed by the One Big Beautiful Bill Act (the “OBBBA”) enacted on July 4, 2025, which repeals individual consumer tax credits for electric vehicles and residential energy property, and imposes more stringent eligibility requirements, accelerated phase-outs, and termination of certain provisions, although some of the IRA incentives remain available under the revised requirements. Automotive Regulatory Credits
+
+We earn tradable credits in the operation of our automotive business under various regulations. We sell these credits globally to other regulated entities who can use the credits to comply with emission standards and other regulatory requirements. Sales of these credits are recognized within automotive regulatory credits revenue in our consolidated statements of operations included elsewhere in this Annual Report on Form 10-K.",SUPPORTED
+"What percentage of tax credit were standalone energy storage technologies eligible for under Sections 48, 48E, and 25D of the IRC?",Between 6% and 50% of qualified expenditures.,"The standalone energy storage technologies were eligible for a tax credit between 6% and 50% of qualified expenditures under Sections 48, 48E, and 25D of the IRC.",1.0,"Governmental and regulatory actions, such as the OBBBA, have restricted certain regulatory credit programs tied to our products. 7
+
+
+Energy Storage System Incentives and Policies
+
+While the regulatory regime for energy storage projects is still under development, there are various policies, incentives and financial mechanisms at the federal, state and local levels that support the adoption of energy storage. For example, energy storage systems may be eligible for the U.S. federal tax credits described below. The Federal Energy Regulatory Commission (“FERC”) has also taken steps to enable the participation of energy storage in wholesale energy markets. In addition, California and a number of other states have adopted procurement targets for energy storage, and behind-the-meter energy storage systems qualify for funding under the California Self Generation Incentive Program. Our customers primarily benefit directly under these programs. In certain instances our customers may transfer such credits to us as contract consideration. In such transactions, they are included as a component of energy generation and storage revenues in our consolidated statements of operations included elsewhere in this Annual Report on Form 10-K. Pursuant to the IRA, as modified by the OBBBA, under Sections 48, 48E and 25D of the Internal Revenue Code (”IRC”), standalone energy storage technology is eligible for a tax credit between 6% and 50% of qualified expenditures, regardless of the source of energy, which may be claimed by our customers for storage systems they purchase or by us for arrangements where we own the systems.",SUPPORTED
+How does Tesla primarily sell its vehicles to consumers?,Directly to customers through its website and a global network of company-owned stores.,I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+"What was Tesla's employee headcount worldwide as of December 31, 2025?","Tesla's global employee headcount was 134,785.","Tesla's employee headcount worldwide as of December 31, 2025 was 134,785.",1.0,"Human Capital Resources 
+
+Tesla’s ability to attract, develop and retain a talented workforce is a competitive advantage. As of December 31, 2025, our employee headcount worldwide was 134,785. We emphasize stock ownership opportunities, with 92% of employees included in total rewards packages, alongside industry-leading benefits like free counseling, paid parental leave, and comprehensive healthcare options available from day one. Hiring, evaluation, and promotion decisions are based on skills and performance, with over 29,000 employees globally advancing their careers in 2025, and 69% of managers promoted internally. Tesla fosters a culture of recognition and growth, enabling employees to contribute meaningfully from day one. Programs such as internships, military fellowships, and development pathways—like the Manufacturing Development Program and Engineering Development Program—provide skill-building and career progression. These initiatives, including Apprenticeships and START training, combine academic and hands-on learning to prepare technicians and leaders, while educational assistance programs support approximately 7,000 learners in fields like engineering and AI. Across Tesla Shanghai and APAC region, robust programming, including internships, trainee and apprenticeship programs created pathways for employees to develop. In partnership with educational partners, interns, apprentices and trainees are able to obtain skills necessary to grow their careers at Tesla. In Berlin and EMEA, educational programs, such as FlexLearn and Dual Study program provided employees the opportunity to pursue education goals. FlexLearn allows employees to further develop with tailored training that aligns with our factories. The Dual Study program combines theoretical knowledge with practical experience with graduates receiving industry related degrees.",SUPPORTED
+What percentage of Tesla managers were promoted internally in 2025?,69%.,69% of Tesla managers were promoted internally in 2025.,1.0,"Human Capital Resources 
+
+Tesla’s ability to attract, develop and retain a talented workforce is a competitive advantage. As of December 31, 2025, our employee headcount worldwide was 134,785. We emphasize stock ownership opportunities, with 92% of employees included in total rewards packages, alongside industry-leading benefits like free counseling, paid parental leave, and comprehensive healthcare options available from day one. Hiring, evaluation, and promotion decisions are based on skills and performance, with over 29,000 employees globally advancing their careers in 2025, and 69% of managers promoted internally. Tesla fosters a culture of recognition and growth, enabling employees to contribute meaningfully from day one. Programs such as internships, military fellowships, and development pathways—like the Manufacturing Development Program and Engineering Development Program—provide skill-building and career progression. These initiatives, including Apprenticeships and START training, combine academic and hands-on learning to prepare technicians and leaders, while educational assistance programs support approximately 7,000 learners in fields like engineering and AI. Across Tesla Shanghai and APAC region, robust programming, including internships, trainee and apprenticeship programs created pathways for employees to develop. In partnership with educational partners, interns, apprentices and trainees are able to obtain skills necessary to grow their careers at Tesla. In Berlin and EMEA, educational programs, such as FlexLearn and Dual Study program provided employees the opportunity to pursue education goals. FlexLearn allows employees to further develop with tailored training that aligns with our factories. The Dual Study program combines theoretical knowledge with practical experience with graduates receiving industry related degrees.",SUPPORTED
+What was the intra-day trading high and low for Tesla's common stock over the last 52 weeks?,A high of $498.83 per share and a low of $214.25 per share.,The intra-day trading high and low for Tesla's common stock over the last 52 weeks was a high of $498.83 per share and a low of $214.25 per share.,1.0,"Internationally, there may be laws in jurisdictions we have not yet entered or laws we are unaware of in jurisdictions we have entered that may restrict our sales or other business practices. Even for those jurisdictions we have analyzed, the laws in this area can be complex, difficult to interpret and may change over time. Continued regulatory limitations and other obstacles interfering with our ability to sell vehicles directly to consumers may harm our financial condition and operating results. Risks Related to the Ownership of Our Common Stock
+
+The trading price of our common stock is likely to continue to be volatile. The trading price of our common stock has been highly volatile and could continue to be subject to wide fluctuations in response to various factors, some of which are beyond our control. Our common stock has experienced over the last 52 weeks an intra-day trading high of $498.83 per share and a low of $214.25 per share. The stock market in general, and the market for technology companies in particular, has experienced extreme price and volume fluctuations that have often been unrelated or disproportionate to the operating performance of those companies. In particular, a large proportion of our common stock has been historically and may in the future be traded by short sellers which may put pressure on the supply and demand for our common stock, further influencing volatility in its market price.",SUPPORTED
+How many consumer vehicles did Tesla produce and deliver in 2025?,Approximately 1.66 million produced and 1.64 million delivered.,"In 2025, Tesla produced approximately 1.66 million consumer vehicles and delivered approximately 1.64 million consumer vehicles.",1.0,"Management’s Discussion and Analysis of Financial Condition and Results of Operations in our Annual Report on Form 10-K for fiscal year 2024, which was filed with the SEC on January 30, 2025. Overview and 2025 Highlights
+
+We are focused on bringing artificial intelligence into the real world, through products and services like FSD (Supervised) and Robotaxi, as well as working to develop and commercialize AI robots (including Optimus). We intend to leverage our current operations, in which we design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems that increasingly deliver AI-related and enhanced software and services to our customers, to achieve that objective. As a result of rapidly evolving trade and fiscal policy, uncertainty in the automotive and energy markets continues, posing risks to our global supply chain and cost structure which could have a meaningfully adverse impact on demand for our products and our profitability. The current tariff regime will have a relatively larger impact on our energy generation and storage business compared to our automotive business. While we prepare for near-term challenges to our business under current policies, we are focused on long-term growth opportunities as we continue to make prudent investments. In 2025, we produced approximately 1.66 million consumer vehicles and delivered approximately 1.64 million consumer vehicles.",SUPPORTED
+How many gigawatt hours (GWh) of energy storage products did Tesla deploy in 2025?,46.7 GWh.,I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What is Tesla's primary mission?,Tesla's mission is building a world of amazing abundance.,Tesla's primary mission is building a world of amazing abundance.,2.0,"Item 1 - Business
+
+ITEM 1. BUSINESS
+
+Overview
+
+We are focused on bringing artificial intelligence (“AI”) into the real world, through products and services like Full Self-Driving (“FSD”) (Supervised) and Robotaxi, as well as working to develop and commercialize AI robots (“Bots”) (including Optimus). We intend to leverage our current operations, in which we design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems that increasingly deliver AI-related and enhanced software and services to our customers, to achieve that objective. We generally sell our products directly to customers, and continue to grow our global retail, service and charging footprint to accelerate the widespread adoption of our products. We emphasize performance, attractive styling and the safety of our users and workforce in the design and manufacture of our products and are continuing to develop full self-driving technology for improved safety. We also strive to lower the cost of ownership for our customers through continuous efforts to reduce manufacturing costs and by offering financial and other services tailored to our products. Our mission is building a world of amazing abundance. We believe that this mission, along with our engineering expertise, advancements in real-world AI, vertically integrated business model, and focus on user experience differentiate us from other companies. Segment Information
+
+We operate as two reportable segments: (i) automotive and (ii) energy generation and storage.",SUPPORTED
+What was Tesla's net income attributable to common stockholders in 2025?,$3.79 billion.,"The net income attributable to common stockholders in 2025 was $3,794 million.",1.0,"TSLA's Net income attributable to common stockholders as of/for the fiscal year ending December 31, 2025 was $3,794 million.",SUPPORTED
+How much cash and cash equivalents and investments did Tesla have at the end of 2025?,$44.06 billion.,The cash and cash equivalents and investments that Tesla had at the end of 2025 was $44.06 billion.,1.0,"We ended 2025 with $44.06 billion in cash and cash equivalents and investments, representing an increase of $7.50 billion from the end of 2024. Our cash flows provided by operating activities were $14.75 billion in 2025 compared to $14.92 billion in 2024, representing a decrease of $176 million. Capital expenditures amounted to $8.53 billion in 2025 compared to $11.34 billion in 2024, representing a decrease of $2.82 billion. Overall growth has allowed our business to generally fund itself, and we will continue to make critical high-value investments while maintaining a strong balance sheet. 31
+
+Management Opportunities, Challenges and Uncertainties and 2026 Outlook
+
+Automotive and AI Enabled Products—Production
+
+We are focused on growing and optimizing our manufacturing capacity, which includes capacity for manufacturing newer vehicle models and future vehicles utilizing aspects of our next generation platform, while maximizing production rate and efficiency at our Gigafactories. In 2025, we completed the refresh of our vehicle lineup with the launch of the new Model Y and additional variants for Model 3 and Model Y. The next phase of production growth will be initiated by advances in autonomy and the introduction of new products, including those built on our next generation vehicle platform, as well as our ability to efficiently manufacture our own cells that we are developing to have high-volume output, lower capital and production costs and longer range. Our goals are to improve vehicle performance, decrease production costs and increase affordability and customer awareness.",SUPPORTED
+What was Tesla's total cash flow provided by operating activities in 2025?,$14.75 billion.,"The total cash flow provided by operating activities in 2025 was $14,747 million.",1.0,"As of December 31, 2025, we had $16.51 billion and $27.55 billion of cash and cash equivalents and short-term investments, respectively. Balances held in foreign currencies had a U.S. dollar equivalent of $4.37 billion and consisted primarily of Chinese yuan and euro. We had $6.43 billion of unused committed credit amounts as of December 31, 2025. For details regarding our indebtedness, refer to Note 9, Debt, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K. We continue adapting our strategy to meet our liquidity and risk objectives, such as investing in U.S. government securities and other investments, investing in autonomy, further vertically integrating our supply chain, expanding our product roadmap and providing financing options to our customers. Summary of Cash Flows
+
+ Year Ended December 31,
+
+(Dollars in millions)202520242023
+
+Net cash provided by operating activities
+
+$14,747 $14,923 $13,256 
+
+Net cash used in investing activities
+
+$(15,478)$(18,787)$(15,584)
+
+Net cash provided by financing activities
+
+$1,139 $3,853 $2,589 
+
+Cash Flows from Operating Activities
+
+Our cash flows from operating activities are significantly affected by our cash investments to support the growth of our business in areas such as research and development and selling, general and administrative and working capital. Our operating cash inflows include cash from vehicle sales and related servicing, sales of energy generation and storage products, customer lease and financing payments, sales of regulatory credits and interest income on our cash and investments portfolio.",SUPPORTED
+How much did Tesla spend on capital expenditures in 2025?,$8.53 billion.,Tesla spent $8.53 billion on capital expenditures in 2025.,1.0,"We ended 2025 with $44.06 billion in cash and cash equivalents and investments, representing an increase of $7.50 billion from the end of 2024. Our cash flows provided by operating activities were $14.75 billion in 2025 compared to $14.92 billion in 2024, representing a decrease of $176 million. Capital expenditures amounted to $8.53 billion in 2025 compared to $11.34 billion in 2024, representing a decrease of $2.82 billion. Overall growth has allowed our business to generally fund itself, and we will continue to make critical high-value investments while maintaining a strong balance sheet. 31
+
+Management Opportunities, Challenges and Uncertainties and 2026 Outlook
+
+Automotive and AI Enabled Products—Production
+
+We are focused on growing and optimizing our manufacturing capacity, which includes capacity for manufacturing newer vehicle models and future vehicles utilizing aspects of our next generation platform, while maximizing production rate and efficiency at our Gigafactories. In 2025, we completed the refresh of our vehicle lineup with the launch of the new Model Y and additional variants for Model 3 and Model Y. The next phase of production growth will be initiated by advances in autonomy and the introduction of new products, including those built on our next generation vehicle platform, as well as our ability to efficiently manufacture our own cells that we are developing to have high-volume output, lower capital and production costs and longer range. Our goals are to improve vehicle performance, decrease production costs and increase affordability and customer awareness.",SUPPORTED
+What is Tesla's expected capital expenditure for 2026?,In excess of $20 billion.,Tesla's expected capital expenditure for 2026 is to exceed $20 billion.,1.0,"41
+
+As discussed in and subject to the considerations referenced in Part II, Item 7, Management's Discussion and Analysis of Financial Condition and Results of Operations—Management Opportunities, Challenges and Uncertainties and 2026 Outlook—Cash Flow and Capital Expenditure Trends in this Annual Report on Form 10-K, we currently expect our capital expenditures to exceed $20 billion in 2026 driven by our AI initiatives, including investments in compute infrastructure and data centers, the expansion and ramp of our manufacturing and R&D production lines and facilities, and growth in our fleet of company-operated AI-enabled assets and our retail, service and charging footprint. Changes in trade policy may necessitate adjustments to our project timelines, potentially impacting our capital expenditure expectations. As of December 31, 2025, we and our subsidiaries had outstanding $8.18 billion in aggregate principal amount of indebtedness, of which $1.58 billion is current. As of December 31, 2025, our total minimum lease payments was $7.96 billion, of which $1.32 billion is due in the succeeding 12 months. For details regarding our indebtedness and lease obligations, refer to Note 9, Debt, and Note 10, Leases, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K. Sources and Conditions of Liquidity
+
+Our sources to fund our material cash requirements are predominantly from our deliveries and servicing of new and used vehicles, deployments and servicing of our energy storage products, interest income, and proceeds from debt facilities and equity offerings, when applicable.",SUPPORTED
+What are the two reportable segments of Tesla's operations?,Tesla operates as two reportable segments: automotive and energy generation and storage.,I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+How much revenue did Tesla earn from automotive regulatory credits in 2025?,$1.993 billion.,"The revenue Tesla earned from automotive regulatory credits in 2025 was $1,993 million.",1.0,"TSLA's Automotive regulatory credits as of/for the fiscal year ending December 31, 2025 was $1,993 million.",SUPPORTED
+What was the total automotive and services and other segment revenue in 2025?,$82.056 billion.,"The total automotive and services and other segment revenue in 2025 was $82,056.",2.0,"2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Automotive sales$65,821 $72,480 $78,509 $(6,659)(9)%$(6,029)(8)%
+
+Automotive regulatory credits1,993 2,763 1,790 (770)(28)%973 54 %
+
+Automotive leasing1,712 1,827 2,120 (115)(6)%(293)(14)%
+
+Total automotive revenues69,526 77,070 82,419 (7,544)(10)%(5,349)(6)%
+
+Services and other12,530 10,534 8,319 1,996 19 %2,215 27 %
+
+Total automotive & services and other segment revenue82,056 87,604 90,738 (5,548)(6)%(3,134)(3)%
+
+Energy generation and storage segment revenue12,771 10,086 6,035 2,685 27 %4,051 67 %
+
+Total revenues$94,827 $97,690 $96,773 $(2,863)(3)%$917 1 %
+
+Automotive & Services and Other Segment
+
+Automotive sales revenue includes revenues related to cash and financing deliveries of new vehicles, including internet connectivity, access to our FSD (Supervised) features and their ongoing maintenance, free Supercharging programs and over-the-air software updates. These deliveries are vehicles that are not subject to lease accounting. Automotive regulatory credits includes sales of regulatory credits to other automotive manufacturers. Our revenue from automotive regulatory credits is directly related to our new vehicle production, sales and pricing negotiated with our customers. We monetize them proactively as new vehicles are sold based on standing arrangements with buyers of such credits, typically as close as possible to the production and delivery of the vehicle or changes in regulation impacting the credits. Automotive leasing revenue includes the amortization of revenue for vehicles under direct operating lease agreements and lease buyout revenue. Additionally, automotive leasing revenue includes direct sales-type leasing programs where we recognize all revenue associated with the sales-type lease upon delivery to the customer.",SUPPORTED
+How much did Tesla's energy generation and storage revenue increase from 2024 to 2025?,"It increased by $2.685 billion, or 27%, to $12.771 billion.","Tesla's energy generation and storage revenue increased by $2.69 billion, or 27%, in 2025 compared to 2024.",1.0,"2025 compared to 2024
+
+Energy generation and storage revenue increased $2.69 billion, or 27%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024 primarily due to increases in Megapack and Powerwall deployments, partially offset by a decrease in average selling price of Megapack. Cost of Revenues and Gross Margin
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs.",SUPPORTED
+What was the gross margin for total automotive in 2025?,17.8%.,The gross margin for total automotive in 2025 was 17.8%.,1.0,"Gross margin for total automotive decreased from 18.4% to 17.8% in the year ended December 31, 2025 as compared to the year ended December 31, 2024 primarily due to a decrease in regulatory credits revenue as well as the changes in automotive sales revenue and cost of automotive sales revenue, as discussed above. Gross margin for total automotive & services and other segment decreased from 16.9% to 16.2% in the year ended December 31, 2025 as compared to the year ended December 31, 2024 primarily due to a decrease in regulatory credits revenue, partially offset by an improvement in services and other margins. Energy Generation and Storage Segment
+
+Cost of energy generation and storage revenue includes direct and indirect material, tariffs, labor costs, manufacturing overhead, including depreciation costs of tooling and machinery, shipping and logistic costs, warranty expense and cost of servicing. Cost of energy generation and storage revenue also includes charges to write down the carrying value of our inventory when it exceeds its estimated net realizable value and to provide for obsolete and on-hand inventory in excess of forecasted demand. Additionally, cost of energy generation and storage revenue benefits from manufacturing credits earned. In agreements for energy generation and storage systems and PPAs where we are the lessor, the cost of revenue is primarily comprised of depreciation of the cost of leased energy generation and storage systems, maintenance costs associated with those systems and amortization of any initial direct costs.",SUPPORTED
+What was the gross margin for the energy generation and storage segment in 2025?,29.8%.,The gross margin for the energy generation and storage segment in 2025 was 29.8%.,3.0,"2025 compared to 2024
+
+Cost of energy generation and storage revenue increased $1.52 billion, or 20%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily from increases in Megapack and Powerwall deployments, partially offset by a decrease in average cost per unit for Megapack and Powerwall from lower raw material costs, lower manufacturing costs for Megapack in part from the ramp of Shanghai Megafactory, partially offset by higher tariffs. Gross margin for energy generation and storage increased from 26.2% to 29.8% in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due the changes in energy generation and storage revenue and cost of energy generation and storage revenue, as discussed above. Research and Development Expense
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Research and development$6,411 $4,540 $3,969 $1,871 41 %$571 14 %
+
+As a percentage of revenues7 %5 %4 %
+
+Research and development (“R&D”) expense consists primarily of personnel costs for our teams in engineering and research, facilities costs such as data center depreciation, prototyping expense, and professional and contract services. 39
+
+R&D expense increased $1.87 billion, or 41%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to increases in costs related to AI and other programs as we continue to expand our product roadmap and technologies and an increase in stock-based compensation of $500 million.",SUPPORTED
+What was Tesla's total gross profit across all segments in 2025?,$17.094 billion.,"Tesla's total gross profit across all segments in 2025 was $17,094 million.",1.0,"TSLA's Gross profit as of/for the fiscal year ending December 31, 2025 was $17,094 million.",SUPPORTED
+How much did Tesla spend on Research and Development (R&D) in 2025?,$6.411 billion.,"Tesla spent $6,411 million on Research and Development (R&D) in 2025.",1.0,"2025 compared to 2024
+
+Cost of energy generation and storage revenue increased $1.52 billion, or 20%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily from increases in Megapack and Powerwall deployments, partially offset by a decrease in average cost per unit for Megapack and Powerwall from lower raw material costs, lower manufacturing costs for Megapack in part from the ramp of Shanghai Megafactory, partially offset by higher tariffs. Gross margin for energy generation and storage increased from 26.2% to 29.8% in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due the changes in energy generation and storage revenue and cost of energy generation and storage revenue, as discussed above. Research and Development Expense
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Research and development$6,411 $4,540 $3,969 $1,871 41 %$571 14 %
+
+As a percentage of revenues7 %5 %4 %
+
+Research and development (“R&D”) expense consists primarily of personnel costs for our teams in engineering and research, facilities costs such as data center depreciation, prototyping expense, and professional and contract services. 39
+
+R&D expense increased $1.87 billion, or 41%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to increases in costs related to AI and other programs as we continue to expand our product roadmap and technologies and an increase in stock-based compensation of $500 million.",SUPPORTED
+What percentage of total revenue was R&D expense in 2025?,7%.,7%,2.0,"2025 compared to 2024
+
+Cost of energy generation and storage revenue increased $1.52 billion, or 20%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily from increases in Megapack and Powerwall deployments, partially offset by a decrease in average cost per unit for Megapack and Powerwall from lower raw material costs, lower manufacturing costs for Megapack in part from the ramp of Shanghai Megafactory, partially offset by higher tariffs. Gross margin for energy generation and storage increased from 26.2% to 29.8% in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due the changes in energy generation and storage revenue and cost of energy generation and storage revenue, as discussed above. Research and Development Expense
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Research and development$6,411 $4,540 $3,969 $1,871 41 %$571 14 %
+
+As a percentage of revenues7 %5 %4 %
+
+Research and development (“R&D”) expense consists primarily of personnel costs for our teams in engineering and research, facilities costs such as data center depreciation, prototyping expense, and professional and contract services. 39
+
+R&D expense increased $1.87 billion, or 41%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to increases in costs related to AI and other programs as we continue to expand our product roadmap and technologies and an increase in stock-based compensation of $500 million.",SUPPORTED
+"How much was Tesla's Selling, general and administrative (SG&A) expense in 2025?",$5.834 billion.,"Tesla's Selling, general and administrative (SG&A) expense in 2025 was $5,834 million.",1.0,"R&D expense as a percentage of revenue increased from 5% to 7% in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to higher R&D expense and a decrease in total revenue as compared to the prior year. Selling, General and Administrative Expense
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Selling, general and administrative$5,834 $5,150 $4,800 $684 13 %$350 7 %
+
+As a percentage of revenues6 %5 %5 %
+
+Selling, general and administrative (“SG&A”) expense generally consist of personnel and facilities costs related to our stores, marketing, sales, executive, finance, human resources, information technology and legal organizations, as well as fees for professional and contract services, litigation settlements, bank charges and marketing fees. SG&A expenses increased $684 million, or 13%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024 driven by a $354 million increase in operating expenses including legal charges, a $256 million increase in employee and labor costs, including professional services, a $235 million increase in stock-based compensation, partially offset by an $83 million decrease in marketing expenses and a $78 million decrease in facilities related expenses. Restructuring and Other
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Restructuring and other$494 $684 $— $(190)(28)%$684 Not meaningful
+
+In the second quarter of 2024, we initiated and substantially completed certain restructuring actions to reduce costs and improve efficiency.",SUPPORTED
+Why did Tesla recognize $390 million of restructuring expenses in the second half of 2025?,Due to actions to reduce costs and improve efficiency through convergence of AI chip design efforts.,"Tesla recognized $390 million of restructuring expenses in the second half of 2025 related to charges for supercomputer assets, contract terminations, and employee terminations.",1.0,"As a result, we recognized $583 million of employee termination expenses in Restructuring and other in our consolidated statement of operations. In the third quarter of 2025, we initiated certain actions in order to reduce costs and improve efficiency through convergence of AI chip design efforts. As a result, we recognized $390 million of expenses within our automotive segment in the second half of 2025, related to charges for supercomputer assets, contract terminations and employee terminations. Interest Income
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Interest income$1,680 $1,569 $1,066 $111 7 %$503 47 %
+
+Interest income increased $111 million, or 7%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to higher interest earned on our cash and cash equivalents and short-term investments due to an increase in our average portfolio balance, partially offset by a lower average interest rate. Other Income (Expense), Net
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Other (expense) income, net$(419)$695 $172 $(1,114)Not meaningful$523 304%
+
+Other (expense) income, net, consists of foreign exchange gains and losses related to our foreign currency-denominated monetary assets and liabilities and fair value remeasurements of our digital assets following the adoption of ASU 2023-08 effective January 1, 2024. See Note 2, Summary of Significant Accounting Policies, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details.",SUPPORTED
+How much interest income did Tesla earn in 2025?,$1.680 billion.,"Tesla earned $1,680 million in interest income in 2025.",1.0,"TSLA's Interest income as of/for the fiscal year ending December 31, 2025 was $1,680 million.",SUPPORTED
+"What caused the $1.11 billion unfavorable change in Other (expense) income, net in 2025?",Mark-to-market on bitcoin digital assets and fluctuations in foreign currency exchange rates on intercompany balances.,"The $1.11 billion unfavorable change in Other (expense) income, net in 2025 was primarily caused by mark-to-market on bitcoin digital assets and fluctuations in foreign currency exchange rates on intercompany balances.",1.0,"40
+
+Other (expense) income, net, changed unfavorably by $1.11 billion in the year ended December 31, 2025 as compared to the year ended December 31, 2024 primarily due to mark-to-market on our bitcoin digital assets and fluctuations in foreign currency exchange rates on our intercompany balances. As our intercompany balances are significant in nature and we do not typically hedge foreign currency risk, we can experience significant fluctuations in foreign currency exchange rate gains and losses from period to period. Provision for (Benefit from) Income Taxes
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Provision for (benefit from) income taxes$1,423 $1,837 $(5,001)$(414)(23)%$6,838 Not meaningful
+
+Effective tax rate27 %20 %(50)%
+
+Our provision for (benefit from) income taxes decreased by $414 million in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to a reduction in income before income taxes. Our effective tax rate increased from 20% to 27% in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to changes in the mix of our jurisdictional earnings, a decrease in foreign income deductions resulting from lower taxable income attributable to the OBBBA and the remeasurement of our deferred tax assets related to net controlled foreign corporation tested income (“NCTI”) under the OBBBA. See Note 12, Income Taxes, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details.",SUPPORTED
+What was Tesla's effective tax rate in 2025?,27%.,The effective tax rate for Tesla in 2025 was 27%.,2.0,"40
+
+Other (expense) income, net, changed unfavorably by $1.11 billion in the year ended December 31, 2025 as compared to the year ended December 31, 2024 primarily due to mark-to-market on our bitcoin digital assets and fluctuations in foreign currency exchange rates on our intercompany balances. As our intercompany balances are significant in nature and we do not typically hedge foreign currency risk, we can experience significant fluctuations in foreign currency exchange rate gains and losses from period to period. Provision for (Benefit from) Income Taxes
+
+Year Ended December 31,2025 vs. 2024 Change2024 vs. 2023 Change
+
+(Dollars in millions)202520242023$%$%
+
+Provision for (benefit from) income taxes$1,423 $1,837 $(5,001)$(414)(23)%$6,838 Not meaningful
+
+Effective tax rate27 %20 %(50)%
+
+Our provision for (benefit from) income taxes decreased by $414 million in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to a reduction in income before income taxes. Our effective tax rate increased from 20% to 27% in the year ended December 31, 2025 as compared to the year ended December 31, 2024, primarily due to changes in the mix of our jurisdictional earnings, a decrease in foreign income deductions resulting from lower taxable income attributable to the OBBBA and the remeasurement of our deferred tax assets related to net controlled foreign corporation tested income (“NCTI”) under the OBBBA. See Note 12, Income Taxes, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details.",SUPPORTED
+How much cash did Tesla use in investing activities in 2025?,$15.478 billion.,"According to the information provided, Tesla used $15,478 million in investing activities in 2025.",2.0,"As of December 31, 2025, we had $16.51 billion and $27.55 billion of cash and cash equivalents and short-term investments, respectively. Balances held in foreign currencies had a U.S. dollar equivalent of $4.37 billion and consisted primarily of Chinese yuan and euro. We had $6.43 billion of unused committed credit amounts as of December 31, 2025. For details regarding our indebtedness, refer to Note 9, Debt, to the consolidated financial statements included elsewhere in this Annual Report on Form 10-K. We continue adapting our strategy to meet our liquidity and risk objectives, such as investing in U.S. government securities and other investments, investing in autonomy, further vertically integrating our supply chain, expanding our product roadmap and providing financing options to our customers. Summary of Cash Flows
+
+ Year Ended December 31,
+
+(Dollars in millions)202520242023
+
+Net cash provided by operating activities
+
+$14,747 $14,923 $13,256 
+
+Net cash used in investing activities
+
+$(15,478)$(18,787)$(15,584)
+
+Net cash provided by financing activities
+
+$1,139 $3,853 $2,589 
+
+Cash Flows from Operating Activities
+
+Our cash flows from operating activities are significantly affected by our cash investments to support the growth of our business in areas such as research and development and selling, general and administrative and working capital. Our operating cash inflows include cash from vehicle sales and related servicing, sales of energy generation and storage products, customer lease and financing payments, sales of regulatory credits and interest income on our cash and investments portfolio.",SUPPORTED
+What method does Tesla use to estimate the fair value of stock options and ESPP?,The Black-Scholes option-pricing model.,Tesla uses the Black-Scholes option-pricing model to estimate the fair value of stock options and ESPP.,1.0,"Stock-based compensation expense for equity awards is a non-cash expense and is recorded in Cost of revenues, Research and development expense and Selling, general and administrative expense in the consolidated statements of operations based on the function of the employee. 35
+
+Equity awards with service and/or performance conditions
+
+The fair value of stock option awards with service and/or performance conditions and the ESPP is estimated on the grant or offering date using the Black-Scholes option-pricing model. The Black-Scholes option-pricing model requires inputs such as the risk-free interest rate, expected award term and expected share price volatility. The fair value of RSUs with service and/or performance conditions is measured on the grant date based on the closing fair market value of our common stock. The resulting stock-based compensation expense for stock options, RSUs and the ESPP is recognized over the period during which an employee is required to provide service in exchange for the awards, usually the vesting period, which is generally four years for stock options and RSUs and six months for the ESPP. The fair value of restricted stock granted to our CEO with service and/or performance conditions is measured on the grant date based on the closing fair market value of our common stock, adjusted to take into account the illiquidity discount due to any applicable required holding period, less any purchase price or offset amount.",SUPPORTED
+"How much aggregate principal amount of indebtedness did Tesla and its subsidiaries have outstanding as of December 31, 2025?",$8.18 billion.,I cannot find this information in the provided passages.,,,RETRIEVAL_FAILURE
+What are the names of Tesla's next-generation industrial storage products introduced in 2025?,Megapack 3 and Megablock.,The names of Tesla's next-generation industrial storage products introduced in 2025 are Megapack 3 and Megablock.,2.0,"In particular, as other automotive manufacturers have announced their adoption of NACS and agreements with us to utilize our Superchargers, we must correspondingly expand our network in order to ensure adequate availability to meet customer demands. We also remain focused on continued enhancements of the capability and efficiency of our servicing operations. In tandem with the launch of our Robotaxi business, we are focused on developing and optimizing dedicated infrastructure, including in relation to vehicle cleaning and maintenance, charging, security, teleoperations and fleet management, to ensure service quality as we continue to scale. Energy Generation and Storage Demand, Production and Deployment
+
+The long-term success of this business is dependent upon incremental volume growth. We continue to increase the production and capabilities of our energy storage products to meet high levels of demand, including the ramps of our Megafactories in Shanghai and Lathrop, California, and the construction of a new Megafactory near Houston, Texas. In 2025, we introduced Megapack 3 and Megablock, our next-generation industrial storage product, and began manufacturing a new residential retrofit solar panel. For Megapack, energy storage deployments can vary meaningfully quarter to quarter depending on the timing of specific project milestones and logistics. As these product lines grow, we will have to maintain adequate battery cell supply for our energy storage products. At the same time, changes in government and economic incentives or tariffs may also impact our sales, cost structure and the competitive landscape.",SUPPORTED

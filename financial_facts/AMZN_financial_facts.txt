@@ -1,0 +1,324 @@
+AMZN's Total net sales as of/for the fiscal year ending December 31, 2025 was $716,924 million.
+AMZN's Total net sales as of/for the fiscal year ending December 31, 2024 was $637,959 million.
+AMZN's Total net sales as of/for the fiscal year ending December 31, 2023 was $574,785 million.
+AMZN's Net product sales as of/for the fiscal year ending December 31, 2025 was $296,266 million.
+AMZN's Net product sales as of/for the fiscal year ending December 31, 2024 was $272,311 million.
+AMZN's Net product sales as of/for the fiscal year ending December 31, 2023 was $255,887 million.
+AMZN's Net service sales as of/for the fiscal year ending December 31, 2025 was $420,658 million.
+AMZN's Net service sales as of/for the fiscal year ending December 31, 2024 was $365,648 million.
+AMZN's Net service sales as of/for the fiscal year ending December 31, 2023 was $318,898 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2025 was $426,305 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2024 was $387,497 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2023 was $352,828 million.
+AMZN's International as of/for the fiscal year ending December 31, 2025 was $161,894 million.
+AMZN's International as of/for the fiscal year ending December 31, 2024 was $142,906 million.
+AMZN's International as of/for the fiscal year ending December 31, 2023 was $131,200 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2025 was $128,725 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2024 was $107,556 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2023 was $90,757 million.
+AMZN's Online stores as of/for the fiscal year ending December 31, 2025 was $269,287 million.
+AMZN's Online stores as of/for the fiscal year ending December 31, 2024 was $247,029 million.
+AMZN's Online stores as of/for the fiscal year ending December 31, 2023 was $231,872 million.
+AMZN's Physical stores as of/for the fiscal year ending December 31, 2025 was $22,561 million.
+AMZN's Physical stores as of/for the fiscal year ending December 31, 2024 was $21,215 million.
+AMZN's Physical stores as of/for the fiscal year ending December 31, 2023 was $20,030 million.
+AMZN's Third-party seller services as of/for the fiscal year ending December 31, 2025 was $172,162 million.
+AMZN's Third-party seller services as of/for the fiscal year ending December 31, 2024 was $156,146 million.
+AMZN's Third-party seller services as of/for the fiscal year ending December 31, 2023 was $140,053 million.
+AMZN's Advertising services as of/for the fiscal year ending December 31, 2025 was $68,635 million.
+AMZN's Advertising services as of/for the fiscal year ending December 31, 2024 was $56,214 million.
+AMZN's Advertising services as of/for the fiscal year ending December 31, 2023 was $46,906 million.
+AMZN's Subscription services as of/for the fiscal year ending December 31, 2025 was $49,619 million.
+AMZN's Subscription services as of/for the fiscal year ending December 31, 2024 was $44,374 million.
+AMZN's Subscription services as of/for the fiscal year ending December 31, 2023 was $40,209 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2025 was $128,725 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2024 was $107,556 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2023 was $90,757 million.
+AMZN's Other as of/for the fiscal year ending December 31, 2025 was $5,935 million.
+AMZN's Other as of/for the fiscal year ending December 31, 2024 was $5,425 million.
+AMZN's Other as of/for the fiscal year ending December 31, 2023 was $4,958 million.
+AMZN's United States as of/for the fiscal year ending December 31, 2025 was $489,657 million.
+AMZN's United States as of/for the fiscal year ending December 31, 2024 was $438,015 million.
+AMZN's United States as of/for the fiscal year ending December 31, 2023 was $395,637 million.
+AMZN's Germany as of/for the fiscal year ending December 31, 2025 was $45,900 million.
+AMZN's Germany as of/for the fiscal year ending December 31, 2024 was $40,856 million.
+AMZN's Germany as of/for the fiscal year ending December 31, 2023 was $37,588 million.
+AMZN's United Kingdom as of/for the fiscal year ending December 31, 2025 was $43,212 million.
+AMZN's United Kingdom as of/for the fiscal year ending December 31, 2024 was $37,855 million.
+AMZN's United Kingdom as of/for the fiscal year ending December 31, 2023 was $33,591 million.
+AMZN's Japan as of/for the fiscal year ending December 31, 2025 was $30,688 million.
+AMZN's Japan as of/for the fiscal year ending December 31, 2024 was $27,401 million.
+AMZN's Japan as of/for the fiscal year ending December 31, 2023 was $26,002 million.
+AMZN's Rest of world as of/for the fiscal year ending December 31, 2025 was $107,467 million.
+AMZN's Rest of world as of/for the fiscal year ending December 31, 2024 was $93,832 million.
+AMZN's Rest of world as of/for the fiscal year ending December 31, 2023 was $81,967 million.
+AMZN's Cost of sales as of/for the fiscal year ending December 31, 2025 was $356,414 million.
+AMZN's Cost of sales as of/for the fiscal year ending December 31, 2024 was $326,288 million.
+AMZN's Cost of sales as of/for the fiscal year ending December 31, 2023 was $304,739 million.
+AMZN's Fulfillment as of/for the fiscal year ending December 31, 2025 was $109,074 million.
+AMZN's Fulfillment as of/for the fiscal year ending December 31, 2024 was $98,505 million.
+AMZN's Fulfillment as of/for the fiscal year ending December 31, 2023 was $90,619 million.
+AMZN's Technology and infrastructure as of/for the fiscal year ending December 31, 2025 was $108,521 million.
+AMZN's Technology and infrastructure as of/for the fiscal year ending December 31, 2024 was $88,544 million.
+AMZN's Technology and infrastructure as of/for the fiscal year ending December 31, 2023 was $85,622 million.
+AMZN's Sales and marketing as of/for the fiscal year ending December 31, 2025 was $47,129 million.
+AMZN's Sales and marketing as of/for the fiscal year ending December 31, 2024 was $43,907 million.
+AMZN's Sales and marketing as of/for the fiscal year ending December 31, 2023 was $44,370 million.
+AMZN's General and administrative as of/for the fiscal year ending December 31, 2025 was $11,172 million.
+AMZN's General and administrative as of/for the fiscal year ending December 31, 2024 was $11,359 million.
+AMZN's General and administrative as of/for the fiscal year ending December 31, 2023 was $11,816 million.
+AMZN's Other operating expense (income), net as of/for the fiscal year ending December 31, 2025 was $4,639 million.
+AMZN's Other operating expense (income), net as of/for the fiscal year ending December 31, 2024 was $763 million.
+AMZN's Other operating expense (income), net as of/for the fiscal year ending December 31, 2023 was $767 million.
+AMZN's Total operating expenses as of/for the fiscal year ending December 31, 2025 was $636,949 million.
+AMZN's Total operating expenses as of/for the fiscal year ending December 31, 2024 was $569,366 million.
+AMZN's Total operating expenses as of/for the fiscal year ending December 31, 2023 was $537,933 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2025 was $396,686 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2024 was $362,530 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2023 was $337,951 million.
+AMZN's International as of/for the fiscal year ending December 31, 2025 was $157,144 million.
+AMZN's International as of/for the fiscal year ending December 31, 2024 was $139,114 million.
+AMZN's International as of/for the fiscal year ending December 31, 2023 was $133,856 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2025 was $83,119 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2024 was $67,722 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2023 was $66,126 million.
+AMZN's Operating income as of/for the fiscal year ending December 31, 2025 was $79,975 million.
+AMZN's Operating income as of/for the fiscal year ending December 31, 2024 was $68,593 million.
+AMZN's Operating income as of/for the fiscal year ending December 31, 2023 was $36,852 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2025 was $29,619 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2024 was $24,967 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2023 was $14,877 million.
+AMZN's International as of/for the fiscal year ending December 31, 2025 was $4,750 million.
+AMZN's International as of/for the fiscal year ending December 31, 2024 was $3,792 million.
+AMZN's International as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $2,656 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2025 was $45,606 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2024 was $39,834 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2023 was $24,631 million.
+AMZN's Interest income as of/for the fiscal year ending December 31, 2025 was $4,381 million.
+AMZN's Interest income as of/for the fiscal year ending December 31, 2024 was $4,677 million.
+AMZN's Interest income as of/for the fiscal year ending December 31, 2023 was $2,949 million.
+AMZN's Interest expense as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $2,274 million.
+AMZN's Interest expense as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,406 million.
+AMZN's Interest expense as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $3,182 million.
+AMZN's Other income (expense), net as of/for the fiscal year ending December 31, 2025 was $15,229 million.
+AMZN's Other income (expense), net as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,250 million.
+AMZN's Other income (expense), net as of/for the fiscal year ending December 31, 2023 was $938 million.
+AMZN's Total non-operating income as of/for the fiscal year ending December 31, 2025 was $17,336 million.
+AMZN's Total non-operating income as of/for the fiscal year ending December 31, 2024 was $21 million.
+AMZN's Total non-operating income as of/for the fiscal year ending December 31, 2023 was $705 million.
+AMZN's Income before income taxes as of/for the fiscal year ending December 31, 2025 was $97,311 million.
+AMZN's Income before income taxes as of/for the fiscal year ending December 31, 2024 was $68,614 million.
+AMZN's Income before income taxes as of/for the fiscal year ending December 31, 2023 was $37,557 million.
+AMZN's Provision for income taxes as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $19,087 million.
+AMZN's Provision for income taxes as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $9,265 million.
+AMZN's Provision for income taxes as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $7,120 million.
+AMZN's Equity-method investment activity, net of tax as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $554 million.
+AMZN's Equity-method investment activity, net of tax as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $101 million.
+AMZN's Equity-method investment activity, net of tax as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $12 million.
+AMZN's Net income as of/for the fiscal year ending December 31, 2025 was $77,670 million.
+AMZN's Net income as of/for the fiscal year ending December 31, 2024 was $59,248 million.
+AMZN's Net income as of/for the fiscal year ending December 31, 2023 was $30,425 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2025 was $77,670 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2024 was $59,248 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2023 was $30,425 million.
+AMZN's Change In Property And Equipment Useful Life as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $1,000 million.
+AMZN's Basic earnings per share (in dollars per share) as of/for the fiscal year ending December 31, 2025 was $7.29 per share.
+AMZN's Basic earnings per share (in dollars per share) as of/for the fiscal year ending December 31, 2024 was $5.66 per share.
+AMZN's Basic earnings per share (in dollars per share) as of/for the fiscal year ending December 31, 2023 was $2.95 per share.
+AMZN's Change In Property And Equipment Useful Life as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of 0.1.
+AMZN's Diluted earnings per share (in dollars per share) as of/for the fiscal year ending December 31, 2025 was $7.17 per share.
+AMZN's Diluted earnings per share (in dollars per share) as of/for the fiscal year ending December 31, 2024 was $5.53 per share.
+AMZN's Diluted earnings per share (in dollars per share) as of/for the fiscal year ending December 31, 2023 was $2.90 per share.
+AMZN's Change In Property And Equipment Useful Life as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of 0.1.
+AMZN's Basic (in shares) as of/for the fiscal year ending December 31, 2025 was 10,656,000,000 shares.
+AMZN's Basic (in shares) as of/for the fiscal year ending December 31, 2024 was 10,473,000,000 shares.
+AMZN's Basic (in shares) as of/for the fiscal year ending December 31, 2023 was 10,304,000,000 shares.
+AMZN's Diluted (in shares) as of/for the fiscal year ending December 31, 2025 was 10,827,000,000 shares.
+AMZN's Diluted (in shares) as of/for the fiscal year ending December 31, 2024 was 10,721,000,000 shares.
+AMZN's Diluted (in shares) as of/for the fiscal year ending December 31, 2023 was 10,492,000,000 shares.
+AMZN's Cash and cash equivalents as of/for the fiscal year ending December 31, 2025 was $86,810 million.
+AMZN's Cash and cash equivalents as of/for the fiscal year ending December 31, 2024 was $78,779 million.
+AMZN's Marketable securities as of/for the fiscal year ending December 31, 2025 was $36,219 million.
+AMZN's Marketable securities as of/for the fiscal year ending December 31, 2024 was $22,423 million.
+AMZN's Inventories as of/for the fiscal year ending December 31, 2025 was $38,325 million.
+AMZN's Inventories as of/for the fiscal year ending December 31, 2024 was $34,214 million.
+AMZN's Accounts receivable, net and other as of/for the fiscal year ending December 31, 2025 was $67,729 million.
+AMZN's Accounts receivable, net and other as of/for the fiscal year ending December 31, 2024 was $55,451 million.
+AMZN's Customer receivables as of/for the fiscal year ending December 31, 2025 was $40,400 million.
+AMZN's Customer receivables as of/for the fiscal year ending December 31, 2024 was $34,300 million.
+AMZN's Vendor receivables as of/for the fiscal year ending December 31, 2025 was $15,900 million.
+AMZN's Vendor receivables as of/for the fiscal year ending December 31, 2024 was $11,600 million.
+AMZN's Other Receivables as of/for the fiscal year ending December 31, 2025 was $4,500 million.
+AMZN's Other Receivables as of/for the fiscal year ending December 31, 2024 was $3,400 million.
+AMZN's Total current assets as of/for the fiscal year ending December 31, 2025 was $229,083 million.
+AMZN's Total current assets as of/for the fiscal year ending December 31, 2024 was $190,867 million.
+AMZN's Property and equipment, net as of/for the fiscal year ending December 31, 2025 was $357,025 million.
+AMZN's Property and equipment, net as of/for the fiscal year ending December 31, 2024 was $252,665 million.
+AMZN's Operating Segments - North America as of/for the fiscal year ending December 31, 2025 was $122,043 million.
+AMZN's Operating Segments - North America as of/for the fiscal year ending December 31, 2024 was $103,041 million.
+AMZN's Operating Segments - International as of/for the fiscal year ending December 31, 2025 was $30,632 million.
+AMZN's Operating Segments - International as of/for the fiscal year ending December 31, 2024 was $25,618 million.
+AMZN's Operating Segments - AWS as of/for the fiscal year ending December 31, 2025 was $190,055 million.
+AMZN's Operating Segments - AWS as of/for the fiscal year ending December 31, 2024 was $110,683 million.
+AMZN's Corporate as of/for the fiscal year ending December 31, 2025 was $14,295 million.
+AMZN's Corporate as of/for the fiscal year ending December 31, 2024 was $13,323 million.
+AMZN's Operating leases as of/for the fiscal year ending December 31, 2025 was $86,054 million.
+AMZN's Operating leases as of/for the fiscal year ending December 31, 2024 was $76,141 million.
+AMZN's Goodwill as of/for the fiscal year ending December 31, 2025 was $23,273 million.
+AMZN's Goodwill as of/for the fiscal year ending December 31, 2024 was $23,074 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2025 was $19,363 million.
+AMZN's North America as of/for the fiscal year ending December 31, 2024 was $19,289 million.
+AMZN's International as of/for the fiscal year ending December 31, 2025 was $2,578 million.
+AMZN's International as of/for the fiscal year ending December 31, 2024 was $2,485 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2025 was $1,332 million.
+AMZN's AWS as of/for the fiscal year ending December 31, 2024 was $1,300 million.
+AMZN's Other assets as of/for the fiscal year ending December 31, 2025 was $122,607 million.
+AMZN's Other assets as of/for the fiscal year ending December 31, 2024 was $82,147 million.
+AMZN's Total assets as of/for the fiscal year ending December 31, 2025 was $818,042 million.
+AMZN's Total assets as of/for the fiscal year ending December 31, 2024 was $624,894 million.
+AMZN's Operating Segments - North America as of/for the fiscal year ending December 31, 2025 was $235,652 million.
+AMZN's Operating Segments - North America as of/for the fiscal year ending December 31, 2024 was $210,120 million.
+AMZN's Operating Segments - International as of/for the fiscal year ending December 31, 2025 was $81,984 million.
+AMZN's Operating Segments - International as of/for the fiscal year ending December 31, 2024 was $69,487 million.
+AMZN's Operating Segments - AWS as of/for the fiscal year ending December 31, 2025 was $252,588 million.
+AMZN's Operating Segments - AWS as of/for the fiscal year ending December 31, 2024 was $155,953 million.
+AMZN's Corporate as of/for the fiscal year ending December 31, 2025 was $247,818 million.
+AMZN's Corporate as of/for the fiscal year ending December 31, 2024 was $189,334 million.
+AMZN's Accounts payable as of/for the fiscal year ending December 31, 2025 was $121,909 million.
+AMZN's Accounts payable as of/for the fiscal year ending December 31, 2024 was $94,363 million.
+AMZN's Accrued expenses and other as of/for the fiscal year ending December 31, 2025 was $75,520 million.
+AMZN's Accrued expenses and other as of/for the fiscal year ending December 31, 2024 was $66,965 million.
+AMZN's Unearned revenue as of/for the fiscal year ending December 31, 2025 was $20,576 million.
+AMZN's Unearned revenue as of/for the fiscal year ending December 31, 2024 was $18,103 million.
+AMZN's Total current liabilities as of/for the fiscal year ending December 31, 2025 was $218,005 million.
+AMZN's Total current liabilities as of/for the fiscal year ending December 31, 2024 was $179,431 million.
+AMZN's Long-term lease liabilities as of/for the fiscal year ending December 31, 2025 was $87,339 million.
+AMZN's Long-term lease liabilities as of/for the fiscal year ending December 31, 2024 was $78,277 million.
+AMZN's Long-term debt as of/for the fiscal year ending December 31, 2025 was $65,648 million.
+AMZN's Long-term debt as of/for the fiscal year ending December 31, 2024 was $52,623 million.
+AMZN's Other long-term liabilities as of/for the fiscal year ending December 31, 2025 was $35,985 million.
+AMZN's Other long-term liabilities as of/for the fiscal year ending December 31, 2024 was $28,593 million.
+AMZN's Preferred stock ($0.01 par value; 500 shares authorized; no shares issued or outstanding) as of/for the fiscal year ending December 31, 2025 was 0.0.
+AMZN's Preferred stock ($0.01 par value; 500 shares authorized; no shares issued or outstanding) as of/for the fiscal year ending December 31, 2024 was 0.0.
+AMZN's Common stock ($0.01 par value; 100,000 shares authorized; 11,108 and 11,246 shares issued; 10,593 and 10,731 shares outstanding) as of/for the fiscal year ending December 31, 2025 was $112 million.
+AMZN's Common stock ($0.01 par value; 100,000 shares authorized; 11,108 and 11,246 shares issued; 10,593 and 10,731 shares outstanding) as of/for the fiscal year ending December 31, 2024 was $111 million.
+AMZN's Treasury stock, at cost as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $7,837 million.
+AMZN's Treasury stock, at cost as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $7,837 million.
+AMZN's Additional paid-in capital as of/for the fiscal year ending December 31, 2025 was $140,024 million.
+AMZN's Additional paid-in capital as of/for the fiscal year ending December 31, 2024 was $120,864 million.
+AMZN's Accumulated other comprehensive income (loss) as of/for the fiscal year ending December 31, 2025 was $28,230 million.
+AMZN's Accumulated other comprehensive income (loss) as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $34 million.
+AMZN's Retained earnings as of/for the fiscal year ending December 31, 2025 was $250,536 million.
+AMZN's Retained earnings as of/for the fiscal year ending December 31, 2024 was $172,866 million.
+AMZN's Total stockholders’ equity as of/for the fiscal year ending December 31, 2025 was $411,065 million.
+AMZN's Total stockholders’ equity as of/for the fiscal year ending December 31, 2024 was $285,970 million.
+AMZN's Common Stock as of/for the fiscal year ending December 31, 2025 was $112 million.
+AMZN's Common Stock as of/for the fiscal year ending December 31, 2024 was $111 million.
+AMZN's Treasury Stock as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $7,837 million.
+AMZN's Treasury Stock as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $7,837 million.
+AMZN's Additional Paid-In Capital as of/for the fiscal year ending December 31, 2025 was $140,024 million.
+AMZN's Additional Paid-In Capital as of/for the fiscal year ending December 31, 2024 was $120,864 million.
+AMZN's Accumulated Other Comprehensive Income (Loss) as of/for the fiscal year ending December 31, 2025 was $28,230 million.
+AMZN's Accumulated Other Comprehensive Income (Loss) as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $34 million.
+AMZN's Foreign currency translation adjustments as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $1,948 million.
+AMZN's Foreign currency translation adjustments as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $6,174 million.
+AMZN's Unrealized gains (losses) on available-for-sale debt securities as of/for the fiscal year ending December 31, 2025 was $30,170 million.
+AMZN's Unrealized gains (losses) on available-for-sale debt securities as of/for the fiscal year ending December 31, 2024 was $6,139 million.
+AMZN's Other as of/for the fiscal year ending December 31, 2025 was $8 million.
+AMZN's Other as of/for the fiscal year ending December 31, 2024 was $1 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2025 was $250,536 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2024 was $172,866 million.
+AMZN's Total liabilities and stockholders’ equity as of/for the fiscal year ending December 31, 2025 was $818,042 million.
+AMZN's Total liabilities and stockholders’ equity as of/for the fiscal year ending December 31, 2024 was $624,894 million.
+AMZN's CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD as of/for the fiscal year ending December 31, 2025 was $82,312 million.
+AMZN's CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD as of/for the fiscal year ending December 31, 2024 was $73,890 million.
+AMZN's CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD as of/for the fiscal year ending December 31, 2023 was $54,253 million.
+AMZN's Net income as of/for the fiscal year ending December 31, 2025 was $77,670 million.
+AMZN's Net income as of/for the fiscal year ending December 31, 2024 was $59,248 million.
+AMZN's Net income as of/for the fiscal year ending December 31, 2023 was $30,425 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2025 was $77,670 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2024 was $59,248 million.
+AMZN's Retained Earnings as of/for the fiscal year ending December 31, 2023 was $30,425 million.
+AMZN's Change In Property And Equipment Useful Life as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $1,000 million.
+AMZN's Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other as of/for the fiscal year ending December 31, 2025 was $65,756 million.
+AMZN's Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other as of/for the fiscal year ending December 31, 2024 was $52,795 million.
+AMZN's Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other as of/for the fiscal year ending December 31, 2023 was $48,663 million.
+AMZN's Change In Property And Equipment Useful Life as of/for the fiscal year ending December 31, 2025 was $1,400 million.
+AMZN's Stock-based compensation as of/for the fiscal year ending December 31, 2025 was $19,467 million.
+AMZN's Stock-based compensation as of/for the fiscal year ending December 31, 2024 was $22,011 million.
+AMZN's Stock-based compensation as of/for the fiscal year ending December 31, 2023 was $24,023 million.
+AMZN's Non-operating expense (income), net as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $14,880 million.
+AMZN's Non-operating expense (income), net as of/for the fiscal year ending December 31, 2024 was $2,012 million.
+AMZN's Non-operating expense (income), net as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $748 million.
+AMZN's Deferred income taxes as of/for the fiscal year ending December 31, 2025 was $11,470 million.
+AMZN's Deferred income taxes as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $4,648 million.
+AMZN's Deferred income taxes as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $5,876 million.
+AMZN's Inventories as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $3,002 million.
+AMZN's Inventories as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $1,884 million.
+AMZN's Inventories as of/for the fiscal year ending December 31, 2023 was $1,449 million.
+AMZN's Accounts receivable, net and other as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $7,333 million.
+AMZN's Accounts receivable, net and other as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $3,249 million.
+AMZN's Accounts receivable, net and other as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $8,348 million.
+AMZN's Other assets as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $15,632 million.
+AMZN's Other assets as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $14,483 million.
+AMZN's Other assets as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $12,265 million.
+AMZN's Accounts payable as of/for the fiscal year ending December 31, 2025 was $11,231 million.
+AMZN's Accounts payable as of/for the fiscal year ending December 31, 2024 was $2,972 million.
+AMZN's Accounts payable as of/for the fiscal year ending December 31, 2023 was $5,473 million.
+AMZN's Accrued expenses and other as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $5,019 million.
+AMZN's Accrued expenses and other as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,904 million.
+AMZN's Accrued expenses and other as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $2,428 million.
+AMZN's Unearned revenue as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $214 million.
+AMZN's Unearned revenue as of/for the fiscal year ending December 31, 2024 was $4,007 million.
+AMZN's Unearned revenue as of/for the fiscal year ending December 31, 2023 was $4,578 million.
+AMZN's Net cash provided by (used in) operating activities as of/for the fiscal year ending December 31, 2025 was $139,514 million.
+AMZN's Net cash provided by (used in) operating activities as of/for the fiscal year ending December 31, 2024 was $115,877 million.
+AMZN's Net cash provided by (used in) operating activities as of/for the fiscal year ending December 31, 2023 was $84,946 million.
+AMZN's Purchases of property and equipment as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $131,819 million.
+AMZN's Purchases of property and equipment as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $82,999 million.
+AMZN's Purchases of property and equipment as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $52,729 million.
+AMZN's Proceeds from property and equipment sales and incentives as of/for the fiscal year ending December 31, 2025 was $3,499 million.
+AMZN's Proceeds from property and equipment sales and incentives as of/for the fiscal year ending December 31, 2024 was $5,341 million.
+AMZN's Proceeds from property and equipment sales and incentives as of/for the fiscal year ending December 31, 2023 was $4,596 million.
+AMZN's Acquisitions, net of cash acquired, non-marketable investments, and other, net as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $3,841 million.
+AMZN's Acquisitions, net of cash acquired, non-marketable investments, and other, net as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $7,082 million.
+AMZN's Acquisitions, net of cash acquired, non-marketable investments, and other, net as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $5,839 million.
+AMZN's Sales and maturities of marketable securities as of/for the fiscal year ending December 31, 2025 was $44,386 million.
+AMZN's Sales and maturities of marketable securities as of/for the fiscal year ending December 31, 2024 was $16,403 million.
+AMZN's Sales and maturities of marketable securities as of/for the fiscal year ending December 31, 2023 was $5,627 million.
+AMZN's Purchases of marketable securities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $54,770 million.
+AMZN's Purchases of marketable securities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $26,005 million.
+AMZN's Purchases of marketable securities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $1,488 million.
+AMZN's Net cash provided by (used in) investing activities as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $142,545 million.
+AMZN's Net cash provided by (used in) investing activities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $94,342 million.
+AMZN's Net cash provided by (used in) investing activities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $49,833 million.
+AMZN's Proceeds from short-term debt, and other as of/for the fiscal year ending December 31, 2025 was $9,320 million.
+AMZN's Proceeds from short-term debt, and other as of/for the fiscal year ending December 31, 2024 was $5,142 million.
+AMZN's Proceeds from short-term debt, and other as of/for the fiscal year ending December 31, 2023 was $18,129 million.
+AMZN's Repayments of short-term debt, and other as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $8,426 million.
+AMZN's Repayments of short-term debt, and other as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $5,060 million.
+AMZN's Repayments of short-term debt, and other as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $25,677 million.
+AMZN's Proceeds from long-term debt as of/for the fiscal year ending December 31, 2025 was $15,673 million.
+AMZN's Proceeds from long-term debt as of/for the fiscal year ending December 31, 2024 was 0.0.
+AMZN's Proceeds from long-term debt as of/for the fiscal year ending December 31, 2023 was 0.0.
+AMZN's Repayments of long-term debt as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $5,021 million.
+AMZN's Repayments of long-term debt as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $9,182 million.
+AMZN's Repayments of long-term debt as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $3,676 million.
+AMZN's Principal repayments of finance leases as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $1,557 million.
+AMZN's Principal repayments of finance leases as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $2,043 million.
+AMZN's Principal repayments of finance leases as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $4,384 million.
+AMZN's Principal repayments of financing obligations as of/for the fiscal year ending December 31, 2025 was a decrease/outflow of $328 million.
+AMZN's Principal repayments of financing obligations as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $669 million.
+AMZN's Principal repayments of financing obligations as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $271 million.
+AMZN's Net cash provided by (used in) financing activities as of/for the fiscal year ending December 31, 2025 was $9,661 million.
+AMZN's Net cash provided by (used in) financing activities as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $11,812 million.
+AMZN's Net cash provided by (used in) financing activities as of/for the fiscal year ending December 31, 2023 was a decrease/outflow of $15,879 million.
+AMZN's Foreign currency effect on cash, cash equivalents, and restricted cash as of/for the fiscal year ending December 31, 2025 was $1,164 million.
+AMZN's Foreign currency effect on cash, cash equivalents, and restricted cash as of/for the fiscal year ending December 31, 2024 was a decrease/outflow of $1,301 million.
+AMZN's Foreign currency effect on cash, cash equivalents, and restricted cash as of/for the fiscal year ending December 31, 2023 was $403 million.
+AMZN's Net increase (decrease) in cash, cash equivalents, and restricted cash as of/for the fiscal year ending December 31, 2025 was $7,794 million.
+AMZN's Net increase (decrease) in cash, cash equivalents, and restricted cash as of/for the fiscal year ending December 31, 2024 was $8,422 million.
+AMZN's Net increase (decrease) in cash, cash equivalents, and restricted cash as of/for the fiscal year ending December 31, 2023 was $19,637 million.
+AMZN's CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD as of/for the fiscal year ending December 31, 2025 was $90,106 million.
+AMZN's CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD as of/for the fiscal year ending December 31, 2024 was $82,312 million.
+AMZN's CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD as of/for the fiscal year ending December 31, 2023 was $73,890 million.
